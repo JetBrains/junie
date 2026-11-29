@@ -791,7 +791,7 @@
     {
       "id": "glm-acp-agent",
       "name": "GLM Agent",
-      "version": "1.18.0",
+      "version": "1.19.0",
       "description": "ACP agent powered by Zhipu AI's GLM Coding Plan models (glm-5.1, glm-5-turbo, glm-4.7, glm-4.5-air). Supports streaming, tool calls, mid-session model switching, image input via Z.AI Coding Plan Vision MCP, and session load/fork/resume with on-disk persistence.",
       "repository": "https://github.com/stefandevo/glm-acp-agent",
       "authors": [
@@ -802,7 +802,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/glm-acp-agent.svg",
       "distribution": {
         "npx": {
-          "package": "glm-acp-agent@1.18.0"
+          "package": "glm-acp-agent@1.19.0"
         }
       }
     },
@@ -905,7 +905,7 @@
     {
       "id": "harn",
       "name": "Harn",
-      "version": "0.10.203",
+      "version": "0.10.204",
       "description": "Harn runs .harn agent pipelines as a native ACP coding agent over stdio.",
       "repository": "https://github.com/burin-labs/harn",
       "website": "https://harnlang.com",
@@ -917,49 +917,49 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.203/harn-aarch64-apple-darwin.tar.gz",
+            "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.204/harn-aarch64-apple-darwin.tar.gz",
             "cmd": "./harn",
             "args": [
               "serve",
               "acp"
             ],
-            "sha256": "6fcfd5ba51ddcf34d3127dcbebfd6a950f54724ae4d4714586b1045dbaa8184a"
+            "sha256": "06b855dff3803956fddb5b1dbe57c1730e63a8afacdd07ba41a98133f8c09404"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.203/harn-x86_64-apple-darwin.tar.gz",
+            "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.204/harn-x86_64-apple-darwin.tar.gz",
             "cmd": "./harn",
             "args": [
               "serve",
               "acp"
             ],
-            "sha256": "84ec44cc2001a864ce62721a22057683deae9c84abee7ab9c2a1518387d5a3e0"
+            "sha256": "1fa88a9e217704aa6e6d1e0fa4f07b5f03e9c562352805e3296a57d95bc9bd61"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.203/harn-aarch64-unknown-linux-gnu.tar.gz",
+            "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.204/harn-aarch64-unknown-linux-gnu.tar.gz",
             "cmd": "./harn",
             "args": [
               "serve",
               "acp"
             ],
-            "sha256": "2ff8fd604eb6e3e7549291a8a1947f57e44ac281cdb4ae563a4779fff5bb0dc0"
+            "sha256": "41eb5312d14cdbca374207fc7e30a526457bd51cd1562d76bc10b02cdd91f028"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.203/harn-x86_64-unknown-linux-gnu.tar.gz",
+            "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.204/harn-x86_64-unknown-linux-gnu.tar.gz",
             "cmd": "./harn",
             "args": [
               "serve",
               "acp"
             ],
-            "sha256": "60d5a4e106612903405bc29493a308e885dadb778c8d16d4b78c49719be8802c"
+            "sha256": "95e4a129e2b2582795b7c15d20742cd78226a9dda79a39308c9f947eb8da6173"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.203/harn-x86_64-pc-windows-msvc.zip",
+            "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.204/harn-x86_64-pc-windows-msvc.zip",
             "cmd": "harn.exe",
             "args": [
               "serve",
               "acp"
             ],
-            "sha256": "fd3f29bd9732127e31d9d81555fe018f3847eda4eb0271527a7c551fe1a01725"
+            "sha256": "05004782e9044304d3da2e8bd95707bfdb9dfb079398fea51463614702050801"
           }
         }
       },
@@ -968,7 +968,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4253.1",
+      "version": "4255.1",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -980,42 +980,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4253.1/junie-nightly-4253.1-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4255.1/junie-nightly-4255.1-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4253.1/junie-nightly-4253.1-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4255.1/junie-nightly-4255.1-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4253.1/junie-nightly-4253.1-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4255.1/junie-nightly-4255.1-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4253.1/junie-nightly-4253.1-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4255.1/junie-nightly-4255.1-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4253.1/junie-nightly-4253.1-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4255.1/junie-nightly-4255.1-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4253.1/junie-nightly-4253.1-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4255.1/junie-nightly-4255.1-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
@@ -1755,7 +1755,7 @@
     {
       "id": "qoder",
       "name": "Qoder CLI",
-      "version": "1.1.100",
+      "version": "1.1.101",
       "description": "AI coding assistant with agentic capabilities",
       "website": "https://qoder.com",
       "authors": [
@@ -1766,7 +1766,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/qoder.svg",
       "distribution": {
         "npx": {
-          "package": "@qoder-ai/qodercli@1.1.100",
+          "package": "@qoder-ai/qodercli@1.1.101",
           "args": [
             "--acp"
           ]
@@ -1776,7 +1776,7 @@
     {
       "id": "qwen-code",
       "name": "Qwen Code",
-      "version": "0.28.7",
+      "version": "0.29.0",
       "description": "Alibaba's Qwen coding assistant",
       "repository": "https://github.com/QwenLM/qwen-code",
       "website": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
@@ -1787,7 +1787,7 @@
       "license_url": "https://github.com/QwenLM/qwen-code/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@qwen-code/qwen-code@0.28.7",
+          "package": "@qwen-code/qwen-code@0.29.0",
           "args": [
             "--acp",
             "--experimental-skills"
