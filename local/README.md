@@ -79,7 +79,10 @@ supported. The system checks are still performed and reported as usual — the
 `check` events keep their real `ok` / `warn` / `fail` status — but a failing
 requirement is downgraded to a `warning` event instead of aborting the run, and
 `checks_passed` in the `config` event is `true`. `--check-only` exits `0` as
-well. The engine and the model are of course not expected to work on such a
+well. The same applies to a model's `min_vram`: a model requiring more memory
+than the device has is no longer a fatal error (the check still runs and is
+reported as a `warning`), and `--models` lists such models instead of omitting
+them. The engine and the model are of course not expected to work on such a
 device; this is only meant for exercising the installer itself.
 
 ```bash

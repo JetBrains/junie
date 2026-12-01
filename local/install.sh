@@ -229,7 +229,7 @@ list_available_models() {
       *) continue ;;
     esac
     min_vram=$(printf '%s' "$entry" | get_json_number_field min_vram)
-    if [ "$MODEL_MEMORY_GB" -lt "${min_vram:-$DEFAULT_MIN_VRAM}" ]; then
+    if [ "$TEST_MODE" != true ] && [ "$MODEL_MEMORY_GB" -lt "${min_vram:-$DEFAULT_MIN_VRAM}" ]; then
       continue
     fi
     id=$(printf '%s' "$entry" | get_json_field id)
@@ -303,9 +303,14 @@ fetch_models_config() {
   model_min_vram=${model_min_vram:-$DEFAULT_MIN_VRAM}
   if [ "$MODEL_MEMORY_GB" -lt "$model_min_vram" ]; then
     message="Model $MODEL requires $model_min_vram GiB of memory; this device has $MODEL_MEMORY_GB GiB"
-    printf '%sERROR: %s%s\n' "$RED" "$message" "$RESET"
-    emit_error "$message"
-    exit 1
+    if [ "$TEST_MODE" = true ]; then
+      printf '  %sWARNING: %s%s\n' "$YELLOW" "$message" "$RESET"
+      emit_warning "$message"
+    else
+      printf '%sERROR: %s%s\n' "$RED" "$message" "$RESET"
+      emit_error "$message"
+      exit 1
+    fi
   fi
 
   # Extract the model id (filename in the models/ folder).

@@ -355,9 +355,15 @@ function Fetch-ModelsConfig {
     if ($null -eq $modelMinVram) { $modelMinVram = 24 }
     if ($Script:GpuMemoryMiB + 256 -lt $modelMinVram * 1024) {
         $message = "Model $Script:Model requires at least $modelMinVram GB VRAM; this device has $Script:GpuMemoryMiB MiB"
-        Write-Host "ERROR: $message" -ForegroundColor Red
-        Emit-Error $message
-        exit 1
+        if ($Script:TestMode) {
+            Write-Host "  WARNING: $message" -ForegroundColor Yellow
+            Emit-Warning $message
+        }
+        else {
+            Write-Host "ERROR: $message" -ForegroundColor Red
+            Emit-Error $message
+            exit 1
+        }
     }
 
     $Script:ModelFileId = $entry | Get-JsonField -Field "id"
@@ -520,7 +526,7 @@ if ($ListModels -and $Script:PlatformSupported) {
     $platformLines = @($platformLines | Where-Object {
         $minimumVram = ($_ | ConvertFrom-Json).min_vram
         if ($null -eq $minimumVram) { $minimumVram = 24 }
-        $availableMemoryMiB + 256 -ge $minimumVram * 1024
+        $Script:TestMode -or ($availableMemoryMiB + 256 -ge $minimumVram * 1024)
     })
 
     if ($Script:MachineOutput) {
