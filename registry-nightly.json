@@ -146,7 +146,7 @@
     {
       "id": "autohand",
       "name": "Autohand Code",
-      "version": "0.9.12",
+      "version": "0.9.13",
       "description": "Autohand Code CLI with native ACP support",
       "repository": "https://github.com/autohandai/code-cli",
       "website": "https://github.com/autohandai/code-cli/blob/main/docs/guides/ACP.md",
@@ -158,56 +158,56 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.12/autohand-macos-arm64.tar.gz",
-            "sha256": "31c671b6c2537af93e06a49448262a64b6153dab96277af144030f9d6fd79737",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.13/autohand-macos-arm64.tar.gz",
+            "sha256": "0f1f5106ca8968dc0c02a6c825cf9a7b4f57c66d4947b83391e6cba92152e32a",
             "cmd": "./autohand",
             "args": [
               "--acp"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.12/autohand-macos-x64.tar.gz",
-            "sha256": "c8b732fe9e0ab2e6873a89e290d41423e558ed3da6bfa0d7aa952f8f7c2ac932",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.13/autohand-macos-x64.tar.gz",
+            "sha256": "911dc1a3c3abe23eaad9e42f9a90ad1a754855dd5feb4bf83f21a51ca5952130",
             "cmd": "./autohand",
             "args": [
               "--acp"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.12/autohand-linux-arm64.tar.gz",
-            "sha256": "a3907692e8757d40aed4d3f34f047139d07ae5a370faef8fda0c0f8af9c272f0",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.13/autohand-linux-arm64.tar.gz",
+            "sha256": "e37931c22aefc4548bca17b654bfbe20b5f123a90dfa696a39852862cdb4544a",
             "cmd": "./autohand",
             "args": [
               "--acp"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.12/autohand-linux-x64.tar.gz",
-            "sha256": "49b61212c3156b8fda2dd98b7a4997f35fae822c6e42cf8307aa9b0e7114873f",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.13/autohand-linux-x64.tar.gz",
+            "sha256": "62c60022db58c3ebb57ea84e6dc6df91f07c1d105d3ace2452c1fe71bc790ac7",
             "cmd": "./autohand",
             "args": [
               "--acp"
             ]
           },
           "linux-aarch64-musl": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.12/autohand-linux-arm64-musl.tar.gz",
-            "sha256": "df896d82b93825f884f95270695f435aca3e2d583a932f5ff468708062a671a3",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.13/autohand-linux-arm64-musl.tar.gz",
+            "sha256": "0f7f6078fbcc5c5f804a8ed1fff1af3b998f6ccc11e526d7ec6c7aaf33ba584d",
             "cmd": "./autohand",
             "args": [
               "--acp"
             ]
           },
           "linux-x86_64-musl": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.12/autohand-linux-x64-musl.tar.gz",
-            "sha256": "6f3fa4b1d8d3a116cb2951d265fedda14ec909e213d6e5a14a0cf33e74bc9dda",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.13/autohand-linux-x64-musl.tar.gz",
+            "sha256": "42cf45005f15eddf21141089f4dbc28c81e63a42988cc119c94761290fced1bf",
             "cmd": "./autohand",
             "args": [
               "--acp"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.12/autohand-windows-x64.zip",
-            "sha256": "3d4fd36f7bd69ca8acc9f0b3dc4de92823f08096814d7cce0a7eb433f4140fe1",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.13/autohand-windows-x64.zip",
+            "sha256": "2bba407fdcf24ab59b98f84f8f9d09b2cff62d9b75f458a2dedec3f3cdb728e7",
             "cmd": "./autohand.exe",
             "args": [
               "--acp"
@@ -315,7 +315,7 @@
     {
       "id": "codebuddy-code",
       "name": "Codebuddy Code",
-      "version": "2.188.0",
+      "version": "2.188.1",
       "description": "Tencent Cloud's official intelligent coding tool",
       "website": "https://www.codebuddy.cn/cli/",
       "authors": [
@@ -325,7 +325,7 @@
       "license_url": "https://www.codebuddy.cn/agreement/",
       "distribution": {
         "npx": {
-          "package": "@tencent-ai/codebuddy-code@2.188.0",
+          "package": "@tencent-ai/codebuddy-code@2.188.1",
           "args": [
             "--acp"
           ]
@@ -592,7 +592,7 @@
     {
       "id": "devin",
       "name": "Devin",
-      "version": "3000.15.14",
+      "version": "3000.16.11",
       "description": "Devin CLI coding agent by Cognition",
       "website": "https://docs.devin.ai/cli",
       "authors": [
@@ -604,42 +604,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://static.devin.ai/cli/3000.15.14/devin-3000.15.14-aarch64-apple-darwin.tar.gz",
+            "archive": "https://static.devin.ai/cli/3000.16.11/devin-3000.16.11-aarch64-apple-darwin.tar.gz",
             "cmd": "./bin/devin",
             "args": [
               "acp"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://static.devin.ai/cli/3000.15.14/devin-3000.15.14-x86_64-apple-darwin.tar.gz",
+            "archive": "https://static.devin.ai/cli/3000.16.11/devin-3000.16.11-x86_64-apple-darwin.tar.gz",
             "cmd": "./bin/devin",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://static.devin.ai/cli/3000.15.14/devin-3000.15.14-aarch64-unknown-linux.tar.gz",
+            "archive": "https://static.devin.ai/cli/3000.16.11/devin-3000.16.11-aarch64-unknown-linux.tar.gz",
             "cmd": "./bin/devin",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://static.devin.ai/cli/3000.15.14/devin-3000.15.14-x86_64-unknown-linux.tar.gz",
+            "archive": "https://static.devin.ai/cli/3000.16.11/devin-3000.16.11-x86_64-unknown-linux.tar.gz",
             "cmd": "./bin/devin",
             "args": [
               "acp"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://static.devin.ai/cli/3000.15.14/devin-3000.15.14-aarch64-pc-windows.zip",
+            "archive": "https://static.devin.ai/cli/3000.16.11/devin-3000.16.11-aarch64-pc-windows.zip",
             "cmd": "./bin\\devin.exe",
             "args": [
               "acp"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://static.devin.ai/cli/3000.15.14/devin-3000.15.14-x86_64-pc-windows.zip",
+            "archive": "https://static.devin.ai/cli/3000.16.11/devin-3000.16.11-x86_64-pc-windows.zip",
             "cmd": "./bin\\devin.exe",
             "args": [
               "acp"
@@ -695,7 +695,7 @@
     {
       "id": "factory-droid",
       "name": "Factory Droid",
-      "version": "1.24.0",
+      "version": "1.25.0",
       "description": "Factory Droid - AI coding agent powered by Factory AI",
       "website": "https://factory.ai/product/cli",
       "authors": [
@@ -705,7 +705,7 @@
       "license_url": "https://factory.ai/legal/terms",
       "distribution": {
         "npx": {
-          "package": "droid@1.24.0",
+          "package": "droid@1.25.0",
           "args": [
             "exec",
             "--output-format",
@@ -747,7 +747,7 @@
     {
       "id": "gemini",
       "name": "Gemini CLI",
-      "version": "0.71.1",
+      "version": "0.72.0",
       "description": "Google's official CLI for Gemini",
       "repository": "https://github.com/google-gemini/gemini-cli",
       "website": "https://geminicli.com",
@@ -758,7 +758,7 @@
       "license_url": "https://github.com/google-gemini/gemini-cli/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@google/gemini-cli@0.71.1",
+          "package": "@google/gemini-cli@0.72.0",
           "args": [
             "--acp"
           ]
@@ -769,7 +769,7 @@
     {
       "id": "github-copilot-cli",
       "name": "GitHub Copilot",
-      "version": "1.0.117",
+      "version": "1.0.118",
       "description": "GitHub's AI pair programmer",
       "repository": "https://github.com/github/copilot-cli",
       "website": "https://github.com/features/copilot/cli/",
@@ -780,7 +780,7 @@
       "license_url": "https://github.com/github/copilot-cli/blob/main/LICENSE.md",
       "distribution": {
         "npx": {
-          "package": "@github/copilot@1.0.117",
+          "package": "@github/copilot@1.0.118",
           "args": [
             "--acp"
           ]
@@ -883,7 +883,7 @@
     {
       "id": "grok-build",
       "name": "Grok Build",
-      "version": "1.0.98",
+      "version": "1.0.100",
       "description": "xAI's coding agent and CLI",
       "website": "https://x.ai/cli",
       "authors": [
@@ -893,7 +893,7 @@
       "license_url": "https://x.ai/legal/terms-of-service",
       "distribution": {
         "npx": {
-          "package": "@xai-official/grok@1.0.98",
+          "package": "@xai-official/grok@1.0.100",
           "args": [
             "agent",
             "stdio"
@@ -968,7 +968,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4278.1",
+      "version": "4279.1",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -980,42 +980,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4278.1/junie-nightly-4278.1-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4279.1/junie-nightly-4279.1-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4278.1/junie-nightly-4278.1-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4279.1/junie-nightly-4279.1-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4278.1/junie-nightly-4278.1-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4279.1/junie-nightly-4279.1-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4278.1/junie-nightly-4278.1-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4279.1/junie-nightly-4279.1-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4278.1/junie-nightly-4278.1-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4279.1/junie-nightly-4279.1-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4278.1/junie-nightly-4278.1-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4279.1/junie-nightly-4279.1-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
@@ -1108,7 +1108,7 @@
     {
       "id": "kimchi",
       "name": "Kimchi",
-      "version": "1.43.2",
+      "version": "1.43.4",
       "description": "Coding agent powered by multi-model orchestration",
       "repository": "https://github.com/getkimchi/kimchi",
       "website": "https://kimchi.dev",
@@ -1120,8 +1120,8 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.43.2/kimchi_darwin_arm64.tar.gz",
-            "sha256": "c28e53976dd65c3ba46b617f7b1822b3b0965da32441f3f1022b62567bf06cf4",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.43.4/kimchi_darwin_arm64.tar.gz",
+            "sha256": "a23ebdf44b0f31b512189763f870dc5e0deaa632736faaf70f4a982648bce568",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1129,8 +1129,8 @@
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.43.2/kimchi_darwin_amd64.tar.gz",
-            "sha256": "9114ce3f08dd5a72305da130f94e3bdd3ee6ac8c1d1e984d9fc067f3b3b9e5e2",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.43.4/kimchi_darwin_amd64.tar.gz",
+            "sha256": "6a328eaf257d1f276180c956d8b96a9397e0ee0ae034a0421a7ac2376249f50c",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1138,8 +1138,8 @@
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.43.2/kimchi_linux_arm64.tar.gz",
-            "sha256": "4c02ab22e45c01de5a8908c42283f911e7afab37cc99c6d85f514c451a25b6b1",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.43.4/kimchi_linux_arm64.tar.gz",
+            "sha256": "369c38ca6e68f51c58ca622f0eafe534b4b3fd35c106c942339fe2654ea950a6",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1147,8 +1147,8 @@
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.43.2/kimchi_linux_amd64.tar.gz",
-            "sha256": "643286573732d798a6981f004b90d7095bc2b9b74a2208bfa053dc50b1846158",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.43.4/kimchi_linux_amd64.tar.gz",
+            "sha256": "85f4bf308f565711e96dfb64f801c9d4ca3bfe45a5e17d703d7cd41ff1146e43",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1156,8 +1156,8 @@
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.43.2/kimchi_windows_amd64.zip",
-            "sha256": "8d4a52999bb96519938a9bc25baf0c536d0e7eced3050b3184c49efd1f9cd6dc",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.43.4/kimchi_windows_amd64.zip",
+            "sha256": "c55190a5f5ad24792c40e109c7722df0c568733d8ac7dd3ec6b2aec36458d716",
             "cmd": "./bin/kimchi.exe",
             "args": [
               "--mode",
@@ -1755,7 +1755,7 @@
     {
       "id": "qoder",
       "name": "Qoder CLI",
-      "version": "1.1.102",
+      "version": "1.1.104",
       "description": "AI coding assistant with agentic capabilities",
       "website": "https://qoder.com",
       "authors": [
@@ -1766,7 +1766,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/qoder.svg",
       "distribution": {
         "npx": {
-          "package": "@qoder-ai/qodercli@1.1.102",
+          "package": "@qoder-ai/qodercli@1.1.104",
           "args": [
             "--acp"
           ]
@@ -1776,7 +1776,7 @@
     {
       "id": "qwen-code",
       "name": "Qwen Code",
-      "version": "0.29.1",
+      "version": "0.29.2",
       "description": "Alibaba's Qwen coding assistant",
       "repository": "https://github.com/QwenLM/qwen-code",
       "website": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
@@ -1787,7 +1787,7 @@
       "license_url": "https://github.com/QwenLM/qwen-code/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@qwen-code/qwen-code@0.29.1",
+          "package": "@qwen-code/qwen-code@0.29.2",
           "args": [
             "--acp",
             "--experimental-skills"
