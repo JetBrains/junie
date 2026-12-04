@@ -241,7 +241,7 @@
     {
       "id": "claude-acp",
       "name": "Claude Agent",
-      "version": "0.114.0",
+      "version": "0.115.0",
       "description": "ACP wrapper for Anthropic's Claude",
       "repository": "https://github.com/agentclientprotocol/claude-agent-acp",
       "authors": [
@@ -254,38 +254,38 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.114.0/claude-agent-acp-darwin-arm64.zip",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.0/claude-agent-acp-darwin-arm64.zip",
             "cmd": "./claude-agent-acp",
-            "sha256": "d4067e15c865a7a1fdd0025bfd1623201378b7eae678402e2393c5a6a11aa508"
+            "sha256": "5aa6e9aa68b68a4e6a450442e886fb066fe5b50f4c964b5879a47027e1d407ce"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.114.0/claude-agent-acp-darwin-x64.zip",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.0/claude-agent-acp-darwin-x64.zip",
             "cmd": "./claude-agent-acp",
-            "sha256": "8c31a27c7f9a1784b557dbee3bccdd5c38727c58e94cebe95bda0b5b195c61b9"
+            "sha256": "600ba844bff70f9736c156fe1a4e7dccf144050d4e2d853a0f29e289dd0ee88a"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.114.0/claude-agent-acp-linux-arm64.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.0/claude-agent-acp-linux-arm64.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "bca4bd38c506ee625bb9b596c97cd943618ea242df36bd8d4a781b9c610379a0"
+            "sha256": "551a8407b52ccc475aee66c3e6bda66fe386aa0f6f364781830d6d5203c33a9f"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.114.0/claude-agent-acp-linux-x64.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.0/claude-agent-acp-linux-x64.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "330fdfdccb85218f0d301589cb0743a40685578092b7fc67e21601bc6a017ad1"
+            "sha256": "1548a88e466df76b3db429c3da0cb68fd39148ad55a5e8d857a20ab809076a81"
           },
           "linux-aarch64-musl": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.114.0/claude-agent-acp-linux-arm64-musl.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.0/claude-agent-acp-linux-arm64-musl.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "301ee7421c0a87f5936549f4f8ca08326ba3739fdcb12339ff235a7efbd72ac5"
+            "sha256": "31d28fd9803e76c930b81cd6ee5d952e16041489d45a2c1c583b9deab6a00784"
           },
           "linux-x86_64-musl": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.114.0/claude-agent-acp-linux-x64-musl.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.0/claude-agent-acp-linux-x64-musl.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "05c2258785f93ae65b7b7f24a7a6ff3d93ac8049c1cc62f3021c2ad06614f045"
+            "sha256": "92405cef603e45cf97f204a1db98c7aa31cf0c536fa15d142621fac26a819266"
           }
         },
         "npx": {
-          "package": "@agentclientprotocol/claude-agent-acp@0.114.0"
+          "package": "@agentclientprotocol/claude-agent-acp@0.115.0"
         }
       },
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/claude-acp.svg"
@@ -315,7 +315,7 @@
     {
       "id": "codebuddy-code",
       "name": "Codebuddy Code",
-      "version": "2.188.1",
+      "version": "2.189.0",
       "description": "Tencent Cloud's official intelligent coding tool",
       "website": "https://www.codebuddy.cn/cli/",
       "authors": [
@@ -325,7 +325,7 @@
       "license_url": "https://www.codebuddy.cn/agreement/",
       "distribution": {
         "npx": {
-          "package": "@tencent-ai/codebuddy-code@2.188.1",
+          "package": "@tencent-ai/codebuddy-code@2.189.0",
           "args": [
             "--acp"
           ]
@@ -769,7 +769,7 @@
     {
       "id": "github-copilot-cli",
       "name": "GitHub Copilot",
-      "version": "1.0.120",
+      "version": "1.0.121",
       "description": "GitHub's AI pair programmer",
       "repository": "https://github.com/github/copilot-cli",
       "website": "https://github.com/features/copilot/cli/",
@@ -780,7 +780,7 @@
       "license_url": "https://github.com/github/copilot-cli/blob/main/LICENSE.md",
       "distribution": {
         "npx": {
-          "package": "@github/copilot@1.0.120",
+          "package": "@github/copilot@1.0.121",
           "args": [
             "--acp"
           ]
@@ -883,7 +883,7 @@
     {
       "id": "grok-build",
       "name": "Grok Build",
-      "version": "1.0.103",
+      "version": "1.0.104",
       "description": "xAI's coding agent and CLI",
       "website": "https://x.ai/cli",
       "authors": [
@@ -893,7 +893,7 @@
       "license_url": "https://x.ai/legal/terms-of-service",
       "distribution": {
         "npx": {
-          "package": "@xai-official/grok@1.0.103",
+          "package": "@xai-official/grok@1.0.104",
           "args": [
             "agent",
             "stdio"
@@ -968,7 +968,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4294.1",
+      "version": "4295.1",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -980,42 +980,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4294.1/junie-nightly-4294.1-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4295.1/junie-nightly-4295.1-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4294.1/junie-nightly-4294.1-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4295.1/junie-nightly-4295.1-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4294.1/junie-nightly-4294.1-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4295.1/junie-nightly-4295.1-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4294.1/junie-nightly-4294.1-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4295.1/junie-nightly-4295.1-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4294.1/junie-nightly-4294.1-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4295.1/junie-nightly-4295.1-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4294.1/junie-nightly-4294.1-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4295.1/junie-nightly-4295.1-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
@@ -1108,7 +1108,7 @@
     {
       "id": "kimchi",
       "name": "Kimchi",
-      "version": "1.46.1",
+      "version": "1.47.1",
       "description": "Coding agent powered by multi-model orchestration",
       "repository": "https://github.com/getkimchi/kimchi",
       "website": "https://kimchi.dev",
@@ -1120,8 +1120,8 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.46.1/kimchi_darwin_arm64.tar.gz",
-            "sha256": "3877ecfe533b8002ce72a6e09a56c220757ad7ca0cf6865c5ad8266877d56abb",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.47.1/kimchi_darwin_arm64.tar.gz",
+            "sha256": "7929e49034d9f03997c5b2e7a9fad03b614bd13ee65f0663714fc6da8810c4f4",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1129,8 +1129,8 @@
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.46.1/kimchi_darwin_amd64.tar.gz",
-            "sha256": "fb39ffda1d522e658cbc90238ad84af33e61f2a3c3ac767c8800441b6987071c",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.47.1/kimchi_darwin_amd64.tar.gz",
+            "sha256": "d605b2c67bf1c443f03b15019c7b8a7be37138ecf6ff854ca9b00f7d755a7087",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1138,8 +1138,8 @@
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.46.1/kimchi_linux_arm64.tar.gz",
-            "sha256": "e066bf133d91d81dcfbfae7ec73ecc762b96608683d392f90c8ce97a2f7ebb03",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.47.1/kimchi_linux_arm64.tar.gz",
+            "sha256": "0a1cdf5f853a57efae6591a0cc0c227cb032f0bb5fe42e733d6490eec2847fc5",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1147,8 +1147,8 @@
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.46.1/kimchi_linux_amd64.tar.gz",
-            "sha256": "d2e87f475b9d533ec0fd20781dd4a59d52a2e5cf8a2bec383ce8e66045c87b1b",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.47.1/kimchi_linux_amd64.tar.gz",
+            "sha256": "f01af28be10f404de225691044c0948e9473bd65c0b9a27ea0bc1165b05c6f11",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1156,8 +1156,8 @@
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.46.1/kimchi_windows_amd64.zip",
-            "sha256": "b77c6f4778559613032a7c47635dc3c78b15a94b28c43cb321da580176cb510e",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.47.1/kimchi_windows_amd64.zip",
+            "sha256": "32506dd245e6b0c014857db1e3d53976cf118183efd1cc4f55f213d63a941d35",
             "cmd": "./bin/kimchi.exe",
             "args": [
               "--mode",
@@ -1755,7 +1755,7 @@
     {
       "id": "qoder",
       "name": "Qoder CLI",
-      "version": "1.1.105",
+      "version": "1.1.106",
       "description": "AI coding assistant with agentic capabilities",
       "website": "https://qoder.com",
       "authors": [
@@ -1766,7 +1766,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/qoder.svg",
       "distribution": {
         "npx": {
-          "package": "@qoder-ai/qodercli@1.1.105",
+          "package": "@qoder-ai/qodercli@1.1.106",
           "args": [
             "--acp"
           ]
