@@ -592,7 +592,7 @@
     {
       "id": "devin",
       "name": "Devin",
-      "version": "3000.16.11",
+      "version": "3000.16.16",
       "description": "Devin CLI coding agent by Cognition",
       "website": "https://docs.devin.ai/cli",
       "authors": [
@@ -604,42 +604,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://static.devin.ai/cli/3000.16.11/devin-3000.16.11-aarch64-apple-darwin.tar.gz",
+            "archive": "https://static.devin.ai/cli/3000.16.16/devin-3000.16.16-aarch64-apple-darwin.tar.gz",
             "cmd": "./bin/devin",
             "args": [
               "acp"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://static.devin.ai/cli/3000.16.11/devin-3000.16.11-x86_64-apple-darwin.tar.gz",
+            "archive": "https://static.devin.ai/cli/3000.16.16/devin-3000.16.16-x86_64-apple-darwin.tar.gz",
             "cmd": "./bin/devin",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://static.devin.ai/cli/3000.16.11/devin-3000.16.11-aarch64-unknown-linux.tar.gz",
+            "archive": "https://static.devin.ai/cli/3000.16.16/devin-3000.16.16-aarch64-unknown-linux.tar.gz",
             "cmd": "./bin/devin",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://static.devin.ai/cli/3000.16.11/devin-3000.16.11-x86_64-unknown-linux.tar.gz",
+            "archive": "https://static.devin.ai/cli/3000.16.16/devin-3000.16.16-x86_64-unknown-linux.tar.gz",
             "cmd": "./bin/devin",
             "args": [
               "acp"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://static.devin.ai/cli/3000.16.11/devin-3000.16.11-aarch64-pc-windows.zip",
+            "archive": "https://static.devin.ai/cli/3000.16.16/devin-3000.16.16-aarch64-pc-windows.zip",
             "cmd": "./bin\\devin.exe",
             "args": [
               "acp"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://static.devin.ai/cli/3000.16.11/devin-3000.16.11-x86_64-pc-windows.zip",
+            "archive": "https://static.devin.ai/cli/3000.16.16/devin-3000.16.16-x86_64-pc-windows.zip",
             "cmd": "./bin\\devin.exe",
             "args": [
               "acp"
@@ -673,7 +673,7 @@
     {
       "id": "dirac",
       "name": "Dirac",
-      "version": "0.6.3",
+      "version": "0.6.4",
       "description": "Reduces API costs by more than 50%, produces better and faster work. Uses Hash anchored parallel edits, AST manipulation and a whole lot of neat optimizations. Fully Open Source.",
       "repository": "https://github.com/dirac-run/dirac",
       "website": "https://dirac.run",
@@ -685,7 +685,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/dirac.svg",
       "distribution": {
         "npx": {
-          "package": "dirac-cli@0.6.3",
+          "package": "dirac-cli@0.6.4",
           "args": [
             "--acp"
           ]
@@ -695,7 +695,7 @@
     {
       "id": "factory-droid",
       "name": "Factory Droid",
-      "version": "1.26.0",
+      "version": "1.27.0",
       "description": "Factory Droid - AI coding agent powered by Factory AI",
       "website": "https://factory.ai/product/cli",
       "authors": [
@@ -705,7 +705,7 @@
       "license_url": "https://factory.ai/legal/terms",
       "distribution": {
         "npx": {
-          "package": "droid@1.26.0",
+          "package": "droid@1.27.0",
           "args": [
             "exec",
             "--output-format",
@@ -769,7 +769,7 @@
     {
       "id": "github-copilot-cli",
       "name": "GitHub Copilot",
-      "version": "1.0.119",
+      "version": "1.0.120",
       "description": "GitHub's AI pair programmer",
       "repository": "https://github.com/github/copilot-cli",
       "website": "https://github.com/features/copilot/cli/",
@@ -780,7 +780,7 @@
       "license_url": "https://github.com/github/copilot-cli/blob/main/LICENSE.md",
       "distribution": {
         "npx": {
-          "package": "@github/copilot@1.0.119",
+          "package": "@github/copilot@1.0.120",
           "args": [
             "--acp"
           ]
@@ -968,7 +968,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4290.1",
+      "version": "4294.1",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -980,42 +980,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4290.1/junie-nightly-4290.1-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4294.1/junie-nightly-4294.1-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4290.1/junie-nightly-4290.1-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4294.1/junie-nightly-4294.1-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4290.1/junie-nightly-4290.1-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4294.1/junie-nightly-4294.1-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4290.1/junie-nightly-4290.1-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4294.1/junie-nightly-4294.1-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4290.1/junie-nightly-4290.1-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4294.1/junie-nightly-4294.1-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4290.1/junie-nightly-4290.1-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4294.1/junie-nightly-4294.1-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
@@ -1108,7 +1108,7 @@
     {
       "id": "kimchi",
       "name": "Kimchi",
-      "version": "1.45.0",
+      "version": "1.46.1",
       "description": "Coding agent powered by multi-model orchestration",
       "repository": "https://github.com/getkimchi/kimchi",
       "website": "https://kimchi.dev",
@@ -1120,8 +1120,8 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.45.0/kimchi_darwin_arm64.tar.gz",
-            "sha256": "ad4f5ed2c8ccd79a668ffd1cdde918cb67dc786f89da33fe2258ff042f03ae29",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.46.1/kimchi_darwin_arm64.tar.gz",
+            "sha256": "3877ecfe533b8002ce72a6e09a56c220757ad7ca0cf6865c5ad8266877d56abb",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1129,8 +1129,8 @@
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.45.0/kimchi_darwin_amd64.tar.gz",
-            "sha256": "ee77e4b61c34f4d3e7c6ff4f5471410fa55a76acd6edd88751af1aeb6ec1f8b3",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.46.1/kimchi_darwin_amd64.tar.gz",
+            "sha256": "fb39ffda1d522e658cbc90238ad84af33e61f2a3c3ac767c8800441b6987071c",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1138,8 +1138,8 @@
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.45.0/kimchi_linux_arm64.tar.gz",
-            "sha256": "1405aa2927da7ff831abd0d11aefc85adbe42a12166d6e98ba78f8556948efb9",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.46.1/kimchi_linux_arm64.tar.gz",
+            "sha256": "e066bf133d91d81dcfbfae7ec73ecc762b96608683d392f90c8ce97a2f7ebb03",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1147,8 +1147,8 @@
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.45.0/kimchi_linux_amd64.tar.gz",
-            "sha256": "f7e7c6c5cf553f860b444932ab374459dccd5478b7aeb9686c47617d12ad2868",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.46.1/kimchi_linux_amd64.tar.gz",
+            "sha256": "d2e87f475b9d533ec0fd20781dd4a59d52a2e5cf8a2bec383ce8e66045c87b1b",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1156,8 +1156,8 @@
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.45.0/kimchi_windows_amd64.zip",
-            "sha256": "1be14aeb71ed03dcf5c07b96d69b4fbefeaa913f15f1be102e80442f56ca643e",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.46.1/kimchi_windows_amd64.zip",
+            "sha256": "b77c6f4778559613032a7c47635dc3c78b15a94b28c43cb321da580176cb510e",
             "cmd": "./bin/kimchi.exe",
             "args": [
               "--mode",
@@ -1251,7 +1251,7 @@
     {
       "id": "kiro",
       "name": "Kiro CLI",
-      "version": "3.8.1",
+      "version": "3.8.2",
       "description": "The Kiro coding agent",
       "repository": "https://github.com/kirodotdev/Kiro",
       "website": "https://kiro.dev/docs/cli/acp/",
@@ -1263,48 +1263,48 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.8.1/kirocli-universal-darwin.tar.gz",
-            "sha256": "55e0e97484c6557c9fdd230609780f3aeed24d22f7d4a3db3c18fec5c26bf101",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.8.2/kirocli-universal-darwin.tar.gz",
+            "sha256": "b143e864ea265e7e163aa2954f229f76963a09d84bfd599025ecc61338e82778",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.8.1/kirocli-universal-darwin.tar.gz",
-            "sha256": "55e0e97484c6557c9fdd230609780f3aeed24d22f7d4a3db3c18fec5c26bf101",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.8.2/kirocli-universal-darwin.tar.gz",
+            "sha256": "b143e864ea265e7e163aa2954f229f76963a09d84bfd599025ecc61338e82778",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.8.1/kirocli-aarch64-linux.tar.gz",
-            "sha256": "5ab151c4733758073b50ff9a5081d4af82cd1d975257c9105fafad463a21d8b3",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.8.2/kirocli-aarch64-linux.tar.gz",
+            "sha256": "9c7845697cb20c2024dcba38e73f330336a6d9aaad44b955da0495f7aff0c7b7",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.8.1/kirocli-x86_64-linux.tar.gz",
-            "sha256": "1c7eaf812f8dc2bdb69bc514292a6b2ed6f5b42ccb70d9062fcf8c41df44e2c1",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.8.2/kirocli-x86_64-linux.tar.gz",
+            "sha256": "70f35929ff171198e99e498ef405c50f3a589b393c832623a4fe7a90b9963aa1",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64-musl": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.8.1/kirocli-aarch64-linux-musl.zip",
-            "sha256": "9fde187a4a1390f62acb9bd64dc50e0a4db269014abd48a79e75338f62ba3072",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.8.2/kirocli-aarch64-linux-musl.zip",
+            "sha256": "29649dc29eaed38248d974d180682a1b41b96b64fc2b09ba365bdd23a9cdaa67",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64-musl": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.8.1/kirocli-x86_64-linux-musl.zip",
-            "sha256": "2c62e500ac10bd43a10ada9872887e388032badd441033ba2a71eefe575661e9",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.8.2/kirocli-x86_64-linux-musl.zip",
+            "sha256": "dcb4204a50cb0b643b3587667401fd00cc1e65b4940da750c1078a216a11f90a",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
@@ -1359,7 +1359,7 @@
     {
       "id": "mistral-vibe",
       "name": "Mistral Vibe",
-      "version": "3.2.0",
+      "version": "3.2.1",
       "description": "Mistral's open-source coding assistant",
       "repository": "https://github.com/mistralai/mistral-vibe",
       "website": "https://mistral.ai/products/vibe",
@@ -1372,29 +1372,29 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.0/vibe-acp-darwin-aarch64-3.2.0.tar.gz",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-darwin-aarch64-3.2.1.tar.gz",
             "cmd": "./vibe-acp",
-            "sha256": "3427003aa8d6a06c9a65b0d4e438187f0ac7aabe0d0eb5441fe78005d928eaf2"
+            "sha256": "7be49464557dd0390843b55b325a6825beba91e0f55d103b89512f8def58a9d9"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.0/vibe-acp-darwin-x86_64-3.2.0.tar.gz",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-darwin-x86_64-3.2.1.tar.gz",
             "cmd": "./vibe-acp",
-            "sha256": "0723dcde2562131381fcc9229b47f7e51948c0b275aa348d5928dea35b5e411b"
+            "sha256": "2fe832a77db44904eef8954d8b999078a751a3efd87a7056f68bdaecc1d76a54"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.0/vibe-acp-linux-aarch64-3.2.0.tar.gz",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-linux-aarch64-3.2.1.tar.gz",
             "cmd": "./vibe-acp",
-            "sha256": "e3293694474efe4a69226f29c3237cd6646a50f1ee9b87a5a5989dce694d08a0"
+            "sha256": "b5568283e688df7f08a29e40d467a0203e49d61217ea4b74a7941f745f1cca1c"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.0/vibe-acp-linux-x86_64-3.2.0.tar.gz",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-linux-x86_64-3.2.1.tar.gz",
             "cmd": "./vibe-acp",
-            "sha256": "ce794df91ba1ec189369e85405500424965c356104e0ba20e6ac865196565777"
+            "sha256": "fceedafb68d3ada5825ff87641ec633237914c6374a2282a594d2b6af29823a1"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.0/vibe-acp-windows-x86_64-3.2.0.zip",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-windows-x86_64-3.2.1.zip",
             "cmd": "./vibe-acp.exe",
-            "sha256": "3debbd8bb287560f60cadef656aeab93d2b8bbfe60e1cf2f7a1569aaa04f0f00"
+            "sha256": "fa6b47506d223d0d54900c48f32e6d36d38993782068e24a76626c1d07a2ba55"
           }
         }
       }
@@ -1776,7 +1776,7 @@
     {
       "id": "qwen-code",
       "name": "Qwen Code",
-      "version": "0.29.3",
+      "version": "0.29.4",
       "description": "Alibaba's Qwen coding assistant",
       "repository": "https://github.com/QwenLM/qwen-code",
       "website": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
@@ -1787,7 +1787,7 @@
       "license_url": "https://github.com/QwenLM/qwen-code/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@qwen-code/qwen-code@0.29.3",
+          "package": "@qwen-code/qwen-code@0.29.4",
           "args": [
             "--acp",
             "--experimental-skills"
