@@ -315,7 +315,7 @@
     {
       "id": "codebuddy-code",
       "name": "Codebuddy Code",
-      "version": "2.189.0",
+      "version": "2.190.0",
       "description": "Tencent Cloud's official intelligent coding tool",
       "website": "https://www.codebuddy.cn/cli/",
       "authors": [
@@ -325,7 +325,7 @@
       "license_url": "https://www.codebuddy.cn/agreement/",
       "distribution": {
         "npx": {
-          "package": "@tencent-ai/codebuddy-code@2.189.0",
+          "package": "@tencent-ai/codebuddy-code@2.190.0",
           "args": [
             "--acp"
           ]
@@ -747,7 +747,7 @@
     {
       "id": "gemini",
       "name": "Gemini CLI",
-      "version": "0.72.0",
+      "version": "0.72.1",
       "description": "Google's official CLI for Gemini",
       "repository": "https://github.com/google-gemini/gemini-cli",
       "website": "https://geminicli.com",
@@ -758,7 +758,7 @@
       "license_url": "https://github.com/google-gemini/gemini-cli/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@google/gemini-cli@0.72.0",
+          "package": "@google/gemini-cli@0.72.1",
           "args": [
             "--acp"
           ]
@@ -769,7 +769,7 @@
     {
       "id": "github-copilot-cli",
       "name": "GitHub Copilot",
-      "version": "1.0.121",
+      "version": "1.0.122",
       "description": "GitHub's AI pair programmer",
       "repository": "https://github.com/github/copilot-cli",
       "website": "https://github.com/features/copilot/cli/",
@@ -780,7 +780,7 @@
       "license_url": "https://github.com/github/copilot-cli/blob/main/LICENSE.md",
       "distribution": {
         "npx": {
-          "package": "@github/copilot@1.0.121",
+          "package": "@github/copilot@1.0.122",
           "args": [
             "--acp"
           ]
@@ -791,7 +791,7 @@
     {
       "id": "gitlab-duo",
       "name": "GitLab Duo",
-      "version": "10.5.0",
+      "version": "10.7.0",
       "description": "Use the GitLab Duo CLI as a coding agent in your editor (experimental)",
       "repository": "https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp",
       "website": "https://docs.gitlab.com/user/gitlab_duo_cli/use/#use-the-gitlab-duo-cli-in-an-acp-client",
@@ -804,52 +804,52 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.5.0/duo-darwin-arm64",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.7.0/duo-darwin-arm64",
             "cmd": "./duo-darwin-arm64",
             "args": [
               "acp"
             ],
-            "sha256": "e333b290046fef511e275a833a450c3fe159da26a994306f97a1af068a4314bd"
+            "sha256": "7d5a3824a53511c9b6f58e24c67895ceff866fcbbbc710b7246997e4e3c6599c"
           },
           "darwin-x86_64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.5.0/duo-darwin-x64-baseline",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.7.0/duo-darwin-x64-baseline",
             "cmd": "./duo-darwin-x64-baseline",
             "args": [
               "acp"
             ],
-            "sha256": "28b9675c123e9ab21ad708cf123d02e06d3d68bed0a211b4616b01b06b0f7721"
+            "sha256": "1ac3dd8f7623b3d808297c78cb875c119bc028987296a9ff443c97d6a1b7dcbf"
           },
           "linux-aarch64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.5.0/duo-linux-arm64",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.7.0/duo-linux-arm64",
             "cmd": "./duo-linux-arm64",
             "args": [
               "acp"
             ],
-            "sha256": "794b10ed6dec5b48a6f1d466a3aedbfea96efbd3bb3d0c943dcef42baa21e07b"
+            "sha256": "011444bf9fc54ebf31a07a24413cb7fd83ce075cf070635fd5d66ebb12183a51"
           },
           "linux-x86_64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.5.0/duo-linux-x64",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.7.0/duo-linux-x64",
             "cmd": "./duo-linux-x64",
             "args": [
               "acp"
             ],
-            "sha256": "d5791bdd606ca816ce62145593cb54ad06460a322f28f3901b8ec3c9f27d5535"
+            "sha256": "93a155cf3ed56969a110f657827c1ce71b876f719bd21170a9e71b97c6b22163"
           },
           "windows-aarch64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.5.0/duo-windows-arm64.exe",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.7.0/duo-windows-arm64.exe",
             "cmd": "./duo-windows-arm64.exe",
             "args": [
               "acp"
             ],
-            "sha256": "105403778f93b6e95144018d3978aa3c28ea7ca526aad7d58b8b66b3ec879f22"
+            "sha256": "8a460cfd1c7c072932cc79009c3b9eba2e4163a0c3a31787227292fbc3d5e0f3"
           },
           "windows-x86_64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.5.0/duo-windows-x64-baseline.exe",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.7.0/duo-windows-x64-baseline.exe",
             "cmd": "./duo-windows-x64-baseline.exe",
             "args": [
               "acp"
             ],
-            "sha256": "d03c3da882d1994a44d4a529a00ef9cf08756f8f4dde499269381ebb5596f207"
+            "sha256": "0f0c9afc74eb8da19821c59f1e91ff8af1a70b1ad2ae63159e175649ce3d9374"
           }
         }
       }
@@ -875,7 +875,7 @@
     {
       "id": "goose",
       "name": "goose",
-      "version": "1.61.1",
+      "version": "1.62.0",
       "description": "A local, extensible, open source AI agent that automates engineering tasks",
       "repository": "https://github.com/block/goose",
       "website": "https://block.github.io/goose/",
@@ -887,60 +887,60 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/block/goose/releases/download/v1.61.1/goose-aarch64-apple-darwin.tar.bz2",
+            "archive": "https://github.com/block/goose/releases/download/v1.62.0/goose-aarch64-apple-darwin.tar.bz2",
             "cmd": "./goose",
             "args": [
               "acp"
             ],
-            "sha256": "1da551c55be746369e4af58bc6eb5e9dd67fb5ce682cb8683246e0c7dda1d0dc"
+            "sha256": "d0ee03d99c9d46bc3d4f8caaf8a6fdee8dd2873fadc24abe84c76e87fd9f0104"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/block/goose/releases/download/v1.61.1/goose-x86_64-apple-darwin.tar.bz2",
+            "archive": "https://github.com/block/goose/releases/download/v1.62.0/goose-x86_64-apple-darwin.tar.bz2",
             "cmd": "./goose",
             "args": [
               "acp"
             ],
-            "sha256": "3887fe49b549d517cd3518ab55ae2a5257ba11a3d4664fa1c3adf49197b2f585"
+            "sha256": "515cd8b6249e8ae638de36bebf814d209aadf9336c27f7dabe869f9d9172a2eb"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/block/goose/releases/download/v1.61.1/goose-aarch64-unknown-linux-gnu.tar.bz2",
+            "archive": "https://github.com/block/goose/releases/download/v1.62.0/goose-aarch64-unknown-linux-gnu.tar.bz2",
             "cmd": "./goose",
             "args": [
               "acp"
             ],
-            "sha256": "57a5480c7d71c49fb1e1153bb24f08511c2b58cb467babd7659b7020967a4067"
+            "sha256": "f80b036eab623a0af7f51a56b73b0b3579844317cbec6fd1593b72794789d2f2"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/block/goose/releases/download/v1.61.1/goose-x86_64-unknown-linux-gnu.tar.bz2",
+            "archive": "https://github.com/block/goose/releases/download/v1.62.0/goose-x86_64-unknown-linux-gnu.tar.bz2",
             "cmd": "./goose",
             "args": [
               "acp"
             ],
-            "sha256": "34cd9a484a15564d3f462843359d24e4964ae328be3625024003d29f318e586c"
+            "sha256": "f161f421c5ccf604b344d750dbeab85fa1b651a2fe6ea6e697f0b7a0762acdb2"
           },
           "linux-aarch64-musl": {
-            "archive": "https://github.com/block/goose/releases/download/v1.61.1/goose-aarch64-unknown-linux-musl.tar.bz2",
+            "archive": "https://github.com/block/goose/releases/download/v1.62.0/goose-aarch64-unknown-linux-musl.tar.bz2",
             "cmd": "./goose",
             "args": [
               "acp"
             ],
-            "sha256": "5922d671dc5b2c6c78226656c5aa81b80bf24f7b98e284eca8e787638c366a8c"
+            "sha256": "51a01b390d6175e8792cedb8cddac37909a6646c4836db7c5589696cbec2ae48"
           },
           "linux-x86_64-musl": {
-            "archive": "https://github.com/block/goose/releases/download/v1.61.1/goose-x86_64-unknown-linux-musl.tar.bz2",
+            "archive": "https://github.com/block/goose/releases/download/v1.62.0/goose-x86_64-unknown-linux-musl.tar.bz2",
             "cmd": "./goose",
             "args": [
               "acp"
             ],
-            "sha256": "ff0afec001b02a699ef4b9c23734f630c9b3039fc04c06e4e5c31ff5391eee73"
+            "sha256": "9ac44fb6fc40325683dfcd58fe6948c44e412168fff0e2ac29fa6de386489bc7"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/block/goose/releases/download/v1.61.1/goose-x86_64-pc-windows-msvc.zip",
+            "archive": "https://github.com/block/goose/releases/download/v1.62.0/goose-x86_64-pc-windows-msvc.zip",
             "cmd": "./goose-package\\goose.exe",
             "args": [
               "acp"
             ],
-            "sha256": "960d884257d107fafb5dd46170ade1dc07cfd9d0e5562949e9b1d8a31cf14055"
+            "sha256": "918cc14ba4c9c07683ee99492c2e0e0ea3d229c76fba359e8c4318bf64141207"
           }
         }
       },
@@ -949,7 +949,7 @@
     {
       "id": "grok-build",
       "name": "Grok Build",
-      "version": "1.0.106",
+      "version": "1.0.107",
       "description": "xAI's coding agent and CLI",
       "website": "https://x.ai/cli",
       "authors": [
@@ -959,7 +959,7 @@
       "license_url": "https://x.ai/legal/terms-of-service",
       "distribution": {
         "npx": {
-          "package": "@xai-official/grok@1.0.106",
+          "package": "@xai-official/grok@1.0.107",
           "args": [
             "agent",
             "stdio"
@@ -1034,7 +1034,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4307.1",
+      "version": "4308.1",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -1046,42 +1046,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4307.1/junie-nightly-4307.1-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4308.1/junie-nightly-4308.1-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4307.1/junie-nightly-4307.1-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4308.1/junie-nightly-4308.1-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4307.1/junie-nightly-4307.1-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4308.1/junie-nightly-4308.1-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4307.1/junie-nightly-4307.1-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4308.1/junie-nightly-4308.1-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4307.1/junie-nightly-4307.1-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4308.1/junie-nightly-4308.1-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4307.1/junie-nightly-4307.1-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4308.1/junie-nightly-4308.1-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
@@ -1174,7 +1174,7 @@
     {
       "id": "kimchi",
       "name": "Kimchi",
-      "version": "1.47.1",
+      "version": "1.49.1",
       "description": "Coding agent powered by multi-model orchestration",
       "repository": "https://github.com/getkimchi/kimchi",
       "website": "https://kimchi.dev",
@@ -1186,8 +1186,8 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.47.1/kimchi_darwin_arm64.tar.gz",
-            "sha256": "7929e49034d9f03997c5b2e7a9fad03b614bd13ee65f0663714fc6da8810c4f4",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.49.1/kimchi_darwin_arm64.tar.gz",
+            "sha256": "6f3b445a5d890c1b225cfe9abd156f300b3724c3d4d3f7428bc6f0a49f78ac35",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1195,8 +1195,8 @@
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.47.1/kimchi_darwin_amd64.tar.gz",
-            "sha256": "d605b2c67bf1c443f03b15019c7b8a7be37138ecf6ff854ca9b00f7d755a7087",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.49.1/kimchi_darwin_amd64.tar.gz",
+            "sha256": "86b64fb670cd5ee22f809e8fb34f07046b9aaa96752b817eb582dfdc66cbfd70",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1204,8 +1204,8 @@
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.47.1/kimchi_linux_arm64.tar.gz",
-            "sha256": "0a1cdf5f853a57efae6591a0cc0c227cb032f0bb5fe42e733d6490eec2847fc5",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.49.1/kimchi_linux_arm64.tar.gz",
+            "sha256": "4753e9c5e36474eee7a5d58e9757af8b67221c95042b5ef8a7fe430bd42eb63e",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1213,8 +1213,8 @@
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.47.1/kimchi_linux_amd64.tar.gz",
-            "sha256": "f01af28be10f404de225691044c0948e9473bd65c0b9a27ea0bc1165b05c6f11",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.49.1/kimchi_linux_amd64.tar.gz",
+            "sha256": "111ba4e4739e96decde2ff4af1dd6808604b053ff461fe5e7956b052fca164ca",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1222,8 +1222,8 @@
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.47.1/kimchi_windows_amd64.zip",
-            "sha256": "32506dd245e6b0c014857db1e3d53976cf118183efd1cc4f55f213d63a941d35",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.49.1/kimchi_windows_amd64.zip",
+            "sha256": "9d0b58a85c4344334164bb84a14a6b1616f9f73c5683d4f5686596f4943b4a0f",
             "cmd": "./bin/kimchi.exe",
             "args": [
               "--mode",
@@ -1295,7 +1295,7 @@
     {
       "id": "kimi-code",
       "name": "Kimi Code",
-      "version": "2.9.0",
+      "version": "2.9.1",
       "description": "Moonshot AI's next-gen coding agent",
       "repository": "https://github.com/MoonshotAI/kimi-code",
       "website": "https://moonshotai.github.io/kimi-code/",
@@ -1306,7 +1306,7 @@
       "license_url": "https://github.com/MoonshotAI/kimi-code/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@moonshot-ai/kimi-code@2.9.0",
+          "package": "@moonshot-ai/kimi-code@2.9.1",
           "args": [
             "acp"
           ]
@@ -1383,7 +1383,7 @@
     {
       "id": "minimax-code",
       "name": "MiniMax Code",
-      "version": "0.8.4",
+      "version": "0.8.5",
       "description": "MiniMax Code is an AI coding agent with Agent Client Protocol support.",
       "website": "https://agent.minimax.io",
       "authors": [
@@ -1393,7 +1393,7 @@
       "license_url": "https://agent.minimax.io/doc/en/terms-of-service.html",
       "distribution": {
         "npx": {
-          "package": "@minimax-ai/code-acp@0.8.4",
+          "package": "@minimax-ai/code-acp@0.8.5",
           "args": [
             "acp"
           ]
@@ -1821,7 +1821,7 @@
     {
       "id": "qoder",
       "name": "Qoder CLI",
-      "version": "1.1.106",
+      "version": "1.1.107",
       "description": "AI coding assistant with agentic capabilities",
       "website": "https://qoder.com",
       "authors": [
@@ -1832,7 +1832,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/qoder.svg",
       "distribution": {
         "npx": {
-          "package": "@qoder-ai/qodercli@1.1.106",
+          "package": "@qoder-ai/qodercli@1.1.107",
           "args": [
             "--acp"
           ]
@@ -1842,7 +1842,7 @@
     {
       "id": "qwen-code",
       "name": "Qwen Code",
-      "version": "0.29.5",
+      "version": "0.29.6",
       "description": "Alibaba's Qwen coding assistant",
       "repository": "https://github.com/QwenLM/qwen-code",
       "website": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
@@ -1853,7 +1853,7 @@
       "license_url": "https://github.com/QwenLM/qwen-code/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@qwen-code/qwen-code@0.29.5",
+          "package": "@qwen-code/qwen-code@0.29.6",
           "args": [
             "--acp",
             "--experimental-skills"
