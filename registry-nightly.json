@@ -241,7 +241,7 @@
     {
       "id": "claude-acp",
       "name": "Claude Agent",
-      "version": "0.115.0",
+      "version": "0.115.1",
       "description": "ACP wrapper for Anthropic's Claude",
       "repository": "https://github.com/agentclientprotocol/claude-agent-acp",
       "authors": [
@@ -254,38 +254,38 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.0/claude-agent-acp-darwin-arm64.zip",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.1/claude-agent-acp-darwin-arm64.zip",
             "cmd": "./claude-agent-acp",
-            "sha256": "5aa6e9aa68b68a4e6a450442e886fb066fe5b50f4c964b5879a47027e1d407ce"
+            "sha256": "7f2e4e0ab0a6aebccf1a1cf361b32ebc57a98c9f5098e2966beedebca55451b1"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.0/claude-agent-acp-darwin-x64.zip",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.1/claude-agent-acp-darwin-x64.zip",
             "cmd": "./claude-agent-acp",
-            "sha256": "600ba844bff70f9736c156fe1a4e7dccf144050d4e2d853a0f29e289dd0ee88a"
+            "sha256": "284fd393a93d295890e07daa4264e8a1efb285cad73ba158674fe314f14f8c5e"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.0/claude-agent-acp-linux-arm64.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.1/claude-agent-acp-linux-arm64.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "551a8407b52ccc475aee66c3e6bda66fe386aa0f6f364781830d6d5203c33a9f"
+            "sha256": "d3592c8a45222e90e6e9f906761cbaf8a803b7eab3cc6840017af912c8cfcf77"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.0/claude-agent-acp-linux-x64.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.1/claude-agent-acp-linux-x64.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "1548a88e466df76b3db429c3da0cb68fd39148ad55a5e8d857a20ab809076a81"
+            "sha256": "a0b1b4e23c3472643cd0bd82097ec19ff3e83296e46cd09fa46cd8be0a9c2436"
           },
           "linux-aarch64-musl": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.0/claude-agent-acp-linux-arm64-musl.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.1/claude-agent-acp-linux-arm64-musl.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "31d28fd9803e76c930b81cd6ee5d952e16041489d45a2c1c583b9deab6a00784"
+            "sha256": "1fb4a11a1a57772550a8aed8653c5cd5eb1e80a863f3ba17cab363516d736f01"
           },
           "linux-x86_64-musl": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.0/claude-agent-acp-linux-x64-musl.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.115.1/claude-agent-acp-linux-x64-musl.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "92405cef603e45cf97f204a1db98c7aa31cf0c536fa15d142621fac26a819266"
+            "sha256": "24ff2f81e808fffb34700abaf6cc685026bb48e35fdb0bcc705ea5da21e2a698"
           }
         },
         "npx": {
-          "package": "@agentclientprotocol/claude-agent-acp@0.115.0"
+          "package": "@agentclientprotocol/claude-agent-acp@0.115.1"
         }
       },
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/claude-acp.svg"
@@ -789,6 +789,72 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/github-copilot-cli.svg"
     },
     {
+      "id": "gitlab-duo",
+      "name": "GitLab Duo",
+      "version": "10.5.0",
+      "description": "Use the GitLab Duo CLI as a coding agent in your editor (experimental)",
+      "repository": "https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp",
+      "website": "https://docs.gitlab.com/user/gitlab_duo_cli/use/#use-the-gitlab-duo-cli-in-an-acp-client",
+      "authors": [
+        "GitLab"
+      ],
+      "license": "MIT",
+      "license_url": "https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp/-/blob/main/LICENSE",
+      "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/gitlab-duo.svg",
+      "distribution": {
+        "binary": {
+          "darwin-aarch64": {
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.5.0/duo-darwin-arm64",
+            "cmd": "./duo-darwin-arm64",
+            "args": [
+              "acp"
+            ],
+            "sha256": "e333b290046fef511e275a833a450c3fe159da26a994306f97a1af068a4314bd"
+          },
+          "darwin-x86_64": {
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.5.0/duo-darwin-x64-baseline",
+            "cmd": "./duo-darwin-x64-baseline",
+            "args": [
+              "acp"
+            ],
+            "sha256": "28b9675c123e9ab21ad708cf123d02e06d3d68bed0a211b4616b01b06b0f7721"
+          },
+          "linux-aarch64": {
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.5.0/duo-linux-arm64",
+            "cmd": "./duo-linux-arm64",
+            "args": [
+              "acp"
+            ],
+            "sha256": "794b10ed6dec5b48a6f1d466a3aedbfea96efbd3bb3d0c943dcef42baa21e07b"
+          },
+          "linux-x86_64": {
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.5.0/duo-linux-x64",
+            "cmd": "./duo-linux-x64",
+            "args": [
+              "acp"
+            ],
+            "sha256": "d5791bdd606ca816ce62145593cb54ad06460a322f28f3901b8ec3c9f27d5535"
+          },
+          "windows-aarch64": {
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.5.0/duo-windows-arm64.exe",
+            "cmd": "./duo-windows-arm64.exe",
+            "args": [
+              "acp"
+            ],
+            "sha256": "105403778f93b6e95144018d3978aa3c28ea7ca526aad7d58b8b66b3ec879f22"
+          },
+          "windows-x86_64": {
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.5.0/duo-windows-x64-baseline.exe",
+            "cmd": "./duo-windows-x64-baseline.exe",
+            "args": [
+              "acp"
+            ],
+            "sha256": "d03c3da882d1994a44d4a529a00ef9cf08756f8f4dde499269381ebb5596f207"
+          }
+        }
+      }
+    },
+    {
       "id": "glm-acp-agent",
       "name": "GLM Agent",
       "version": "1.19.0",
@@ -968,7 +1034,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4304.1",
+      "version": "4306.1",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -980,42 +1046,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4304.1/junie-nightly-4304.1-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4306.1/junie-nightly-4306.1-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4304.1/junie-nightly-4304.1-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4306.1/junie-nightly-4306.1-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4304.1/junie-nightly-4304.1-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4306.1/junie-nightly-4306.1-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4304.1/junie-nightly-4304.1-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4306.1/junie-nightly-4306.1-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4304.1/junie-nightly-4304.1-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4306.1/junie-nightly-4306.1-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4304.1/junie-nightly-4304.1-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4306.1/junie-nightly-4306.1-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
