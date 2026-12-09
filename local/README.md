@@ -15,8 +15,12 @@ Installation scripts and update metadata for the Junie local model (on-device in
   the NVIDIA proprietary driver 580+. 
 
 On Windows and Linux only the first NVIDIA GPU is checked; VRAM of several GPUs
-is not combined. Models still have their own `min_vram` requirement, so a model
-requiring 24 GB is hidden from `--models` and cannot be selected on a 16 GB card.
+is not combined. On unified-memory NVIDIA Spark devices (compute capability
+`12.1` / RTX Spark / GB10), the installer accounts for shared system RAM rather
+than rejecting based on the small dedicated carveout (`nvidia-smi` reports only
+the carveout on Windows RTX Spark and `[N/A]` on Linux DGX Spark). Models still
+have their own `min_vram` requirement, so a model requiring 24 GB is hidden from
+`--models` and cannot be selected on a 16 GB card.
 Linux uses the same GGUF models as Windows. The Linux driver
 minimum is 580 because that is the Linux number of the release branch that
 Windows ships as 581. `nvidia-smi` ships only with the proprietary driver, so the

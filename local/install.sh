@@ -1367,15 +1367,62 @@ install_model_if_needed() {
   esac
 }
 
+is_spark_unified_gpu() {
+  local gpu_name="$1"
+  local compute_cap="$2"
+  if [ "$compute_cap" = "12.1" ]; then
+    return 0
+  fi
+  printf '%s' "$gpu_name" | grep -qiE '(^|[^a-z0-9])(rtx[[:space:]]+spark|gb10)([^a-z0-9]|$)'
+}
+
+resolve_linux_nvidia_memory() {
+  local gpu_name="$1"
+  local raw_vram="$2"
+  local compute_cap="$3"
+  local meminfo_path="${4:-/proc/meminfo}"
+  local mem_total_kb os_ram_mb
+  GPU_UNIFIED_MEM=false
+  GPU_VRAM_MB=0
+
+  if is_spark_unified_gpu "$gpu_name" "$compute_cap"; then
+    mem_total_kb=$(awk '/^MemTotal:/ {print $2; exit}' "$meminfo_path" 2>/dev/null || echo 0)
+    case "$mem_total_kb" in ''|*[!0-9]*) mem_total_kb=0 ;; esac
+    os_ram_mb=$((mem_total_kb / 1024))
+    case "$raw_vram" in
+      ''|*[!0-9]*)
+        if [ "$os_ram_mb" -gt 0 ] && { [ "$raw_vram" = "[N/A]" ] || [ "$raw_vram" = "N/A" ]; }; then
+          GPU_VRAM_MB="$os_ram_mb"
+          GPU_UNIFIED_MEM=true
+        fi
+        ;;
+      *)
+        if [ "$raw_vram" -gt 0 ]; then
+          GPU_VRAM_MB=$((raw_vram + os_ram_mb / 2))
+          GPU_UNIFIED_MEM=true
+        fi
+        ;;
+    esac
+  else
+    case "$raw_vram" in
+      ''|*[!0-9]*) GPU_VRAM_MB=0 ;;
+      *) GPU_VRAM_MB="$raw_vram" ;;
+    esac
+  fi
+}
+
+GPU_UNIFIED_MEM=false
 if [ "$LIST_MODELS" = true ] || [ "$CHECK_ENGINE_UPDATE" != true ]; then
   if [ "$OS_TYPE" = macos ]; then
     MEM_BYTES=$(sysctl -n hw.memsize 2>/dev/null || echo 0)
     MODEL_MEMORY_GB=$((MEM_BYTES / 1073741824))
     DEFAULT_MIN_VRAM=40
   else
-    GPU_INFO=$(nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader,nounits 2>/dev/null | head -1)
-    GPU_VRAM_MB=$(printf '%s' "$GPU_INFO" | cut -d',' -f2 | tr -d '[:space:]')
-    case "$GPU_VRAM_MB" in ''|*[!0-9]*) GPU_VRAM_MB=0 ;; esac
+    GPU_INFO=$(nvidia-smi --query-gpu=uuid,name,memory.total,driver_version,compute_cap --format=csv,noheader,nounits 2>/dev/null | grep -v '^DLA-' | head -1 || true)
+    GPU_NAME_RAW=$(printf '%s' "$GPU_INFO" | cut -d',' -f2 | sed 's/^[ ]*//;s/[ ]*$//')
+    GPU_VRAM_RAW=$(printf '%s' "$GPU_INFO" | cut -d',' -f3 | tr -d '[:space:]')
+    GPU_COMPUTE_CAP=$(printf '%s' "$GPU_INFO" | cut -d',' -f5 | tr -d '[:space:]')
+    resolve_linux_nvidia_memory "$GPU_NAME_RAW" "$GPU_VRAM_RAW" "$GPU_COMPUTE_CAP"
     # nvidia-smi may report slightly less than the card's nominal capacity.
     MODEL_MEMORY_GB=$(((GPU_VRAM_MB + 256) / 1024))
     DEFAULT_MIN_VRAM=24
@@ -1574,9 +1621,13 @@ else
       ACCEL_DISPLAY="No NVIDIA GPU detected"
       DRIVER_DISPLAY="Driver not detected"
     else
-      GPU_NAME=$(echo "$GPU_INFO" | cut -d',' -f1 | sed 's/^[ ]*//')
-      DRIVER_VERSION=$(echo "$GPU_INFO" | cut -d',' -f3 | sed 's/^[ ]*//')
-      ACCEL_DISPLAY="$GPU_NAME ($MODEL_MEMORY_GB GB VRAM, driver $DRIVER_VERSION)"
+      GPU_NAME=$(echo "$GPU_INFO" | cut -d',' -f2 | sed 's/^[ ]*//;s/[ ]*$//')
+      DRIVER_VERSION=$(echo "$GPU_INFO" | cut -d',' -f4 | sed 's/^[ ]*//;s/[ ]*$//')
+      if [ "$GPU_UNIFIED_MEM" = true ]; then
+        ACCEL_DISPLAY="$GPU_NAME ($MODEL_MEMORY_GB GB unified memory, driver $DRIVER_VERSION)"
+      else
+        ACCEL_DISPLAY="$GPU_NAME ($MODEL_MEMORY_GB GB VRAM, driver $DRIVER_VERSION)"
+      fi
 
       if [ "$GPU_VRAM_MB" -lt "$MINIMUM_REPORTED_VRAM_MIB" ]; then
         CPU_OK=false

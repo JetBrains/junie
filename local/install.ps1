@@ -510,6 +510,73 @@ function Get-ModelDetails {
     }
 }
 
+function Get-WindowsTotalRamMiB {
+    try {
+        $cs = Get-CimInstance -ClassName Win32_ComputerSystem -ErrorAction Stop
+        if ($cs -and $cs.TotalPhysicalMemory -gt 0) {
+            return [int][math]::Floor([double]$cs.TotalPhysicalMemory / 1MB)
+        }
+    }
+    catch {}
+    return 0
+}
+
+function Test-SparkUnifiedNvidiaGpu {
+    param(
+        [string]$Name = "",
+        [string]$ComputeCapability = ""
+    )
+    if ($ComputeCapability.Trim() -eq "12.1") { return $true }
+    if ($Name -match '(?i)(?:^|[^a-z0-9])(rtx\s+spark|gb10)(?:[^a-z0-9]|$)') { return $true }
+    return $false
+}
+
+function Resolve-NvidiaMemoryInfo {
+    param(
+        [string]$Name = "",
+        [string]$RawMemoryMiB = "",
+        [string]$ComputeCapability = "",
+        [int]$SystemRamMiB = -1
+    )
+    $raw = $RawMemoryMiB.Trim()
+    $parsedMiB = 0
+    $isNumeric = [int]::TryParse($raw, [ref]$parsedMiB) -and $parsedMiB -gt 0
+
+    if (Test-SparkUnifiedNvidiaGpu -Name $Name -ComputeCapability $ComputeCapability) {
+        $osRamMiB = if ($SystemRamMiB -ge 0) { $SystemRamMiB } else { Get-WindowsTotalRamMiB }
+        if ($isNumeric) {
+            # Windows carves the dedicated split out of TotalPhysicalMemory; WDDM allows
+            # the GPU to spill into at least half of the remaining OS-visible RAM.
+            $effectiveMiB = $parsedMiB + [int][math]::Floor($osRamMiB / 2)
+            return [PSCustomObject]@{
+                MemoryMiB = $effectiveMiB
+                DedicatedMiB = $parsedMiB
+                TotalUnifiedMiB = $parsedMiB + $osRamMiB
+                UnifiedMemory = $true
+            }
+        }
+        if (($raw -in @("[N/A]", "N/A")) -and $osRamMiB -gt 0) {
+            return [PSCustomObject]@{
+                MemoryMiB = $osRamMiB
+                DedicatedMiB = 0
+                TotalUnifiedMiB = $osRamMiB
+                UnifiedMemory = $true
+            }
+        }
+        return $null
+    }
+
+    if ($isNumeric) {
+        return [PSCustomObject]@{
+            MemoryMiB = $parsedMiB
+            DedicatedMiB = $parsedMiB
+            TotalUnifiedMiB = 0
+            UnifiedMemory = $false
+        }
+    }
+    return $null
+}
+
 if ($ListModels -and $Script:PlatformSupported) {
     $modelsUpdateUrl = "$Script:UpdateFilesBaseUrl/update-info-models-$Script:Channel.jsonl"
     $jsonl = Get-UpdateFileText $modelsUpdateUrl
@@ -520,8 +587,17 @@ if ($ListModels -and $Script:PlatformSupported) {
     })
     $availableMemoryMiB = 0
     if (Get-Command nvidia-smi -ErrorAction SilentlyContinue) {
-        $report = @(nvidia-smi '--query-gpu=memory.total' '--format=csv,noheader,nounits')
-        if ($LASTEXITCODE -eq 0 -and $report.Count -gt 0) { [void][int]::TryParse($report[0], [ref]$availableMemoryMiB) }
+        $report = @(nvidia-smi '--query-gpu=uuid,name,memory.total,compute_cap' '--format=csv,noheader,nounits')
+        if ($LASTEXITCODE -eq 0 -and $report.Count -gt 0) {
+            $gpuLine = @($report | Where-Object { ([string]$_).Trim() -and -not ([string]$_).Trim().StartsWith("DLA-") }) | Select-Object -First 1
+            if ($gpuLine) {
+                $cols = @(([string]$gpuLine) -split ",\s*")
+                if ($cols.Count -ge 4) {
+                    $memInfo = Resolve-NvidiaMemoryInfo -Name $cols[1] -RawMemoryMiB $cols[2] -ComputeCapability $cols[3]
+                    if ($null -ne $memInfo) { $availableMemoryMiB = $memInfo.MemoryMiB }
+                }
+            }
+        }
     }
     $platformLines = @($platformLines | Where-Object {
         $minimumVram = ($_ | ConvertFrom-Json).min_vram
@@ -660,7 +736,7 @@ function Get-NvidiaGpu {
     }
 
     $output = & $nvidiaSmi.Source `
-        --query-gpu=name,driver_version,memory.total,compute_cap `
+        --query-gpu=uuid,name,driver_version,memory.total,compute_cap `
         --format=csv,noheader,nounits
 
     if ($LASTEXITCODE -ne 0) {
@@ -670,8 +746,9 @@ function Get-NvidiaGpu {
         return $null
     }
 
-    $columns = @([string]($output | Select-Object -First 1) -split ",\s*")
-    if ($columns.Count -ne 4) {
+    $gpuRow = @($output | Where-Object { ([string]$_).Trim() -and -not ([string]$_).Trim().StartsWith("DLA-") }) | Select-Object -First 1
+    $columns = @([string]$gpuRow -split ",\s*")
+    if ($columns.Count -ne 5) {
         $Script:GpuOk = $false
         $Script:AccelDisplay = "GPU info parse error"
         $Script:AccelRequirement = "NVIDIA GPU with 16 GB VRAM and driver 581+"
@@ -679,12 +756,19 @@ function Get-NvidiaGpu {
     }
 
     try {
+        $memInfo = Resolve-NvidiaMemoryInfo -Name $columns[1] -RawMemoryMiB $columns[3] -ComputeCapability $columns[4]
+        if ($null -eq $memInfo) {
+            throw "Invalid GPU memory value: $($columns[3].Trim())"
+        }
         $gpu = [PSCustomObject]@{
-            Name = $columns[0].Trim()
-            DriverVersion = [version]$columns[1].Trim()
-            MemoryMiB = [int]$columns[2].Trim()
+            Name = $columns[1].Trim()
+            DriverVersion = [version]$columns[2].Trim()
+            MemoryMiB = $memInfo.MemoryMiB
+            DedicatedMiB = $memInfo.DedicatedMiB
+            TotalUnifiedMiB = $memInfo.TotalUnifiedMiB
+            UnifiedMemory = $memInfo.UnifiedMemory
             ComputeCapability = [double]::Parse(
-                $columns[3].Trim(),
+                $columns[4].Trim(),
                 [Globalization.CultureInfo]::InvariantCulture
             )
         }
@@ -699,7 +783,19 @@ function Get-NvidiaGpu {
     $Script:GpuOk = $true
     $Script:GpuMemoryMiB = $gpu.MemoryMiB
     $gpuVramGiB = ($gpu.MemoryMiB / 1024).ToString("F2", [Globalization.CultureInfo]::InvariantCulture)
-    $Script:AccelDisplay = "$($gpu.Name) ($gpuVramGiB GiB VRAM, $($gpu.MemoryMiB) MiB reported, driver $($gpu.DriverVersion))"
+    if ($gpu.UnifiedMemory) {
+        if ($gpu.DedicatedMiB -gt 0) {
+            $totalUnifiedGiB = ($gpu.TotalUnifiedMiB / 1024).ToString("F1", [Globalization.CultureInfo]::InvariantCulture)
+            $dedicatedGiB = ($gpu.DedicatedMiB / 1024).ToString("F1", [Globalization.CultureInfo]::InvariantCulture)
+            $Script:AccelDisplay = "$($gpu.Name) ($gpuVramGiB GiB GPU-usable of $totalUnifiedGiB GiB unified memory, $dedicatedGiB GiB dedicated, driver $($gpu.DriverVersion))"
+        }
+        else {
+            $Script:AccelDisplay = "$($gpu.Name) ($gpuVramGiB GiB unified memory, driver $($gpu.DriverVersion))"
+        }
+    }
+    else {
+        $Script:AccelDisplay = "$($gpu.Name) ($gpuVramGiB GiB VRAM, $($gpu.MemoryMiB) MiB reported, driver $($gpu.DriverVersion))"
+    }
     $Script:AccelRequirement = "NVIDIA GPU with 16 GB VRAM and driver 581+"
 
     # Allow 256 MiB of reporting headroom for 16 GiB cards.
