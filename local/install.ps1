@@ -652,7 +652,7 @@ function Get-NvidiaGpu {
     if (-not $nvidiaSmi) {
         $Script:GpuOk = $false
         $Script:AccelDisplay = "nvidia-smi not found"
-        $Script:AccelRequirement = "NVIDIA GPU with 16 GB VRAM and driver 581+"
+        $Script:AccelRequirement = "NVIDIA GPU with 12 GB VRAM and driver 581+"
         $Script:DriverOk = $false
         $Script:DriverDisplay = "Driver not detected"
         $Script:DriverRequirement = "Driver 581+"
@@ -666,7 +666,7 @@ function Get-NvidiaGpu {
     if ($LASTEXITCODE -ne 0) {
         $Script:GpuOk = $false
         $Script:AccelDisplay = "nvidia-smi failed"
-        $Script:AccelRequirement = "NVIDIA GPU with 16 GB VRAM and driver 581+"
+        $Script:AccelRequirement = "NVIDIA GPU with 12 GB VRAM and driver 581+"
         return $null
     }
 
@@ -674,7 +674,7 @@ function Get-NvidiaGpu {
     if ($columns.Count -ne 4) {
         $Script:GpuOk = $false
         $Script:AccelDisplay = "GPU info parse error"
-        $Script:AccelRequirement = "NVIDIA GPU with 16 GB VRAM and driver 581+"
+        $Script:AccelRequirement = "NVIDIA GPU with 12 GB VRAM and driver 581+"
         return $null
     }
 
@@ -692,7 +692,7 @@ function Get-NvidiaGpu {
     catch {
         $Script:GpuOk = $false
         $Script:AccelDisplay = "GPU info parse error: $_"
-        $Script:AccelRequirement = "NVIDIA GPU with 16 GB VRAM and driver 581+"
+        $Script:AccelRequirement = "NVIDIA GPU with 12 GB VRAM and driver 581+"
         return $null
     }
 
@@ -700,10 +700,10 @@ function Get-NvidiaGpu {
     $Script:GpuMemoryMiB = $gpu.MemoryMiB
     $gpuVramGiB = ($gpu.MemoryMiB / 1024).ToString("F2", [Globalization.CultureInfo]::InvariantCulture)
     $Script:AccelDisplay = "$($gpu.Name) ($gpuVramGiB GiB VRAM, $($gpu.MemoryMiB) MiB reported, driver $($gpu.DriverVersion))"
-    $Script:AccelRequirement = "NVIDIA GPU with 16 GB VRAM and driver 581+"
+    $Script:AccelRequirement = "NVIDIA GPU with 12 GB VRAM and driver 581+"
 
-    # Allow 256 MiB of reporting headroom for 16 GiB cards.
-    $minimumReportedVramMiB = (16 * 1024) - 256
+    # Allow 256 MiB of reporting headroom for 12 GiB cards.
+    $minimumReportedVramMiB = (12 * 1024) - 256
     if ($gpu.MemoryMiB -lt $minimumReportedVramMiB) {
         $Script:GpuOk = $false
     }

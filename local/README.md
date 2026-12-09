@@ -8,15 +8,16 @@ Installation scripts and update metadata for the Junie local model (on-device in
   is supported but slow at reading context — its prefill is about 4x slower
   than on an M5 — so the installer reports the `gpu` check as `warn` there and
   emits a `warning` event.
-- **Windows** (`install.ps1`): NVIDIA GPU with 16 GB VRAM, driver 581+, Visual
+- **Windows** (`install.ps1`): NVIDIA GPU with 12 GB VRAM, driver 581+, Visual
   C++ Redistributable; `windows-amd64` and `windows-aarch64`
 - **Linux** (`install.sh`): `linux-amd64` or `linux-aarch64`, kernel 5.15+,
-  NVIDIA GPU with 16 GB VRAM (at least 16128 MiB reported by `nvidia-smi`) and
+  NVIDIA GPU with 12 GB VRAM (at least 12032 MiB reported by `nvidia-smi`) and
   the NVIDIA proprietary driver 580+. 
 
 On Windows and Linux only the first NVIDIA GPU is checked; VRAM of several GPUs
 is not combined. Models still have their own `min_vram` requirement, so a model
-requiring 24 GB is hidden from `--models` and cannot be selected on a 16 GB card.
+requiring 24 GB is hidden from `--models` and cannot be selected on a 12 GB or
+16 GB card.
 Linux uses the same GGUF models as Windows. The Linux driver
 minimum is 580 because that is the Linux number of the release branch that
 Windows ships as 581. `nvidia-smi` ships only with the proprietary driver, so the

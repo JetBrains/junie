@@ -1550,9 +1550,9 @@ if [ "$OS_TYPE" = "macos" ]; then
   fi
   ACCEL_REQUIREMENT="Apple M4 or newer"
 else
-  # Match Windows: allow 256 MiB of reporting headroom for a 16 GiB card.
-  MINIMUM_REPORTED_VRAM_MIB=$((16 * 1024 - 256))
-  ACCEL_REQUIREMENT="NVIDIA GPU with 16 GB VRAM (at least $MINIMUM_REPORTED_VRAM_MIB MiB reported)"
+  # Match Windows: allow 256 MiB of reporting headroom for a 12 GiB card.
+  MINIMUM_REPORTED_VRAM_MIB=$((12 * 1024 - 256))
+  ACCEL_REQUIREMENT="NVIDIA GPU with 12 GB VRAM (at least $MINIMUM_REPORTED_VRAM_MIB MiB reported)"
   # Windows requires driver 581+; the Linux driver of the same release branch
   # is numbered 580, so that is the minimum here.
   MINIMUM_DRIVER_MAJOR=580
