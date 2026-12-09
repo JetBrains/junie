@@ -1,0 +1,29 @@
+{
+  "id": "local-qwen4-35b-a3b-ud-q3-k-xl",
+  "main_model": "Qwen4-35B-A3B-UD-Q3_K_XL",
+  "junieConfig": {
+    "displayName": "Qwen4 35B A3B",
+    "providerName": "Local",
+    "id": "Qwen4-35B-A3B-UD-Q3_K_XL",
+    "baseUrl": "http://localhost:$ENGINE_PORT/v1/chat/completions",
+    "apiType": "OpenAICompletion",
+    "apiKey": "$AUTH_TOKEN",
+    "maxContextLength": 300000,
+    "temperature": 1.0,
+    "extraBody": {
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0
+    }
+  },
+  "archives": [
+    {
+      "modelId": "Qwen4-35B-A3B-UD-Q3_K_XL",
+      "label": "Qwen4 35B A3B UD-Q3_K_XL",
+      "name": "Qwen4-35B-A3B-UD-Q3_K_XL",
+      "downloadUrl": "https://junie-local.erokhins.com/Qwen4-35B-A3B-UD-Q3_K_XL.zip",
+      "sha256": "abb44c78d50039b1c14f313d57397193b8a0c5cc4e00b38022fcfd3eba153416",
+      "size": 32117116733
+    }
+  ]
+}

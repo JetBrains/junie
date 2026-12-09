@@ -1165,9 +1165,67 @@ function Model-CompletionMarker {
     return Join-Path $Script:ModelsDir ".$ModelId.installed"
 }
 
+function Test-ZipModelArchive {
+    param([string]$ArchiveName, [string]$DownloadUrl)
+    return ($ArchiveName -match '\.zip$') -or ($DownloadUrl -match '\.zip(\?.*)?$')
+}
+
 function Test-ModelInstalled {
-    param([string]$ModelId)
-    return (Test-Path -LiteralPath (Model-CompletionMarker $ModelId) -PathType Leaf)
+    param([string]$ModelId, [string]$ArchiveName = "", [bool]$IsZip = $false)
+    if (-not (Test-Path -LiteralPath (Model-CompletionMarker $ModelId) -PathType Leaf)) {
+        return $false
+    }
+    if ($IsZip) {
+        $targetName = if ($ArchiveName) { $ArchiveName -replace '\.zip$', '' } else { $ModelId }
+        return (Test-Path -LiteralPath (Join-Path $Script:ModelsDir $targetName) -PathType Container)
+    }
+    if ($ArchiveName) {
+        return (Test-Path -LiteralPath (Join-Path $Script:ModelsDir $ArchiveName) -PathType Leaf)
+    }
+    return $true
+}
+
+function Expand-ModelZip {
+    param(
+        [Parameter(Mandatory)][string]$ArchivePath,
+        [Parameter(Mandatory)][string]$TargetDir
+    )
+    $stageDir = "$TargetDir.extracting"
+    if (Test-Path -LiteralPath $stageDir) {
+        Remove-Item -LiteralPath $stageDir -Recurse -Force
+    }
+    New-Item -ItemType Directory -Path $stageDir -Force | Out-Null
+    try {
+        # Prefer Windows' built-in bsdtar (tar.exe): handles Zip64 archives > 4 GiB at native speed.
+        $tarExe = Join-Path $env:SystemRoot "System32\tar.exe"
+        if (Test-Path -LiteralPath $tarExe -PathType Leaf) {
+            & $tarExe -xf $ArchivePath -C $stageDir
+            if ($LASTEXITCODE -ne 0) {
+                throw "tar.exe failed to extract $ArchivePath (exit $LASTEXITCODE)"
+            }
+        }
+        else {
+            Expand-Archive -LiteralPath $ArchivePath -DestinationPath $stageDir -Force
+        }
+
+        if (Test-Path -LiteralPath $TargetDir) {
+            Remove-Item -LiteralPath $TargetDir -Recurse -Force
+        }
+        $entries = @(Get-ChildItem -LiteralPath $stageDir -Force)
+        if ($entries.Count -eq 1 -and $entries[0].PSIsContainer) {
+            Move-Item -LiteralPath $entries[0].FullName -Destination $TargetDir
+            Remove-Item -LiteralPath $stageDir -Recurse -Force
+        }
+        else {
+            Move-Item -LiteralPath $stageDir -Destination $TargetDir
+        }
+    }
+    catch {
+        if (Test-Path -LiteralPath $stageDir) {
+            Remove-Item -LiteralPath $stageDir -Recurse -Force -ErrorAction SilentlyContinue
+        }
+        throw
+    }
 }
 
 function Install-ModelIfNeeded {
@@ -1178,39 +1236,52 @@ function Install-ModelIfNeeded {
     $sha256Sum = Get-ArchiveField -ArchiveIndex $ArchiveIndex -Field "sha256"
     $modelId = Get-ArchiveField -ArchiveIndex $ArchiveIndex -Field "modelId"
     $modelLabel = Get-ArchiveField -ArchiveIndex $ArchiveIndex -Field "label"
+    $isZip = Test-ZipModelArchive -ArchiveName $zipFile -DownloadUrl $downloadUrl
 
-    if (Test-ModelInstalled -ModelId $modelId) {
+    if (Test-ModelInstalled -ModelId $modelId -ArchiveName $zipFile -IsZip $isZip) {
         Write-Host "  Model $modelId is already installed. Skipping." -ForegroundColor DarkGray
         return
     }
 
+    $downloadName = if ($isZip -and $zipFile -notmatch '\.zip$') { "$zipFile.zip" } else { $zipFile }
     Write-Host "  Model $modelLabel is not installed. Proceeding..."
-    Write-Host "  Downloading $zipFile..."
+    Write-Host "  Downloading $downloadName..."
 
-    $archivePath = Join-Path $Script:DownloadDir $zipFile
+    Remove-Item -LiteralPath (Model-CompletionMarker $modelId) -Force -ErrorAction SilentlyContinue
+
+    $archivePath = Join-Path $Script:DownloadDir $downloadName
     if (-not (Invoke-DownloadWithRetry -Source $downloadUrl -Destination $archivePath -Label $modelLabel)) {
         exit 1
     }
 
     Write-Host "  Checking SHA256..."
-    Emit-Activity "verifying" $zipFile $modelLabel
+    Emit-Activity "verifying" $downloadName $modelLabel
     $actual = Get-Sha256 -Path $archivePath
     if ($actual -ne $sha256Sum) {
-        Write-Host "  ERROR: SHA256 mismatch for $zipFile" -ForegroundColor Red
+        Write-Host "  ERROR: SHA256 mismatch for $downloadName" -ForegroundColor Red
         Write-Host "    Expected: $sha256Sum"
         Write-Host "    Actual:   $actual"
         Remove-Item -LiteralPath $archivePath -Force -ErrorAction SilentlyContinue
         Write-Host "  The damaged archive was removed - re-run this script to download it again."
-        Emit-Error "SHA256 mismatch for $zipFile"
+        Emit-Error "SHA256 mismatch for $downloadName"
         exit 1
     }
     Write-Host "  SHA256 verified $actual"
 
     New-Item -ItemType Directory -Path $Script:ModelsDir -Force | Out-Null
 
-    Write-Host "  Copying $zipFile..."
-    Emit-Activity "extracting" $zipFile $modelLabel
-    Copy-Item -LiteralPath $archivePath -Destination (Join-Path $Script:ModelsDir $zipFile) -Force
+    if ($isZip) {
+        $targetName = $zipFile -replace '\.zip$', ''
+        $targetDir = Join-Path $Script:ModelsDir $targetName
+        Write-Host "  Extracting $downloadName..."
+        Emit-Activity "extracting" $downloadName $modelLabel
+        Expand-ModelZip -ArchivePath $archivePath -TargetDir $targetDir
+    }
+    else {
+        Write-Host "  Copying $zipFile..."
+        Emit-Activity "extracting" $zipFile $modelLabel
+        Copy-Item -LiteralPath $archivePath -Destination (Join-Path $Script:ModelsDir $zipFile) -Force
+    }
 
     New-Item -ItemType File -Path (Model-CompletionMarker $modelId) -Force | Out-Null
     Write-Host "  Extraction complete." -ForegroundColor Green
@@ -1624,9 +1695,9 @@ Emit-StepDone "start"
 # --- Summary ---
 $mainArchiveIndex = Get-MainArchiveIndex
 $mainLabel = Get-ArchiveField -ArchiveIndex $mainArchiveIndex -Field "label"
-# Install-ModelIfNeeded copies the verified archive into models/ under its own
-# name, so the model lives at models/<archive>, not in a models/<modelId> dir.
-$mainArchive = Get-ArchiveField -ArchiveIndex $mainArchiveIndex -Field "name"
+# Install-ModelIfNeeded copies single .gguf files into models/<archive> and
+# extracts .zip model bundles into models/<archive-without-.zip>.
+$mainArchive = (Get-ArchiveField -ArchiveIndex $mainArchiveIndex -Field "name") -replace '\.zip$', ''
 
 Write-Host ""
 if ($Update) {

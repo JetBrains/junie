@@ -2,6 +2,10 @@
 {"platform":"windows-aarch64","min_vram":12,"id":"Inkling-2-Mini-UD-Q3_K_XL","displayName":"Inkling 2 Mini","description":"A MoE model for coding. With 3.4B active parameters, it performs on par with Qwen3.8-27B."}
 {"platform":"linux-amd64","min_vram":12,"id":"Inkling-2-Mini-UD-Q3_K_XL","displayName":"Inkling 2 Mini","description":"A MoE model for coding. With 3.4B active parameters, it performs on par with Qwen3.8-27B."}
 {"platform":"linux-aarch64","min_vram":12,"id":"Inkling-2-Mini-UD-Q3_K_XL","displayName":"Inkling 2 Mini","description":"A MoE model for coding. With 3.4B active parameters, it performs on par with Qwen3.8-27B."}
+{"platform":"windows-amd64","min_vram":12,"id":"Qwen4-35B-A3B-UD-Q3_K_XL","displayName":"Qwen4 35B A3B","description":"A 35B MoE coding model with 3B active parameters and 1M context."}
+{"platform":"windows-aarch64","min_vram":12,"id":"Qwen4-35B-A3B-UD-Q3_K_XL","displayName":"Qwen4 35B A3B","description":"A 35B MoE coding model with 3B active parameters and 1M context."}
+{"platform":"linux-amd64","min_vram":12,"id":"Qwen4-35B-A3B-UD-Q3_K_XL","displayName":"Qwen4 35B A3B","description":"A 35B MoE coding model with 3B active parameters and 1M context."}
+{"platform":"linux-aarch64","min_vram":12,"id":"Qwen4-35B-A3B-UD-Q3_K_XL","displayName":"Qwen4 35B A3B","description":"A 35B MoE coding model with 3B active parameters and 1M context."}
 {"platform":"macos-aarch64","min_vram":40,"id":"Qwen3.6-27B-MLX-4bit","displayName":"Qwen 3.6","description":"A 27B vision-language model built for agentic coding, STEM reasoning, and image understanding"}
 {"platform":"windows-amd64","min_vram":24,"id":"Qwen3.6-27B-Q4_K_M","displayName":"Qwen 3.6","description":"A 27B vision-language model built for agentic coding, STEM reasoning, and image understanding"}
 {"platform":"windows-aarch64","min_vram":24,"id":"Qwen3.6-27B-Q4_K_M","displayName":"Qwen 3.6","description":"A 27B vision-language model built for agentic coding, STEM reasoning, and image understanding"}
