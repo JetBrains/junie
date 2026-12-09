@@ -317,6 +317,63 @@ function Install-Shim($versionDir, $shimPath) {
   [System.IO.File]::WriteAllText($shimPath, $SHIM_CONTENT)
 }
 
+# Add a directory to HKCU\Environment\Path without expanding %VAR% entries or
+# downgrading REG_EXPAND_SZ to REG_SZ ([Environment]::Get/SetEnvironmentVariable do both).
+function Add-ToUserPath($dir, $subKeyPath = "Environment", [bool]$broadcast = $true) {
+  $normalizedTarget = $dir.Trim().Replace('/', '\').TrimEnd('\')
+  $expandedTarget = [Environment]::ExpandEnvironmentVariables($normalizedTarget).Replace('/', '\').TrimEnd('\')
+  $envKey = [Microsoft.Win32.Registry]::CurrentUser.CreateSubKey($subKeyPath)
+  try {
+    $rawPath = $envKey.GetValue("Path", $null, [Microsoft.Win32.RegistryValueOptions]::DoNotExpandEnvironmentNames)
+    $existingKind = if ($null -ne $rawPath) {
+      $envKey.GetValueKind("Path")
+    } else {
+      [Microsoft.Win32.RegistryValueKind]::ExpandString
+    }
+
+    $currentPath = if ($null -eq $rawPath) { "" } else { [string]$rawPath }
+    foreach ($entry in ($currentPath -split ';')) {
+      $trimmed = $entry.Trim().Trim('"').Trim().Replace('/', '\').TrimEnd('\')
+      if (-not $trimmed) { continue }
+      if ([string]::Equals($trimmed, $normalizedTarget, [System.StringComparison]::OrdinalIgnoreCase)) {
+        return $false
+      }
+      $expanded = [Environment]::ExpandEnvironmentVariables($trimmed).Replace('/', '\').TrimEnd('\')
+      if ([string]::Equals($expanded, $expandedTarget, [System.StringComparison]::OrdinalIgnoreCase)) {
+        return $false
+      }
+    }
+
+    $newPath = if ([string]::IsNullOrWhiteSpace($currentPath)) {
+      $dir
+    } elseif ($currentPath.EndsWith(';')) {
+      "$currentPath$dir"
+    } else {
+      "$currentPath;$dir"
+    }
+
+    $targetKind = if ($existingKind -eq [Microsoft.Win32.RegistryValueKind]::String -and $newPath -notmatch '%[^%]+%') {
+      [Microsoft.Win32.RegistryValueKind]::String
+    } else {
+      [Microsoft.Win32.RegistryValueKind]::ExpandString
+    }
+
+    $envKey.SetValue("Path", $newPath, $targetKind)
+  } finally {
+    if ($null -ne $envKey) { $envKey.Close() }
+  }
+
+  if ($broadcast) {
+    # Deleting a non-existent User env var via .NET is a registry no-op that still
+    # broadcasts WM_SETTINGCHANGE ("Environment") without compiling C# via Add-Type.
+    # [NullString]::Value passes a true null instead of "" (which .NET 9+ persists).
+    try {
+      [Environment]::SetEnvironmentVariable("JUNIE_PATH_REFRESH_$PID", [NullString]::Value, "User")
+    } catch { }
+  }
+  return $true
+}
+
 if ($ONESHOT) {
   # One-shot: report the installed version back to the caller (the shim) and
   # leave the shim, the `current` pointer, and PATH untouched.
@@ -333,10 +390,7 @@ if ($ONESHOT) {
   Log "Installed successfully!"
 
   # Add to User PATH permanently (persists across reboots)
-  $UserPath = [Environment]::GetEnvironmentVariable("Path", "User")
-  if ($UserPath -notlike "*$JUNIE_BIN*") {
-    $NewPath = if ($UserPath) { "$UserPath;$JUNIE_BIN" } else { $JUNIE_BIN }
-    [Environment]::SetEnvironmentVariable("Path", $NewPath, "User")
+  if (Add-ToUserPath $JUNIE_BIN) {
     Log "Added $JUNIE_BIN to User PATH."
   }
 
