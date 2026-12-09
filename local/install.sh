@@ -1329,6 +1329,13 @@ install_zip_model() {
   zip_archive="$2"
   zip_label="${3:-}"
 
+  if ! command -v unzip >/dev/null 2>&1; then
+    message="unzip is required to extract model archive $zip_archive. Install unzip and re-run."
+    printf '  %sERROR: %s%s\n' "$RED" "$message" "$RESET"
+    emit_error "$message"
+    exit 1
+  fi
+
   printf '  %sExtracting %s...%s\n' "$GRAY" "$zip_archive" "$RESET"
   emit_activity "extracting" "$zip_archive" "$zip_label"
   # Remove leftovers from a previously interrupted extraction — the path is
