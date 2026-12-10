@@ -293,6 +293,9 @@ Fields:
 Individual JSON files in the `models/` folder provide full configuration and download information for each model:
 
 - `models/Qwen3.6-27B-MLX-4bit.json`, `models/Qwen3.8-3.6-27B-blend-MLX-4bit.json` (macOS, ZIP archives)
+- `models/Inkling-2-Mini-UD-Q3_K_XL-Splash.json`,
+  `models/Qwen4-35B-A3B-UD-Q3_K_XL-Splash.json` (macOS, GGUF main model and
+  a separate MLX DFlash2 draft)
 - `models/Qwen3.6-27B-Q4_K_M.json`, `models/Qwen3.8-3.6-27B-blend-Q4_K_M.json` (Windows and Linux, `.gguf` files)
 
 An archive whose `name` ends in `.gguf` is the weights file itself and is copied
@@ -350,6 +353,14 @@ Fields:
 | `archives[].downloadUrl` | Download URL |
 | `archives[].sha256` | SHA-256 checksum |
 | `archives[].size` | Size in bytes |
+
+For a macOS Splash GGUF model, `main_model` selects the GGUF file or a directory
+of split GGUF files, `vision_model` selects an optional GGUF projector, and
+`draft_model` selects a separate MLX DFlash2 directory. The draft archive's
+`downloadUrl` may pin a Hugging Face `/resolve/<commit>` directory; in that case
+`install.sh` downloads `config.json` and `model.safetensors` into
+`models/<draft_model>/`, checking `configSha256` and `weightsSha256` separately.
+The other platforms retain their own descriptors and draft formats.
 
 ## Adding a New Model
 

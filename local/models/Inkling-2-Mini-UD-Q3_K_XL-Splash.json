@@ -1,0 +1,52 @@
+{
+  "id": "local-inkling-2-mini-ud-q3-k-xl-splash",
+  "main_model": "Inkling-2-Mini-UD-Q3_K_XL",
+  "draft_model": "Inkling-2-Mini-UD-Q3_K_XL-DFlash2-MLX",
+  "vision_model": "mmproj-Inkling-2-Mini-F16",
+  "draft_kind": "dflash",
+  "minimumVramMiB": 32768,
+  "junieConfig": {
+    "displayName": "Inkling 2 Mini (Splash)",
+    "providerName": "Local",
+    "id": "Inkling-2-Mini-UD-Q3_K_XL-Splash",
+    "baseUrl": "http://localhost:$ENGINE_PORT/v1/chat/completions",
+    "apiType": "OpenAICompletion",
+    "apiKey": "$AUTH_TOKEN",
+    "maxContextLength": 250000,
+    "temperature": 1.0,
+    "extraBody": {
+      "reasoning_effort": "medium",
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0.0
+    }
+  },
+  "archives": [
+    {
+      "modelId": "Inkling-2-Mini-UD-Q3_K_XL",
+      "label": "Inkling 2 Mini UD-Q3_K_XL",
+      "name": "Inkling-2-Mini-UD-Q3_K_XL.gguf",
+      "downloadUrl": "https://download.jetbrains.com/resources/junie-local/Inkling-2-Mini-UD-Q3_K_XL.gguf",
+      "sha256": "e2d03e8c92ac21cff0e3309b95f40dfd27d1825184f0d2bc09db249797273639",
+      "size": 13631779296
+    },
+    {
+      "modelId": "mmproj-Inkling-2-Mini-F16",
+      "label": "Inkling 2 Mini (vision)",
+      "name": "mmproj-Inkling-2-Mini-F16.gguf",
+      "downloadUrl": "https://download.jetbrains.com/resources/junie-local/Inkling-2-Mini-mmproj-F16.gguf",
+      "sha256": "3bff75ffeb2d6e0371ba7bd42e30d26a7d98aea681fa44b03b5a20891cfa2c5f",
+      "size": 639348160
+    },
+    {
+      "modelId": "Inkling-2-Mini-UD-Q3_K_XL-DFlash2-MLX",
+      "label": "Inkling 2 Mini (Splash) DFlash2",
+      "name": "Inkling-2-Mini-UD-Q3_K_XL-DFlash2-MLX",
+      "downloadUrl": "https://huggingface.co/incoai/Inkling-2-Mini-DFlash2/resolve/4f9088ea66c21f2b99ed657d1941c306b03e84d2",
+      "sha256": "8ab0a79db3712932a87339ee2fdf05ba39f3f6bf83b4561201f491f2743333aa",
+      "size": 989976927,
+      "configSha256": "d094e435eb939e01fca6297f637c5af35e3da4b552f8e1ab0a181cd278a1cefa",
+      "weightsSha256": "217980ab00d116693fa5946df7bbfd967caf5fac1f529afd541fbd470ddb54ee"
+    }
+  ]
+}
