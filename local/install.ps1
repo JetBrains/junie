@@ -150,7 +150,7 @@ $Script:UpdateFilesBaseUrl =
         $env:JUNIE_LOCAL_UPDATE_FILES_BASE_URL
     }
     else {
-        "https://raw.githubusercontent.com/jetbrains-junie/junie/main/local"
+        "https://raw.githubusercontent.com/JetBrains/junie/main/local"
     }
 
 # Detect the native OS architecture, even when PowerShell runs under emulation.

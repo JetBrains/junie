@@ -115,7 +115,7 @@ Each model entry has:
 `""` and `0`.
 
 ```bash
-JUNIE_LOCAL_UPDATE_FILES_BASE_URL="https://raw.githubusercontent.com/jetbrains-junie/junie/main/local" ./install.sh --models --json
+JUNIE_LOCAL_UPDATE_FILES_BASE_URL="https://raw.githubusercontent.com/JetBrains/junie/main/local" ./install.sh --models --json
 ```
 
 ```json
