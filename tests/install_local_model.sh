@@ -31,8 +31,8 @@ INSTALLERS_PS=(
   "install-experimental.ps1"
 )
 
-LOCAL_MODEL_URL="https://raw.githubusercontent.com/jetbrains-junie/junie/main/local/install.sh"
-LOCAL_MODEL_URL_PS="https://raw.githubusercontent.com/jetbrains-junie/junie/main/local/install.ps1"
+LOCAL_MODEL_URL="https://raw.githubusercontent.com/JetBrains/junie/main/local/install.sh"
+LOCAL_MODEL_URL_PS="https://raw.githubusercontent.com/JetBrains/junie/main/local/install.ps1"
 
 PASS=0
 FAIL=0

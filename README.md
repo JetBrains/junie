@@ -31,7 +31,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -Command "iex (irm 'https://junie.
 **macOS (Homebrew):**
 
 ```bash
-brew tap jetbrains-junie/junie
+brew tap JetBrains/junie
 brew install junie
 ```
 

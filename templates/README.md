@@ -68,7 +68,7 @@ curl -fsSL https://junie.jetbrains.com/install.sh | bash -s -- --local-model
 ```
 
 `LOCAL_MODEL_URL` in `install.sh.template` points at
-`raw.githubusercontent.com/jetbrains-junie/junie/main/local/install.sh` — the
+`raw.githubusercontent.com/JetBrains/junie/main/local/install.sh` — the
 same host, repo, and branch as the `channels.tsv` update-info URLs. Note that
 `junie.jetbrains.com` cannot be used here: it ignores the path and redirects
 every request to the Junie installer itself.
