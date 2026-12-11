@@ -1,0 +1,50 @@
+{
+  "id": "local-inkling-2-mini-ud-q3-k-xl-splash",
+  "main_model": "Inkling-2-Mini-UD-Q3_K_XL",
+  "draft_model": "Inkling-2-Mini-DFlash2",
+  "vision_model": "mmproj-Inkling-2-Mini-F16",
+  "draft_kind": "dflash",
+  "minimumVramMiB": 32768,
+  "junieConfig": {
+    "displayName": "Inkling 2 Mini (Splash)",
+    "providerName": "Local",
+    "id": "Inkling-2-Mini-UD-Q3_K_XL-Splash",
+    "baseUrl": "http://localhost:$ENGINE_PORT/v1/chat/completions",
+    "apiType": "OpenAICompletion",
+    "apiKey": "$AUTH_TOKEN",
+    "maxContextLength": 500000,
+    "temperature": 1.0,
+    "extraBody": {
+      "reasoning_effort": "medium",
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0.0
+    }
+  },
+  "archives": [
+    {
+      "modelId": "Inkling-2-Mini-UD-Q3_K_XL",
+      "label": "Inkling 2 Mini UD-Q3_K_XL",
+      "name": "Inkling-2-Mini-UD-Q3_K_XL.gguf",
+      "downloadUrl": "https://download.jetbrains.com/resources/junie-local/Inkling-2-Mini-UD-Q3_K_XL.gguf",
+      "sha256": "e2d03e8c92ac21cff0e3309b95f40dfd27d1825184f0d2bc09db249797273639",
+      "size": 13631779296
+    },
+    {
+      "modelId": "mmproj-Inkling-2-Mini-F16",
+      "label": "Inkling 2 Mini (vision)",
+      "name": "mmproj-Inkling-2-Mini-F16.gguf",
+      "downloadUrl": "https://download.jetbrains.com/resources/junie-local/Inkling-2-Mini-mmproj-F16.gguf",
+      "sha256": "3bff75ffeb2d6e0371ba7bd42e30d26a7d98aea681fa44b03b5a20891cfa2c5f",
+      "size": 639348160
+    },
+    {
+      "modelId": "Inkling-2-Mini-DFlash2",
+      "label": "Inkling 2 Mini (Splash) DFlash2",
+      "name": "Inkling-2-Mini-DFlash2",
+      "downloadUrl": "https://junie-local.erokhins.com/Inkling-2-Mini-DFlash2.zip",
+      "sha256": "8e008f749e0baa18db344b557831bfd0b107fb6d2eeff2599218b5a0da23c713",
+      "size": 990287569
+    }
+  ]
+}

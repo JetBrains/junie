@@ -1,0 +1,57 @@
+{
+  "id": "local-qwen4-35b-a3b-ud-q3-k-xl-splash",
+  "main_model": "Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002",
+  "vision_model": "Qwen4-35B-A3B-UD-Q3_K_XL-mmproj-BF16",
+  "junieConfig": {
+    "displayName": "Qwen4 35B A3B (Splash)",
+    "providerName": "Local",
+    "id": "Qwen4-35B-A3B-UD-Q3_K_XL-Splash",
+    "baseUrl": "http://localhost:$ENGINE_PORT/v1/chat/completions",
+    "apiType": "OpenAICompletion",
+    "apiKey": "$AUTH_TOKEN",
+    "maxContextLength": 500000,
+    "temperature": 1.0,
+    "extraBody": {
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0
+    }
+  },
+  "archives": [
+    {
+      "modelId": "Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002",
+      "label": "Qwen4 35B A3B UD-Q3_K_XL (part 1 of 2)",
+      "name": "Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+      "downloadUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+      "sha256": "8f74f0d5a9dda914c5dc2046249002d529cdbb84155559514921779d68b61810",
+      "size": 19360743520
+    },
+    {
+      "modelId": "Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002",
+      "label": "Qwen4 35B A3B UD-Q3_K_XL (part 2 of 2)",
+      "name": "Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf",
+      "downloadUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf",
+      "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+      "size": 11520258240
+    },
+    {
+      "modelId": "Qwen4-35B-A3B-UD-Q3_K_XL-mmproj-BF16",
+      "label": "Qwen4 35B A3B (vision)",
+      "name": "Qwen4-35B-A3B-UD-Q3_K_XL-mmproj-BF16.gguf",
+      "downloadUrl": "https://junie-local.erokhins.com/Qwen4-35B-A3B-UD-Q3_K_XL-mmproj-BF16.gguf",
+      "sha256": "db3ccef727493272bd338ca87a3e186caaf5fe442118de1c561f7e07ac15a70e",
+      "size": 902822144
+    },
+    {
+      "modelId": "Qwen4-35B-A3B-DFlash2",
+      "label": "Qwen4 35B A3B (Splash) DFlash2",
+      "name": "Qwen4-35B-A3B-DFlash2",
+      "downloadUrl": "https://junie-local.erokhins.com/Qwen4-35B-A3B-DFlash2.zip",
+      "sha256": "4ec0482e89b22419bb6e2a19d47123016eee7b11f2f8e13e9f31f0c4b3464267",
+      "size": 790639489
+    }
+  ],
+  "draft_model": "Qwen4-35B-A3B-DFlash2",
+  "draft_kind": "dflash",
+  "minimumVramMiB": 40960
+}
