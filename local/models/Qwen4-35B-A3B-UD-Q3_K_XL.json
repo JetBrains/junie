@@ -1,6 +1,9 @@
 {
   "id": "local-qwen4-35b-a3b-ud-q3-k-xl",
   "main_model": "Qwen4-35B-A3B-UD-Q3_K_XL",
+  "draft_model": "qwen4-35b-a3b-dflash2-incoai.q4_0-selq4.pack",
+  "draft_kind": "dflash",
+  "vision_model": "Qwen4-35B-A3B-UD-Q3_K_XL-mmproj-BF16.gguf",
   "junieConfig": {
     "displayName": "Qwen4 35B A3B",
     "providerName": "Local",
@@ -11,6 +14,8 @@
     "maxContextLength": 300000,
     "temperature": 1.0,
     "extraBody": {
+      "enable_thinking": true,
+      "reasoning_effort": "low",
       "top_p": 0.95,
       "top_k": 20,
       "min_p": 0.0
@@ -24,6 +29,22 @@
       "downloadUrl": "https://junie-local.erokhins.com/Qwen4-35B-A3B-UD-Q3_K_XL.zip",
       "sha256": "abb44c78d50039b1c14f313d57397193b8a0c5cc4e00b38022fcfd3eba153416",
       "size": 32117116733
+    },
+    {
+      "modelId": "qwen4-35b-a3b-dflash2-incoai.q4_0-selq4.pack",
+      "label": "Qwen4 35B A3B DFlash2 draft",
+      "name": "qwen4-35b-a3b-dflash2-incoai.q4_0-selq4.pack",
+      "downloadUrl": "https://junie-local.erokhins.com/qwen4-35b-a3b-dflash2-incoai.q4_0-selq4.pack",
+      "sha256": "6c783393d76cbcc15551bfb374c65b814a49d41d181b92d41723b3016cc2d980",
+      "size": 222655488
+    },
+    {
+      "modelId": "Qwen4-35B-A3B-UD-Q3_K_XL-mmproj-BF16.gguf",
+      "label": "Qwen4 35B A3B (vision)",
+      "name": "Qwen4-35B-A3B-UD-Q3_K_XL-mmproj-BF16.gguf",
+      "downloadUrl": "https://junie-local.erokhins.com/Qwen4-35B-A3B-UD-Q3_K_XL-mmproj-BF16.gguf",
+      "sha256": "db3ccef727493272bd338ca87a3e186caaf5fe442118de1c561f7e07ac15a70e",
+      "size": 902822144
     }
   ]
 }
