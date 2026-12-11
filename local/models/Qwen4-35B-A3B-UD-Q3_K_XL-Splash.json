@@ -34,17 +34,15 @@
       "size": 11520258240
     },
     {
-      "modelId": "Qwen4-35B-A3B-UD-Q3_K_XL-DFlash2-MLX",
+      "modelId": "Qwen4-35B-A3B-DFlash2",
       "label": "Qwen4 35B A3B (Splash) DFlash2",
-      "name": "Qwen4-35B-A3B-UD-Q3_K_XL-DFlash2-MLX",
-      "downloadUrl": "https://huggingface.co/incoai/Qwen4-35B-A3B-DFlash2/resolve/c5a9152602aa9af9165e518f1df3aa09688217fe",
-      "sha256": "958a8ee326caff6a6818c94d09a369e9f607adc887453c5d11bf8f9bf11861a6",
-      "size": 790328400,
-      "configSha256": "62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f",
-      "weightsSha256": "9b707b7f542bedc150929ccaa303f1d9a86214d9ea8dabdb24f09189373881a1"
+      "name": "Qwen4-35B-A3B-DFlash2",
+      "downloadUrl": "https://junie-local.erokhins.com/Qwen4-35B-A3B-DFlash2.zip",
+      "sha256": "4ec0482e89b22419bb6e2a19d47123016eee7b11f2f8e13e9f31f0c4b3464267",
+      "size": 790639489
     }
   ],
-  "draft_model": "Qwen4-35B-A3B-UD-Q3_K_XL-DFlash2-MLX",
+  "draft_model": "Qwen4-35B-A3B-DFlash2",
   "draft_kind": "dflash",
   "minimumVramMiB": 40960
 }

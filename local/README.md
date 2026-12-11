@@ -357,9 +357,7 @@ For a split GGUF such as Qwen4, list each shard as a separate archive with its
 original filename and checksum. Set `main_model` to the first shard's `modelId`.
 Splash loads the other shards from the same directory. For macOS Splash models,
 `vision_model` selects an optional GGUF projector and `draft_model` selects a
-separate MLX DFlash2 directory. When the draft archive's `downloadUrl` pins a
-Hugging Face `/resolve/<commit>` directory, `install.sh` downloads `config.json` and `model.safetensors` into
-`models/<draft_model>/`, checking `configSha256` and `weightsSha256` separately.
+separate MLX DFlash2 directory extracted from its ZIP archive.
 The other platforms retain their own descriptors and draft formats.
 
 ## Adding a New Model

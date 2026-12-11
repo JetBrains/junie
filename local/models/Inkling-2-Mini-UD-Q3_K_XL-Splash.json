@@ -1,7 +1,7 @@
 {
   "id": "local-inkling-2-mini-ud-q3-k-xl-splash",
   "main_model": "Inkling-2-Mini-UD-Q3_K_XL",
-  "draft_model": "Inkling-2-Mini-UD-Q3_K_XL-DFlash2-MLX",
+  "draft_model": "Inkling-2-Mini-DFlash2",
   "vision_model": "mmproj-Inkling-2-Mini-F16",
   "draft_kind": "dflash",
   "minimumVramMiB": 32768,
@@ -39,14 +39,12 @@
       "size": 639348160
     },
     {
-      "modelId": "Inkling-2-Mini-UD-Q3_K_XL-DFlash2-MLX",
+      "modelId": "Inkling-2-Mini-DFlash2",
       "label": "Inkling 2 Mini (Splash) DFlash2",
-      "name": "Inkling-2-Mini-UD-Q3_K_XL-DFlash2-MLX",
-      "downloadUrl": "https://huggingface.co/incoai/Inkling-2-Mini-DFlash2/resolve/4f9088ea66c21f2b99ed657d1941c306b03e84d2",
-      "sha256": "8ab0a79db3712932a87339ee2fdf05ba39f3f6bf83b4561201f491f2743333aa",
-      "size": 989976927,
-      "configSha256": "d094e435eb939e01fca6297f637c5af35e3da4b552f8e1ab0a181cd278a1cefa",
-      "weightsSha256": "217980ab00d116693fa5946df7bbfd967caf5fac1f529afd541fbd470ddb54ee"
+      "name": "Inkling-2-Mini-DFlash2",
+      "downloadUrl": "https://junie-local.erokhins.com/Inkling-2-Mini-DFlash2.zip",
+      "sha256": "8e008f749e0baa18db344b557831bfd0b107fb6d2eeff2599218b5a0da23c713",
+      "size": 990287569
     }
   ]
 }

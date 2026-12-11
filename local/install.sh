@@ -1299,21 +1299,13 @@ model_completion_marker() {
 }
 
 model_installed() {
-  local model_id="$1" archive="$2" source_url="${3:-}"
+  local model_id="$1" archive="$2"
   [ -f "$(model_completion_marker "$model_id")" ] || return 1
   # The marker is the primary record; the weights still have to be there, so a
   # model whose file was deleted or truncated is not reported as installed.
   case "$archive" in
     *.gguf) [ -s "$MODELS_DIR/$archive" ] ;;
-    *)
-      case "$source_url" in
-        https://huggingface.co/*/resolve/*)
-          [ -s "$MODELS_DIR/$model_id/config.json" ] &&
-            [ -s "$MODELS_DIR/$model_id/model.safetensors" ]
-          ;;
-        *) [ -d "$MODELS_DIR/$model_id" ] ;;
-      esac
-      ;;
+    *) [ -d "$MODELS_DIR/$model_id" ] ;;
   esac
 }
 
@@ -1354,29 +1346,6 @@ install_zip_model() {
   printf '  %sExtraction complete.%s\n\n' "$JUNIE_GREEN" "$RESET"
 }
 
-# A pinned Hugging Face DFlash2 checkpoint consists of two files. Download
-# both with their own checksums, then publish the directory only when complete.
-install_hf_dflash_model() {
-  local draft_id="$1" source_url="$2" draft_label="$3"
-  local config_sha weights_sha config_archive weights_archive
-  config_sha=$(printf '%s' "$models_json" | get_json_field configSha256)
-  weights_sha=$(printf '%s' "$models_json" | get_json_field weightsSha256)
-  if [ -z "$config_sha" ] || [ -z "$weights_sha" ]; then
-    emit_error "Missing DFlash2 file checksums for $draft_id"
-    wait_and_exit 1
-  fi
-  config_archive="${draft_id}.config.json"
-  weights_archive="${draft_id}.model.safetensors"
-  download_and_verify "$source_url/config.json" "$config_archive" "$config_sha" "$draft_label"
-  download_and_verify "$source_url/model.safetensors" "$weights_archive" "$weights_sha" "$draft_label"
-  rm -rf "$MODELS_DIR/$draft_id"
-  mkdir -p "$MODELS_DIR/$draft_id"
-  mv "$DOWNLOAD_DIR/$config_archive" "$MODELS_DIR/$draft_id/config.json"
-  mv "$DOWNLOAD_DIR/$weights_archive" "$MODELS_DIR/$draft_id/model.safetensors"
-  touch "$(model_completion_marker "$draft_id")"
-  printf '  %sDFlash2 draft installed.%s\n\n' "$JUNIE_GREEN" "$RESET"
-}
-
 # Download and install each model only if not already present.
 # Takes the archive index within the model JSON's archives array.
 install_model_if_needed() {
@@ -1388,7 +1357,7 @@ install_model_if_needed() {
   model_id=$(get_archive_field "$archive_index" modelId)
   model_label=$(get_archive_field "$archive_index" label)
 
-  if model_installed "$model_id" "$archive_file" "$download_url"; then
+  if model_installed "$model_id" "$archive_file"; then
     printf '  %sModel %s is already installed. Skipping.%s\n\n' "$GRAY" "$model_id" "$RESET"
     return 0
   fi
@@ -1398,21 +1367,11 @@ install_model_if_needed() {
   # paths below write over the weights, and an install interrupted halfway
   # must not be reported as finished by the next run.
   rm -f "$(model_completion_marker "$model_id")"
-  case "$archive_file" in
-    *.gguf)
-      download_and_verify "$download_url" "$archive_file" "$sha256_sum" "$model_label"
-      install_gguf_model "$model_id" "$archive_file"
-      return 0
-      ;;
-  esac
-  case "$download_url" in
-    https://huggingface.co/*/resolve/*)
-      install_hf_dflash_model "$model_id" "$download_url" "$model_label"
-      return 0
-      ;;
-  esac
   download_and_verify "$download_url" "$archive_file" "$sha256_sum" "$model_label"
-  install_zip_model "$model_id" "$archive_file" "$model_label"
+  case "$archive_file" in
+    *.gguf) install_gguf_model "$model_id" "$archive_file" ;;
+    *) install_zip_model "$model_id" "$archive_file" "$model_label" ;;
+  esac
 }
 
 if [ "$LIST_MODELS" = true ] || [ "$CHECK_ENGINE_UPDATE" != true ]; then
