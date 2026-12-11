@@ -26,7 +26,7 @@
       "modelId": "Qwen4-35B-A3B-UD-Q3_K_XL",
       "label": "Qwen4 35B A3B UD-Q3_K_XL",
       "name": "Qwen4-35B-A3B-UD-Q3_K_XL",
-      "downloadUrl": "https://junie-local.erokhins.com/Qwen4-35B-A3B-UD-Q3_K_XL.zip",
+      "downloadUrl": "https://download.jetbrains.com/resources/junie-local/Qwen4-35B-A3B-UD-Q3_K_XL.zip",
       "sha256": "abb44c78d50039b1c14f313d57397193b8a0c5cc4e00b38022fcfd3eba153416",
       "size": 32117116733
     },
