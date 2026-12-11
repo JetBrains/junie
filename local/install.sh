@@ -1398,6 +1398,13 @@ install_model_if_needed() {
   # paths below write over the weights, and an install interrupted halfway
   # must not be reported as finished by the next run.
   rm -f "$(model_completion_marker "$model_id")"
+  case "$archive_file" in
+    *.gguf)
+      download_and_verify "$download_url" "$archive_file" "$sha256_sum" "$model_label"
+      install_gguf_model "$model_id" "$archive_file"
+      return 0
+      ;;
+  esac
   case "$download_url" in
     https://huggingface.co/*/resolve/*)
       install_hf_dflash_model "$model_id" "$download_url" "$model_label"
@@ -1405,10 +1412,7 @@ install_model_if_needed() {
       ;;
   esac
   download_and_verify "$download_url" "$archive_file" "$sha256_sum" "$model_label"
-  case "$archive_file" in
-    *.gguf) install_gguf_model "$model_id" "$archive_file" ;;
-    *) install_zip_model "$model_id" "$archive_file" "$model_label" ;;
-  esac
+  install_zip_model "$model_id" "$archive_file" "$model_label"
 }
 
 if [ "$LIST_MODELS" = true ] || [ "$CHECK_ENGINE_UPDATE" != true ]; then

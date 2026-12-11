@@ -186,9 +186,9 @@ the mode that was requested (`models`, `engine_update`), or with `error`.
 | `error` | Fatal problem; the run stops | `message` |
 | `done` | Successful install or update | `model_id`, `port`, `model_path`, `label` |
 
-`model_path` points at the main model as it is stored on disk: the weights file
-`models/<archive>` for single-file models (`.gguf`, i.e. Windows and Linux), and
-the unpacked directory `models/<modelId>` for the ZIP models used on macOS.
+`model_path` points at the main model as it is stored on disk: the GGUF file
+`models/<archive>` (the first shard for a split GGUF), or the unpacked
+directory `models/<modelId>` for a ZIP model.
 
 A model counts as installed when its completion marker `models/.<modelId>.installed`
 exists and its weights are still present (a non-empty `.gguf` file, or the
@@ -299,8 +299,7 @@ Individual JSON files in the `models/` folder provide full configuration and dow
 - `models/Qwen3.6-27B-Q4_K_M.json`, `models/Qwen3.8-3.6-27B-blend-Q4_K_M.json` (Windows and Linux, `.gguf` files)
 
 An archive whose `name` ends in `.gguf` is the weights file itself and is copied
-into `models/` under that name; any other archive is a ZIP that unpacks into
-`models/<modelId>`.
+into `models/` under that name. ZIP archives unpack into `models/<modelId>`.
 
 ```json
 {
@@ -354,11 +353,12 @@ Fields:
 | `archives[].sha256` | SHA-256 checksum |
 | `archives[].size` | Size in bytes |
 
-For a macOS Splash GGUF model, `main_model` selects the GGUF file or a directory
-of split GGUF files, `vision_model` selects an optional GGUF projector, and
-`draft_model` selects a separate MLX DFlash2 directory. The draft archive's
-`downloadUrl` may pin a Hugging Face `/resolve/<commit>` directory; in that case
-`install.sh` downloads `config.json` and `model.safetensors` into
+For a split GGUF such as Qwen4, list each shard as a separate archive with its
+original filename and checksum. Set `main_model` to the first shard's `modelId`.
+Splash loads the other shards from the same directory. For macOS Splash models,
+`vision_model` selects an optional GGUF projector and `draft_model` selects a
+separate MLX DFlash2 directory. When the draft archive's `downloadUrl` pins a
+Hugging Face `/resolve/<commit>` directory, `install.sh` downloads `config.json` and `model.safetensors` into
 `models/<draft_model>/`, checking `configSha256` and `weightsSha256` separately.
 The other platforms retain their own descriptors and draft formats.
 

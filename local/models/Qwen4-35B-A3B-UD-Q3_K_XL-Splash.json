@@ -1,6 +1,6 @@
 {
   "id": "local-qwen4-35b-a3b-ud-q3-k-xl-splash",
-  "main_model": "Qwen4-35B-A3B-UD-Q3_K_XL",
+  "main_model": "Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002",
   "junieConfig": {
     "displayName": "Qwen4 35B A3B (Splash)",
     "providerName": "Local",
@@ -18,12 +18,20 @@
   },
   "archives": [
     {
-      "modelId": "Qwen4-35B-A3B-UD-Q3_K_XL",
-      "label": "Qwen4 35B A3B UD-Q3_K_XL",
-      "name": "Qwen4-35B-A3B-UD-Q3_K_XL",
-      "downloadUrl": "https://junie-local.erokhins.com/Qwen4-35B-A3B-UD-Q3_K_XL.zip",
-      "sha256": "abb44c78d50039b1c14f313d57397193b8a0c5cc4e00b38022fcfd3eba153416",
-      "size": 32117116733
+      "modelId": "Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002",
+      "label": "Qwen4 35B A3B UD-Q3_K_XL (part 1 of 2)",
+      "name": "Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+      "downloadUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+      "sha256": "8f74f0d5a9dda914c5dc2046249002d529cdbb84155559514921779d68b61810",
+      "size": 19360743520
+    },
+    {
+      "modelId": "Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002",
+      "label": "Qwen4 35B A3B UD-Q3_K_XL (part 2 of 2)",
+      "name": "Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf",
+      "downloadUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf",
+      "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+      "size": 11520258240
     },
     {
       "modelId": "Qwen4-35B-A3B-UD-Q3_K_XL-DFlash2-MLX",
