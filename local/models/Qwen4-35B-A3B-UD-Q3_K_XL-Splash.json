@@ -1,6 +1,7 @@
 {
   "id": "local-qwen4-35b-a3b-ud-q3-k-xl-splash",
   "main_model": "Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002",
+  "vision_model": "Qwen4-35B-A3B-UD-Q3_K_XL-mmproj-BF16",
   "junieConfig": {
     "displayName": "Qwen4 35B A3B (Splash)",
     "providerName": "Local",
@@ -32,6 +33,14 @@
       "downloadUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf",
       "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
       "size": 11520258240
+    },
+    {
+      "modelId": "Qwen4-35B-A3B-UD-Q3_K_XL-mmproj-BF16",
+      "label": "Qwen4 35B A3B (vision)",
+      "name": "Qwen4-35B-A3B-UD-Q3_K_XL-mmproj-BF16.gguf",
+      "downloadUrl": "https://junie-local.erokhins.com/Qwen4-35B-A3B-UD-Q3_K_XL-mmproj-BF16.gguf",
+      "sha256": "db3ccef727493272bd338ca87a3e186caaf5fe442118de1c561f7e07ac15a70e",
+      "size": 902822144
     },
     {
       "modelId": "Qwen4-35B-A3B-DFlash2",
