@@ -8,7 +8,7 @@
     "baseUrl": "http://localhost:$ENGINE_PORT/v1/chat/completions",
     "apiType": "OpenAICompletion",
     "apiKey": "$AUTH_TOKEN",
-    "maxContextLength": 250000,
+    "maxContextLength": 500000,
     "temperature": 1.0,
     "extraBody": {
       "top_p": 0.95,
