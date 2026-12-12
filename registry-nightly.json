@@ -68,7 +68,7 @@
     {
       "id": "antigravity-acp",
       "name": "Google Antigravity",
-      "version": "1.5.2",
+      "version": "1.5.29",
       "description": "Google’s AI coding agent",
       "website": "https://antigravity.google/docs/ide/extensions",
       "authors": [
@@ -79,40 +79,58 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://dl.google.com/agy-extensions/releases/macos/agy-acp-server-1.5.2-darwin-arm64.zip",
-            "cmd": "./agy_acp_server.par",
-            "sha256": "123a16d5c40a8ac99e20f01a62b68dd860fd96b1c528dfb8eaa37ca8733d4845"
+            "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/darwin-arm/cli_mac_arm64.tar.gz",
+            "cmd": "./antigravity",
+            "sha256": "66fd36a9d337ab7328d1c5fc617724c2bc1e4cd42918c4cb59dcaa8e4c26e664",
+            "args": [
+              "acp",
+              "--process-per-session"
+            ]
           },
           "darwin-x86_64": {
-            "archive": "https://dl.google.com/agy-extensions/releases/macos/agy-acp-server-1.5.2-darwin-x86_64.zip",
-            "cmd": "./agy_acp_server.par",
-            "sha256": "92addb5580577b5356d35484d72d1a113d9c5312ad766bcb304983aa8e3fbb06"
+            "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/darwin-x64/cli_mac_x64.tar.gz",
+            "cmd": "./antigravity",
+            "sha256": "3a7daf4897fca675e52cba96a81a94feb8f62d78812b22c27d80621f3acecf5d",
+            "args": [
+              "acp",
+              "--process-per-session"
+            ]
           },
           "linux-x86_64": {
-            "archive": "https://dl.google.com/agy-extensions/releases/linux/agy-acp-server-1.5.2-linux-x86_64.zip",
-            "cmd": "./agy_acp_server.par",
+            "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+            "cmd": "./antigravity",
             "args": [
-              "--uid="
+              "acp",
+              "--process-per-session"
             ],
-            "sha256": "99dd8612450805011619d7b8447ce374c289e00549d8557f36790e1dd6256852"
+            "sha256": "617ab53be8c77ad6c496ca9d3d108f569612b82785d639c69c45b0075b263555"
           },
           "linux-aarch64": {
-            "archive": "https://dl.google.com/agy-extensions/releases/linux/agy-acp-server-1.5.2-linux-arm64.zip",
-            "cmd": "./agy_acp_server.par",
+            "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-arm/cli_linux_arm64.tar.gz",
+            "cmd": "./antigravity",
             "args": [
-              "--uid="
+              "acp",
+              "--process-per-session"
             ],
-            "sha256": "e729e05ef54ef0763e48900032466b47fa7c9939cde257f93ba49410ab577acb"
+            "sha256": "b9669b72775e0fe604ae71389b2b4fd34bf4a0dc8ed4edae7806349a677a6a20"
           },
           "windows-x86_64": {
-            "archive": "https://dl.google.com/agy-extensions/releases/windows/agy-acp-server-1.5.2-windows-x86_64.zip",
-            "cmd": "./agy_acp_server.exe",
-            "sha256": "5cbadd4f4df698572473d8890fc26ec2dc1724501f06e3a963941daec2bd21d6"
+            "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/windows-x64/cli_windows_x64.exe",
+            "cmd": "./cli_windows_x64.exe",
+            "sha256": "1e6bc614f11310a6c6e9c6d643d3309f071d7d9f099e7e24c9007f0fea59e88c",
+            "args": [
+              "acp",
+              "--process-per-session"
+            ]
           },
           "windows-aarch64": {
-            "archive": "https://dl.google.com/agy-extensions/releases/windows/agy-acp-server-1.5.2-windows-arm64.zip",
-            "cmd": "./agy_acp_server.exe",
-            "sha256": "8a4b2ea8df2ffefae33309348752e9119d21a6d36090c0eb48631c2e8f5781ab"
+            "archive": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/windows-arm/cli_windows_arm64.exe",
+            "cmd": "./cli_windows_arm64.exe",
+            "sha256": "be5ea15ffb58c82f7f59ee028b0d59bde28e9ef18287671c6325810d4573fb59",
+            "args": [
+              "acp",
+              "--process-per-session"
+            ]
           }
         }
       },
@@ -241,7 +259,7 @@
     {
       "id": "claude-acp",
       "name": "Claude Agent",
-      "version": "0.117.0",
+      "version": "0.117.1",
       "description": "ACP wrapper for Anthropic's Claude",
       "repository": "https://github.com/agentclientprotocol/claude-agent-acp",
       "authors": [
@@ -254,38 +272,38 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.117.0/claude-agent-acp-darwin-arm64.zip",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.117.1/claude-agent-acp-darwin-arm64.zip",
             "cmd": "./claude-agent-acp",
-            "sha256": "ecb4ccc79d9dcbcad98125e0ec0f66b3fc529ac1cfbc4b0d5891b51e95a2b5a8"
+            "sha256": "58480d5aa55e941d2c75f8a7109e86c03fa25538b4cbc9e5639894b48c6f2ce0"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.117.0/claude-agent-acp-darwin-x64.zip",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.117.1/claude-agent-acp-darwin-x64.zip",
             "cmd": "./claude-agent-acp",
-            "sha256": "2c4ef76a7497fb19f7972e6f409690611a86f680f3ffe1320df25adffaaaf550"
+            "sha256": "2ce9512cf6ebf5868acf0b71d12438fba4290359bd1a122f966e7a52d8680c4d"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.117.0/claude-agent-acp-linux-arm64.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.117.1/claude-agent-acp-linux-arm64.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "843e8b7ad13e21131e0c68e5c158901c958e9ae7011d6d1d75540c33fbd86098"
+            "sha256": "fb1c62e51db545e05e2c4b18b748edd9d5e2acddbe166ed59f93b3bb04c944f4"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.117.0/claude-agent-acp-linux-x64.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.117.1/claude-agent-acp-linux-x64.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "79c169ea94295db695a108bddf801ae566258f3abb3e38942917767701845852"
+            "sha256": "b5629b4dadc8b4f6129e34adee9a2b19cd79674cfbe84dab853d4e8737d674e5"
           },
           "linux-aarch64-musl": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.117.0/claude-agent-acp-linux-arm64-musl.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.117.1/claude-agent-acp-linux-arm64-musl.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "bf586261d0332de42fff52379971b3f5723299c57e5449477b19735936dad0e4"
+            "sha256": "f89fd5f6459e6c4a93f64eec4d2dd8f9205c4279b4c9230f0b7f081c81bedb78"
           },
           "linux-x86_64-musl": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.117.0/claude-agent-acp-linux-x64-musl.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.117.1/claude-agent-acp-linux-x64-musl.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "c963f718c52a5bad4957ed95a01f55a1a5d27331a23f25e4274c4940a7fceb95"
+            "sha256": "bc939358469b8ee14c3e478ec86a287619b3f499bd8569df5b1532eeac397eaf"
           }
         },
         "npx": {
-          "package": "@agentclientprotocol/claude-agent-acp@0.117.0"
+          "package": "@agentclientprotocol/claude-agent-acp@0.117.1"
         }
       },
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/claude-acp.svg"
@@ -336,7 +354,7 @@
     {
       "id": "codex-acp",
       "name": "Codex",
-      "version": "2.13.0",
+      "version": "2.14.0",
       "description": "ACP adapter for OpenAI's coding assistant",
       "repository": "https://github.com/agentclientprotocol/codex-acp",
       "authors": [
@@ -348,7 +366,7 @@
       "license_url": "https://github.com/agentclientprotocol/codex-acp/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@agentclientprotocol/codex-acp@2.13.0"
+          "package": "@agentclientprotocol/codex-acp@2.14.0"
         }
       },
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/codex-acp.svg"
@@ -695,7 +713,7 @@
     {
       "id": "factory-droid",
       "name": "Factory Droid",
-      "version": "1.31.0",
+      "version": "1.32.4",
       "description": "Factory Droid - AI coding agent powered by Factory AI",
       "website": "https://factory.ai/product/cli",
       "authors": [
@@ -705,7 +723,7 @@
       "license_url": "https://factory.ai/legal/terms",
       "distribution": {
         "npx": {
-          "package": "droid@1.31.0",
+          "package": "droid@1.32.4",
           "args": [
             "exec",
             "--output-format",
@@ -769,7 +787,7 @@
     {
       "id": "github-copilot-cli",
       "name": "GitHub Copilot",
-      "version": "1.0.124",
+      "version": "1.0.125",
       "description": "GitHub's AI pair programmer",
       "repository": "https://github.com/github/copilot-cli",
       "website": "https://github.com/features/copilot/cli/",
@@ -780,7 +798,7 @@
       "license_url": "https://github.com/github/copilot-cli/blob/main/LICENSE.md",
       "distribution": {
         "npx": {
-          "package": "@github/copilot@1.0.124",
+          "package": "@github/copilot@1.0.125",
           "args": [
             "--acp"
           ]
@@ -857,7 +875,7 @@
     {
       "id": "glm-acp-agent",
       "name": "GLM Agent",
-      "version": "1.19.0",
+      "version": "1.20.0",
       "description": "ACP agent powered by Zhipu AI's GLM Coding Plan models (glm-5.1, glm-5-turbo, glm-4.7, glm-4.5-air). Supports streaming, tool calls, mid-session model switching, image input via Z.AI Coding Plan Vision MCP, and session load/fork/resume with on-disk persistence.",
       "repository": "https://github.com/stefandevo/glm-acp-agent",
       "authors": [
@@ -868,7 +886,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/glm-acp-agent.svg",
       "distribution": {
         "npx": {
-          "package": "glm-acp-agent@1.19.0"
+          "package": "glm-acp-agent@1.20.0"
         }
       }
     },
@@ -1034,7 +1052,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4336.1",
+      "version": "4337.1",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -1046,42 +1064,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4336.1/junie-nightly-4336.1-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4337.1/junie-nightly-4337.1-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4336.1/junie-nightly-4336.1-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4337.1/junie-nightly-4337.1-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4336.1/junie-nightly-4336.1-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4337.1/junie-nightly-4337.1-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4336.1/junie-nightly-4336.1-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4337.1/junie-nightly-4337.1-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4336.1/junie-nightly-4336.1-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4337.1/junie-nightly-4337.1-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4336.1/junie-nightly-4336.1-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4337.1/junie-nightly-4337.1-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
@@ -1174,7 +1192,7 @@
     {
       "id": "kimchi",
       "name": "Kimchi",
-      "version": "1.54.0",
+      "version": "1.58.2",
       "description": "Coding agent powered by multi-model orchestration",
       "repository": "https://github.com/getkimchi/kimchi",
       "website": "https://kimchi.dev",
@@ -1186,8 +1204,8 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.54.0/kimchi_darwin_arm64.tar.gz",
-            "sha256": "1e9c4d38577f3107c62391f30b2234658ade0fe966d1e1c002713d7c6d546ceb",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.58.2/kimchi_darwin_arm64.tar.gz",
+            "sha256": "51b4a14314601cf8b302de4e2d40dfecd8a6b87e39490e310acbaa7bfbab0ecd",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1195,8 +1213,8 @@
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.54.0/kimchi_darwin_amd64.tar.gz",
-            "sha256": "2d9b6beb984d4c8cec37c04af6bac302ece48712dee8aee6f0ff6a4e30157ca9",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.58.2/kimchi_darwin_amd64.tar.gz",
+            "sha256": "4481e76e9de9984e03f69105f7d6540a866c918cbedfe4934a9ed41a549d0acd",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1204,8 +1222,8 @@
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.54.0/kimchi_linux_arm64.tar.gz",
-            "sha256": "f5cf7aa6906c35e18fe24f78c35c02750fad6b0e9806436bf0f435dcb0a8bc1b",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.58.2/kimchi_linux_arm64.tar.gz",
+            "sha256": "d50a0662cca50319ddf2fe5be5cf005ac6975864594d1988252eaef46e3eae8c",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1213,8 +1231,8 @@
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.54.0/kimchi_linux_amd64.tar.gz",
-            "sha256": "238f0349395d5e739d66170801f116e2eba39db2f51df08d52b5850103f7f259",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.58.2/kimchi_linux_amd64.tar.gz",
+            "sha256": "03e95ccfaa3764a1500403ef3f1c4fc3737fed50385fcd5d2c84c8dcbedc2936",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1222,8 +1240,8 @@
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.54.0/kimchi_windows_amd64.zip",
-            "sha256": "63fb37868addd2cec98eb5410c3e6be715b014950dfefd6209af8c75bf41de81",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.58.2/kimchi_windows_amd64.zip",
+            "sha256": "51b4ceefc8016b1f304293f56fd60a8faa5faa07820ad9ec09327555cb637fce",
             "cmd": "./bin/kimchi.exe",
             "args": [
               "--mode",
@@ -1821,7 +1839,7 @@
     {
       "id": "qoder",
       "name": "Qoder CLI",
-      "version": "1.1.110",
+      "version": "1.1.111",
       "description": "AI coding assistant with agentic capabilities",
       "website": "https://qoder.com",
       "authors": [
@@ -1832,7 +1850,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/qoder.svg",
       "distribution": {
         "npx": {
-          "package": "@qoder-ai/qodercli@1.1.110",
+          "package": "@qoder-ai/qodercli@1.1.111",
           "args": [
             "--acp"
           ]
