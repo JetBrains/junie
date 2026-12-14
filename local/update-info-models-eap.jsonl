@@ -1,10 +1,10 @@
-{"platform":"windows-amd64","min_vram":12,"id":"Inkling-2-Mini-UD-Q3_K_XL","displayName":"Inkling 2 Mini","description":"Thinking Machines Lab · Near Haiku 5.5 Low overall; faster, lightweight coding-agent specialist."}
-{"platform":"windows-aarch64","min_vram":12,"id":"Inkling-2-Mini-UD-Q3_K_XL","displayName":"Inkling 2 Mini","description":"Thinking Machines Lab · Near Haiku 5.5 Low overall; faster, lightweight coding-agent specialist."}
-{"platform":"linux-amd64","min_vram":12,"id":"Inkling-2-Mini-UD-Q3_K_XL","displayName":"Inkling 2 Mini","description":"Thinking Machines Lab · Near Haiku 5.5 Low overall; faster, lightweight coding-agent specialist."}
-{"platform":"linux-aarch64","min_vram":12,"id":"Inkling-2-Mini-UD-Q3_K_XL","displayName":"Inkling 2 Mini","description":"Thinking Machines Lab · Near Haiku 5.5 Low overall; faster, lightweight coding-agent specialist."}
 {"platform":"windows-amd64","min_vram":12,"id":"Qwen4-35B-A3B-UD-Q3_K_XL","displayName":"Qwen4 35B A3B","description":"Alibaba · Near Sonnet 5.5 Low overall; strong local coding agent."}
 {"platform":"windows-aarch64","min_vram":12,"id":"Qwen4-35B-A3B-UD-Q3_K_XL","displayName":"Qwen4 35B A3B","description":"Alibaba · Near Sonnet 5.5 Low overall; strong local coding agent."}
 {"platform":"linux-amd64","min_vram":12,"id":"Qwen4-35B-A3B-UD-Q3_K_XL","displayName":"Qwen4 35B A3B","description":"Alibaba · Near Sonnet 5.5 Low overall; strong local coding agent."}
 {"platform":"linux-aarch64","min_vram":12,"id":"Qwen4-35B-A3B-UD-Q3_K_XL","displayName":"Qwen4 35B A3B","description":"Alibaba · Near Sonnet 5.5 Low overall; strong local coding agent."}
-{"platform":"macos-aarch64","min_vram":32,"id":"Inkling-2-Mini-UD-Q3_K_XL-Splash","displayName":"Inkling 2 Mini (Splash)","description":"Inkling 2 Mini GGUF with an MLX DFlash2 draft and vision projector."}
 {"platform":"macos-aarch64","min_vram":40,"id":"Qwen4-35B-A3B-UD-Q3_K_XL-Splash","displayName":"Qwen4 35B A3B (Splash)","description":"Qwen4 35B A3B GGUF with an MLX DFlash2 draft and vision projector."}
+{"platform":"windows-amd64","min_vram":12,"id":"Inkling-2-Mini-UD-Q3_K_XL","displayName":"Inkling 2 Mini","description":"Thinking Machines Lab · Near Haiku 5.5 Low overall; faster, lightweight coding-agent specialist."}
+{"platform":"windows-aarch64","min_vram":12,"id":"Inkling-2-Mini-UD-Q3_K_XL","displayName":"Inkling 2 Mini","description":"Thinking Machines Lab · Near Haiku 5.5 Low overall; faster, lightweight coding-agent specialist."}
+{"platform":"linux-amd64","min_vram":12,"id":"Inkling-2-Mini-UD-Q3_K_XL","displayName":"Inkling 2 Mini","description":"Thinking Machines Lab · Near Haiku 5.5 Low overall; faster, lightweight coding-agent specialist."}
+{"platform":"linux-aarch64","min_vram":12,"id":"Inkling-2-Mini-UD-Q3_K_XL","displayName":"Inkling 2 Mini","description":"Thinking Machines Lab · Near Haiku 5.5 Low overall; faster, lightweight coding-agent specialist."}
+{"platform":"macos-aarch64","min_vram":32,"id":"Inkling-2-Mini-UD-Q3_K_XL-Splash","displayName":"Inkling 2 Mini (Splash)","description":"Inkling 2 Mini GGUF with an MLX DFlash2 draft and vision projector."}
