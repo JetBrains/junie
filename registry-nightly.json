@@ -333,7 +333,7 @@
     {
       "id": "codebuddy-code",
       "name": "Codebuddy Code",
-      "version": "2.191.0",
+      "version": "2.191.1",
       "description": "Tencent Cloud's official intelligent coding tool",
       "website": "https://www.codebuddy.cn/cli/",
       "authors": [
@@ -343,7 +343,7 @@
       "license_url": "https://www.codebuddy.cn/agreement/",
       "distribution": {
         "npx": {
-          "package": "@tencent-ai/codebuddy-code@2.191.0",
+          "package": "@tencent-ai/codebuddy-code@2.191.1",
           "args": [
             "--acp"
           ]
@@ -354,7 +354,7 @@
     {
       "id": "codex-acp",
       "name": "Codex",
-      "version": "2.14.0",
+      "version": "2.14.1",
       "description": "ACP adapter for OpenAI's coding assistant",
       "repository": "https://github.com/agentclientprotocol/codex-acp",
       "authors": [
@@ -366,7 +366,7 @@
       "license_url": "https://github.com/agentclientprotocol/codex-acp/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@agentclientprotocol/codex-acp@2.14.0"
+          "package": "@agentclientprotocol/codex-acp@2.14.1"
         }
       },
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/codex-acp.svg"
@@ -691,7 +691,7 @@
     {
       "id": "dirac",
       "name": "Dirac",
-      "version": "0.6.6",
+      "version": "0.6.7",
       "description": "Reduces API costs by more than 50%, produces better and faster work. Uses Hash anchored parallel edits, AST manipulation and a whole lot of neat optimizations. Fully Open Source.",
       "repository": "https://github.com/dirac-run/dirac",
       "website": "https://dirac.run",
@@ -703,7 +703,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/dirac.svg",
       "distribution": {
         "npx": {
-          "package": "dirac-cli@0.6.6",
+          "package": "dirac-cli@0.6.7",
           "args": [
             "--acp"
           ]
@@ -713,7 +713,7 @@
     {
       "id": "factory-droid",
       "name": "Factory Droid",
-      "version": "1.32.4",
+      "version": "1.33.0",
       "description": "Factory Droid - AI coding agent powered by Factory AI",
       "website": "https://factory.ai/product/cli",
       "authors": [
@@ -723,7 +723,7 @@
       "license_url": "https://factory.ai/legal/terms",
       "distribution": {
         "npx": {
-          "package": "droid@1.32.4",
+          "package": "droid@1.33.0",
           "args": [
             "exec",
             "--output-format",
@@ -809,7 +809,7 @@
     {
       "id": "gitlab-duo",
       "name": "GitLab Duo",
-      "version": "10.9.0",
+      "version": "10.10.0",
       "description": "Use the GitLab Duo CLI as a coding agent in your editor (experimental)",
       "repository": "https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp",
       "website": "https://docs.gitlab.com/user/gitlab_duo_cli/use/#use-the-gitlab-duo-cli-in-an-acp-client",
@@ -822,52 +822,52 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.9.0/duo-darwin-arm64",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.10.0/duo-darwin-arm64",
             "cmd": "./duo-darwin-arm64",
             "args": [
               "acp"
             ],
-            "sha256": "68f64550327d4ae46a84e34d7599d9cc74a621cea17d454e45798e3db9032144"
+            "sha256": "6769abed1d35c3e466e4da92ed5ae88128ab95b4f7c75d05ca0651b85bc46d17"
           },
           "darwin-x86_64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.9.0/duo-darwin-x64-baseline",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.10.0/duo-darwin-x64-baseline",
             "cmd": "./duo-darwin-x64-baseline",
             "args": [
               "acp"
             ],
-            "sha256": "adbfc685e5ceadd00f749eb62adf7c6f4eeb437bdc8592ccc122909edc05d413"
+            "sha256": "8dee0c6ee0cd819e84cd3990c5848734aabb6369294238c0ea392693a0e1786b"
           },
           "linux-aarch64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.9.0/duo-linux-arm64",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.10.0/duo-linux-arm64",
             "cmd": "./duo-linux-arm64",
             "args": [
               "acp"
             ],
-            "sha256": "da06b973ec71a23ebc7affcbc6ce370b35eb63ed90ad8df5382a02820cbedb66"
+            "sha256": "b5ef9947f2baf7df80f41048629149b04c729e511178203b0b9c0282b030d34e"
           },
           "linux-x86_64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.9.0/duo-linux-x64",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.10.0/duo-linux-x64",
             "cmd": "./duo-linux-x64",
             "args": [
               "acp"
             ],
-            "sha256": "0ab762257033e8c31286f6d511fd0780860bc6676b114234cf312fce7e681f0d"
+            "sha256": "9c4d580756bf57bf3415960d0e0b1cfb888efc353b4d2c1de8d2b61697e31904"
           },
           "windows-aarch64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.9.0/duo-windows-arm64.exe",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.10.0/duo-windows-arm64.exe",
             "cmd": "./duo-windows-arm64.exe",
             "args": [
               "acp"
             ],
-            "sha256": "9ef1cd8430513e28a57dc5188f8ffed6220b4871cc9c6879a6b67b1daab20772"
+            "sha256": "54907e0676ae40681ae4dc368086e4c6e666b201bf44f9761f89bebf52fd47c3"
           },
           "windows-x86_64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.9.0/duo-windows-x64-baseline.exe",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.10.0/duo-windows-x64-baseline.exe",
             "cmd": "./duo-windows-x64-baseline.exe",
             "args": [
               "acp"
             ],
-            "sha256": "ded4b03a8b2d522d173a0b791bfe9f8bdcb277d76fa8205eb7c97924eb5db551"
+            "sha256": "ca0d6265bd0aa32c28385e02ffe898c3a7cd8b33126a566f97aba14e05c4127e"
           }
         }
       }
@@ -875,7 +875,7 @@
     {
       "id": "glm-acp-agent",
       "name": "GLM Agent",
-      "version": "1.20.0",
+      "version": "1.21.0",
       "description": "ACP agent powered by Zhipu AI's GLM Coding Plan models (glm-5.1, glm-5-turbo, glm-4.7, glm-4.5-air). Supports streaming, tool calls, mid-session model switching, image input via Z.AI Coding Plan Vision MCP, and session load/fork/resume with on-disk persistence.",
       "repository": "https://github.com/stefandevo/glm-acp-agent",
       "authors": [
@@ -886,7 +886,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/glm-acp-agent.svg",
       "distribution": {
         "npx": {
-          "package": "glm-acp-agent@1.20.0"
+          "package": "glm-acp-agent@1.21.0"
         }
       }
     },
@@ -967,7 +967,7 @@
     {
       "id": "grok-build",
       "name": "Grok Build",
-      "version": "1.0.111",
+      "version": "1.0.112",
       "description": "xAI's coding agent and CLI",
       "website": "https://x.ai/cli",
       "authors": [
@@ -977,7 +977,7 @@
       "license_url": "https://x.ai/legal/terms-of-service",
       "distribution": {
         "npx": {
-          "package": "@xai-official/grok@1.0.111",
+          "package": "@xai-official/grok@1.0.112",
           "args": [
             "agent",
             "stdio"
@@ -1052,7 +1052,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4337.1",
+      "version": "4340.1",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -1064,42 +1064,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4337.1/junie-nightly-4337.1-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4340.1/junie-nightly-4340.1-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4337.1/junie-nightly-4337.1-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4340.1/junie-nightly-4340.1-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4337.1/junie-nightly-4337.1-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4340.1/junie-nightly-4340.1-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4337.1/junie-nightly-4337.1-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4340.1/junie-nightly-4340.1-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4337.1/junie-nightly-4337.1-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4340.1/junie-nightly-4340.1-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4337.1/junie-nightly-4337.1-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4340.1/junie-nightly-4340.1-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
@@ -1192,7 +1192,7 @@
     {
       "id": "kimchi",
       "name": "Kimchi",
-      "version": "1.58.2",
+      "version": "1.59.0",
       "description": "Coding agent powered by multi-model orchestration",
       "repository": "https://github.com/getkimchi/kimchi",
       "website": "https://kimchi.dev",
@@ -1204,8 +1204,8 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.58.2/kimchi_darwin_arm64.tar.gz",
-            "sha256": "51b4a14314601cf8b302de4e2d40dfecd8a6b87e39490e310acbaa7bfbab0ecd",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.59.0/kimchi_darwin_arm64.tar.gz",
+            "sha256": "bcaaa7536ce3fa66d6a3ae31468e5efa395ad6ac305283c44cc77065fc4bbff6",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1213,8 +1213,8 @@
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.58.2/kimchi_darwin_amd64.tar.gz",
-            "sha256": "4481e76e9de9984e03f69105f7d6540a866c918cbedfe4934a9ed41a549d0acd",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.59.0/kimchi_darwin_amd64.tar.gz",
+            "sha256": "a80667dc3074a8844cfe6b2280fcd861b0a2bb305f0314cfe757d3d0f4e3a8ed",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1222,8 +1222,8 @@
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.58.2/kimchi_linux_arm64.tar.gz",
-            "sha256": "d50a0662cca50319ddf2fe5be5cf005ac6975864594d1988252eaef46e3eae8c",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.59.0/kimchi_linux_arm64.tar.gz",
+            "sha256": "ae439b07262f8ad6aa4a83e6097396ef6f61e8b6d73507a2220fe73e108a8eb3",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1231,8 +1231,8 @@
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.58.2/kimchi_linux_amd64.tar.gz",
-            "sha256": "03e95ccfaa3764a1500403ef3f1c4fc3737fed50385fcd5d2c84c8dcbedc2936",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.59.0/kimchi_linux_amd64.tar.gz",
+            "sha256": "c33ad5e914145112fa1a5e88035b5fb9ded7a2e6ee7eaf6e865c890d07896295",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1240,8 +1240,8 @@
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.58.2/kimchi_windows_amd64.zip",
-            "sha256": "51b4ceefc8016b1f304293f56fd60a8faa5faa07820ad9ec09327555cb637fce",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.59.0/kimchi_windows_amd64.zip",
+            "sha256": "304a37c0d62ea92f83f1fd9d9124c6c6a2cd5af666c7ac99150d046bada6dd1b",
             "cmd": "./bin/kimchi.exe",
             "args": [
               "--mode",
@@ -1569,7 +1569,7 @@
     {
       "id": "nova",
       "name": "Nova",
-      "version": "1.1.70",
+      "version": "1.1.71",
       "description": "Nova by Compass AI - a fully-fledged software engineer at your command",
       "repository": "https://github.com/Compass-Agentic-Platform/nova",
       "website": "https://www.compassap.ai/portfolio/nova.html",
@@ -1581,7 +1581,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/nova.svg",
       "distribution": {
         "npx": {
-          "package": "@compass-ai/nova@1.1.70",
+          "package": "@compass-ai/nova@1.1.71",
           "args": [
             "acp"
           ]
@@ -1860,7 +1860,7 @@
     {
       "id": "qwen-code",
       "name": "Qwen Code",
-      "version": "0.29.9",
+      "version": "0.30.0",
       "description": "Alibaba's Qwen coding assistant",
       "repository": "https://github.com/QwenLM/qwen-code",
       "website": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
@@ -1871,7 +1871,7 @@
       "license_url": "https://github.com/QwenLM/qwen-code/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@qwen-code/qwen-code@0.29.9",
+          "package": "@qwen-code/qwen-code@0.30.0",
           "args": [
             "--acp",
             "--experimental-skills"
@@ -1883,7 +1883,7 @@
     {
       "id": "sigit",
       "name": "siGit Code",
-      "version": "1.7.11",
+      "version": "1.7.12",
       "description": "Local-first coding agent. Runs entirely on your machine with optional on-device LLM inference via Onde.",
       "repository": "https://github.com/getsigit/sigit",
       "website": "https://github.com/getsigit/sigit",
@@ -1895,38 +1895,38 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/getsigit/sigit/releases/download/v1.7.11/sigit-macos-arm64.tar.gz",
+            "archive": "https://github.com/getsigit/sigit/releases/download/v1.7.12/sigit-macos-arm64.tar.gz",
             "cmd": "./sigit",
-            "sha256": "e6f11f8231087301396f3e69fa88973cba75823e72e12196221c334e6c014156"
+            "sha256": "5a29ebf9d38f32be03497d739bb1292ce716fbcdba85630b228ebbefd2f744d1"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/getsigit/sigit/releases/download/v1.7.11/sigit-macos-amd64.tar.gz",
+            "archive": "https://github.com/getsigit/sigit/releases/download/v1.7.12/sigit-macos-amd64.tar.gz",
             "cmd": "./sigit",
-            "sha256": "03ad90b24eef45ff9670eb78b186b9aedcfe91a9478c4a02dfba03949f68ea99"
+            "sha256": "025831df729885994a1cdca782fd9ccc4d8e1ec57c8dfa7e98cc79f0993701de"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/getsigit/sigit/releases/download/v1.7.11/sigit-linux-arm64",
+            "archive": "https://github.com/getsigit/sigit/releases/download/v1.7.12/sigit-linux-arm64",
             "cmd": "./sigit-linux-arm64",
-            "sha256": "fed2bcd36f2d59c4e224bc8ce79cd7280ed2bc7fb58d925ed2e0c7881da438df"
+            "sha256": "9e213063353ec9d5f28a53c6cd9ce05e1713d5bab6515addfe5632fc51d94c09"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/getsigit/sigit/releases/download/v1.7.11/sigit-linux-amd64",
+            "archive": "https://github.com/getsigit/sigit/releases/download/v1.7.12/sigit-linux-amd64",
             "cmd": "./sigit-linux-amd64",
-            "sha256": "0bcff3bc594456d7f7dd1595d5dfd5590b2d52dc63f81c22ae41b8e80b4fbc9b"
+            "sha256": "193a67aea7b32ba641c865a180ad49ed30d407d7ce05af25ea6aba8b785d1e58"
           },
           "windows-aarch64": {
-            "archive": "https://github.com/getsigit/sigit/releases/download/v1.7.11/sigit-win-arm64.exe",
+            "archive": "https://github.com/getsigit/sigit/releases/download/v1.7.12/sigit-win-arm64.exe",
             "cmd": "./sigit-win-arm64.exe",
-            "sha256": "564e02799b6b315dd81c569a561f2a98a357c4acd0b2d0fa24e4d5161170afd0"
+            "sha256": "206cb3b2656e68205f02796df5ed0524c90c8e3f030a4d02b4677297ed563bc4"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/getsigit/sigit/releases/download/v1.7.11/sigit-win-amd64.exe",
+            "archive": "https://github.com/getsigit/sigit/releases/download/v1.7.12/sigit-win-amd64.exe",
             "cmd": "./sigit-win-amd64.exe",
-            "sha256": "5a39ebe1b4a4ea77d7f2e9b50d6112e719f19f81cb4da9f969684d5341b3e3ac"
+            "sha256": "e870e45c3b921ed0c70700e7dfadc4ecfb12456f623dc63732291f6c1aaf2762"
           }
         },
         "npx": {
-          "package": "@smbcloud/sigit@1.7.11"
+          "package": "@smbcloud/sigit@1.7.12"
         }
       },
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/sigit.svg"
