@@ -1,7 +1,7 @@
 {
   "id": "local-inkling-2-mini-ud-q3-k-xl",
   "main_model": "Inkling-2-Mini-UD-Q3_K_XL",
-  "draft_model": "Inkling-2-Mini-DSpark-333M",
+  "draft_model": "Inkling-2-Mini-DFlash2",
   "vision_model": "Inkling-2-Mini-Vision-v2",
   "draft_kind": "dflash",
   "junieConfig": {
@@ -38,12 +38,12 @@
       "size": 636551168
     },
     {
-      "modelId": "Inkling-2-Mini-DSpark-333M",
-      "label": "Inkling 2 Mini DSpark draft",
-      "name": "Inkling-2-Mini-DSpark-333M.gguf",
-      "downloadUrl": "https://download.jetbrains.com/resources/junie-local/Inkling-2-Mini-DSpark-333M.gguf",
-      "sha256": "89cddd423e0b05a55ee97384c6cc3b45e608e683f5a70030892bfceb9dfa6f05",
-      "size": 333053536
+      "modelId": "Inkling-2-Mini-DFlash2",
+      "label": "Inkling 2 Mini DFlash2 draft",
+      "name": "Inkling-2-Mini-DFlash2",
+      "downloadUrl": "https://download.jetbrains.com/resources/junie-local/Inkling-2-Mini-DFlash2.zip",
+      "sha256": "8e008f749e0baa18db344b557831bfd0b107fb6d2eeff2599218b5a0da23c713",
+      "size": 990287569
     }
   ]
 }
