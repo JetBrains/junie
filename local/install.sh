@@ -19,12 +19,8 @@ esac
 require_commands() {
   missing=""
   common="curl tar head"
-  # unzip is only needed for the ZIP model archives, which macOS is the only
-  # platform to ship: on Linux the models are single .gguf files and the engine
-  # is a tar.gz, so neither path ever calls unzip. tput is only required on
-  # macOS, where it is part of the base system: every call site falls back to
-  # an 80-column terminal, so on Linux it would block minimal images (fedora,
-  # alpine ship without it) for nothing.
+  # Linux checks for unzip when installing a ZIP model. Single-file models
+  # do not need it, and progress reporting falls back to 80 columns without tput.
   if [ "$OS_TYPE" = "macos" ]; then
     required="$common unzip tput shasum pgrep xxd sysctl sw_vers"
   else
@@ -1292,37 +1288,37 @@ download_and_verify() {
   printf '  %sSHA256 verified%s %s%s%s\n' "$JUNIE_GREEN" "$RESET" "$GRAY_DIM" "$actual" "$RESET"
 }
 
-# A completion marker is written only after a verified GGUF file is moved into
+# A completion marker is written only after a verified file is copied into
 # place or a model ZIP is fully extracted. Both formats use the same model id.
 model_completion_marker() {
   echo "$MODELS_DIR/.$1.installed"
 }
 
-model_installed() {
-  local model_id="$1" archive="$2"
-  [ -f "$(model_completion_marker "$model_id")" ] || return 1
-  # The marker is the primary record; the weights still have to be there, so a
-  # model whose file was deleted or truncated is not reported as installed.
-  case "$archive" in
-    *.gguf) [ -s "$MODELS_DIR/$archive" ] ;;
-    *) [ -d "$MODELS_DIR/$model_id" ] ;;
-  esac
+# A model bundle can have an extensionless name and a ZIP download URL.
+is_zip_model_archive() {
+  case "$1" in *.[zZ][iI][pP]) return 0 ;; esac
+  case "${2%%[?#]*}" in *.[zZ][iI][pP]) return 0 ;; esac
+  return 1
 }
 
-# A .gguf archive is the weights file itself: it is copied into models/ under
-# its own name, and nothing is unpacked.
-# Usage: install_gguf_model <model-id> <archive>
-install_gguf_model() {
-  gguf_model_id="$1"
-  gguf_archive="$2"
+model_installed() {
+  local model_id="$1" archive="$2" url="$3"
+  [ -f "$(model_completion_marker "$model_id")" ] || return 1
+  if is_zip_model_archive "$archive" "$url"; then
+    [ -d "$MODELS_DIR/$model_id" ]
+  else
+    [ -s "$MODELS_DIR/$archive" ]
+  fi
+}
 
-  cp -f "$DOWNLOAD_DIR/$gguf_archive" "$MODELS_DIR/$gguf_archive"
-  touch "$(model_completion_marker "$gguf_model_id")"
+# Single files keep their original names, including GGUF, Strata and draft files.
+install_model_file() {
+  local file_model_id="$1" file_name="$2"
+  cp -f "$DOWNLOAD_DIR/$file_name" "$MODELS_DIR/$file_name"
+  touch "$(model_completion_marker "$file_model_id")"
   printf '  %sModel installed.%s\n\n' "$JUNIE_GREEN" "$RESET"
 }
 
-# Any other archive is a ZIP holding a models/<model-id> directory, which is
-# unpacked in place.
 # Usage: install_zip_model <model-id> <archive> [label]
 install_zip_model() {
   zip_model_id="$1"
@@ -1357,7 +1353,7 @@ install_model_if_needed() {
   model_id=$(get_archive_field "$archive_index" modelId)
   model_label=$(get_archive_field "$archive_index" label)
 
-  if model_installed "$model_id" "$archive_file"; then
+  if model_installed "$model_id" "$archive_file" "$download_url"; then
     printf '  %sModel %s is already installed. Skipping.%s\n\n' "$GRAY" "$model_id" "$RESET"
     return 0
   fi
@@ -1368,10 +1364,11 @@ install_model_if_needed() {
   # must not be reported as finished by the next run.
   rm -f "$(model_completion_marker "$model_id")"
   download_and_verify "$download_url" "$archive_file" "$sha256_sum" "$model_label"
-  case "$archive_file" in
-    *.gguf) install_gguf_model "$model_id" "$archive_file" ;;
-    *) install_zip_model "$model_id" "$archive_file" "$model_label" ;;
-  esac
+  if is_zip_model_archive "$archive_file" "$download_url"; then
+    install_zip_model "$model_id" "$archive_file" "$model_label"
+  else
+    install_model_file "$model_id" "$archive_file"
+  fi
 }
 
 if [ "$LIST_MODELS" = true ] || [ "$CHECK_ENGINE_UPDATE" != true ]; then
@@ -1871,11 +1868,11 @@ MAIN_ARCHIVE_INDEX=$(get_main_archive_index)
 MAIN_MODEL_ID=$(get_archive_field "$MAIN_ARCHIVE_INDEX" modelId)
 MAIN_LABEL=$(get_archive_field "$MAIN_ARCHIVE_INDEX" label)
 MAIN_ARCHIVE=$(get_archive_field "$MAIN_ARCHIVE_INDEX" name)
-# Same rule as model_installed: a .gguf archive is the weights file itself and
-# keeps its own name in models/, everything else is unpacked into models/<id>.
-case "$MAIN_ARCHIVE" in
-  *.gguf) MAIN_MODEL_PATH="$MODELS_DIR/$MAIN_ARCHIVE" ;;
-  *) MAIN_MODEL_PATH="$MODELS_DIR/$MAIN_MODEL_ID" ;;
-esac
+MAIN_DOWNLOAD_URL=$(get_archive_field "$MAIN_ARCHIVE_INDEX" downloadUrl)
+if is_zip_model_archive "$MAIN_ARCHIVE" "$MAIN_DOWNLOAD_URL"; then
+  MAIN_MODEL_PATH="$MODELS_DIR/$MAIN_MODEL_ID"
+else
+  MAIN_MODEL_PATH="$MODELS_DIR/$MAIN_ARCHIVE"
+fi
 emit_event "\"event\":\"done\",\"model_id\":\"$JUNIE_MODEL_ID\",\"port\":$ENGINE_PORT,\"model_path\":\"$(json_escape "$MAIN_MODEL_PATH")\",\"label\":\"$(json_escape "$MAIN_LABEL")\""
 wait_and_exit 0
