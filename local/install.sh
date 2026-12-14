@@ -66,9 +66,9 @@ LIST_MODELS=false
 CHECK_ENGINE_UPDATE=false
 UPDATE=false
 if [ "$OS_TYPE" = "macos" ]; then
-  MODEL="Qwen3.6-27B-MLX-4bit"
+  MODEL="Qwen4-35B-A3B-UD-Q3_K_XL-Splash"
 else
-  MODEL="Inkling-2-Mini-UD-Q3_K_XL"
+  MODEL="Qwen4-35B-A3B-UD-Q3_K_XL"
 fi
 CHANNEL="main"
 
