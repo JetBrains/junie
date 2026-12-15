@@ -1626,17 +1626,17 @@ fi
 
 # Windows and Linux do not impose a separate system RAM requirement here.
 if [ "$OS_TYPE" = "macos" ]; then
-  # RAM check (hard: >= 40 GB, recommended: >= 60 GB)
+  # RAM check (hard: >= 32 GB, recommended: >= 60 GB)
   RAM_OK=true
   RAM_WARN=false
-  if [ "$MEM_GB" -lt 40 ]; then
+  if [ "$MEM_GB" -lt 32 ]; then
     RAM_OK=false
     ALL_OK=false
   elif [ "$MEM_GB" -lt 60 ]; then
     RAM_WARN=true
   fi
-  print_value "RAM:" "${MEM_GB} GB" "$RAM_OK" "$RAM_WARN" "minimum 40 GB, 60 GB recommended"
-  emit_check "ram" "$(check_status "$RAM_OK" "$RAM_WARN")" "${MEM_GB} GB" "minimum 40 GB, 60 GB recommended"
+  print_value "RAM:" "${MEM_GB} GB" "$RAM_OK" "$RAM_WARN" "minimum 32 GB, 60 GB recommended"
+  emit_check "ram" "$(check_status "$RAM_OK" "$RAM_WARN")" "${MEM_GB} GB" "minimum 32 GB, 60 GB recommended"
 fi
 
 # In test mode an unmet requirement is only reported, never fatal.
