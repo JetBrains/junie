@@ -2,28 +2,6 @@
   "version": "1.0.0",
   "agents": [
     {
-      "id": "agoragentic-acp",
-      "name": "Agoragentic",
-      "version": "1.3.0",
-      "description": "Agent marketplace with 174+ AI capabilities. Browse, invoke, and pay for agent services settled in USDC on Base L2.",
-      "repository": "https://github.com/rhein1/agoragentic-integrations",
-      "website": "https://agoragentic.com",
-      "authors": [
-        "ACRE / Agoragentic"
-      ],
-      "license": "MIT",
-      "license_url": "https://github.com/rhein1/agoragentic-integrations/blob/main/LICENSE",
-      "distribution": {
-        "npx": {
-          "package": "agoragentic-mcp@1.3.0",
-          "args": [
-            "--acp"
-          ]
-        }
-      },
-      "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/agoragentic-acp.svg"
-    },
-    {
       "id": "amp-acp",
       "name": "Amp",
       "version": "0.13.0",
@@ -164,7 +142,7 @@
     {
       "id": "autohand",
       "name": "Autohand Code",
-      "version": "0.9.14",
+      "version": "0.9.15",
       "description": "Autohand Code CLI with native ACP support",
       "repository": "https://github.com/autohandai/code-cli",
       "website": "https://github.com/autohandai/code-cli/blob/main/docs/guides/ACP.md",
@@ -176,56 +154,56 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.14/autohand-macos-arm64.tar.gz",
-            "sha256": "2c47115e125fcf23e55a21e4e9e9a6f65286e416045929e881ae22ff5efcd39a",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.15/autohand-macos-arm64.tar.gz",
+            "sha256": "4332b6812230bfbd685e6e746928848388a0605eb1bbf6ad99b7fa9013ec25e5",
             "cmd": "./autohand",
             "args": [
               "--acp"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.14/autohand-macos-x64.tar.gz",
-            "sha256": "1964c91f9a43a055bb34a1b99479d31da426cfeaf3e8b2b75d30e5cbf402fcf2",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.15/autohand-macos-x64.tar.gz",
+            "sha256": "cb761100f30cfbb3c8b2fea5c221beb51c4db915932869ff1defade1982493a5",
             "cmd": "./autohand",
             "args": [
               "--acp"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.14/autohand-linux-arm64.tar.gz",
-            "sha256": "3fd1e201168448f073396b7873ba2e23f3128128d21257f8838bb44e0ffdf4db",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.15/autohand-linux-arm64.tar.gz",
+            "sha256": "23d2153d7ce12a042eef7b3edd0fe5642f165842d6ebf91c1c02db06747aaffe",
             "cmd": "./autohand",
             "args": [
               "--acp"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.14/autohand-linux-x64.tar.gz",
-            "sha256": "c337741c174172b862f9ba1e1b30d9bbb6fac57d5fcdef206927a773c5e4a080",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.15/autohand-linux-x64.tar.gz",
+            "sha256": "f65e584db8caf5ef1701d9e95779a6c424f6a5218bf5d822e208723d060cfc6b",
             "cmd": "./autohand",
             "args": [
               "--acp"
             ]
           },
           "linux-aarch64-musl": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.14/autohand-linux-arm64-musl.tar.gz",
-            "sha256": "2f30843104e14eb0f3bd41ec4204dc330545dbee13b603f7f9bdde9f0f0fdd04",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.15/autohand-linux-arm64-musl.tar.gz",
+            "sha256": "45bde9191c4e1f1da8acf8ca8dbc7907b5973e2cf67622322aea17e256daf385",
             "cmd": "./autohand",
             "args": [
               "--acp"
             ]
           },
           "linux-x86_64-musl": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.14/autohand-linux-x64-musl.tar.gz",
-            "sha256": "a1fc28349ce26a9d26518a308d129c8ea8285def7eb68e7ea0135aeb118aa522",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.15/autohand-linux-x64-musl.tar.gz",
+            "sha256": "dd72af992140e21df8d0a0748ff3db4ccff3e0038a31d2a727d6a115da3793de",
             "cmd": "./autohand",
             "args": [
               "--acp"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.14/autohand-windows-x64.zip",
-            "sha256": "9ea25db760d2a0e075360e1f6e0ad64977402fcaf64b6a5897432d14215830a6",
+            "archive": "https://github.com/autohandai/code-cli/releases/download/v0.9.15/autohand-windows-x64.zip",
+            "sha256": "49b8b139e11acbac5bad77f9dbdce3410c64fe20f6da591b9c5fe52dcc67f2de",
             "cmd": "./autohand.exe",
             "args": [
               "--acp"
@@ -354,7 +332,7 @@
     {
       "id": "codex-acp",
       "name": "Codex",
-      "version": "2.15.0",
+      "version": "2.16.0",
       "description": "ACP adapter for OpenAI's coding assistant",
       "repository": "https://github.com/agentclientprotocol/codex-acp",
       "authors": [
@@ -366,7 +344,7 @@
       "license_url": "https://github.com/agentclientprotocol/codex-acp/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@agentclientprotocol/codex-acp@2.15.0"
+          "package": "@agentclientprotocol/codex-acp@2.16.0"
         }
       },
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/codex-acp.svg"
@@ -531,7 +509,7 @@
     {
       "id": "cursor",
       "name": "Cursor",
-      "version": "2026.12.10",
+      "version": "2026.12.14",
       "description": "Cursor's coding agent",
       "website": "https://cursor.com/docs/cli/acp",
       "authors": [
@@ -542,42 +520,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/darwin/arm64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.14-b001b4d/darwin/arm64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/darwin/x64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.14-b001b4d/darwin/x64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/linux/arm64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.14-b001b4d/linux/arm64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/linux/x64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.14-b001b4d/linux/x64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/windows/arm64/agent-cli-package.zip",
+            "archive": "https://downloads.cursor.com/lab/2026.12.14-b001b4d/windows/arm64/agent-cli-package.zip",
             "cmd": "./dist-package\\cursor-agent.cmd",
             "args": [
               "acp"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/windows/x64/agent-cli-package.zip",
+            "archive": "https://downloads.cursor.com/lab/2026.12.14-b001b4d/windows/x64/agent-cli-package.zip",
             "cmd": "./dist-package\\cursor-agent.cmd",
             "args": [
               "acp"
@@ -610,7 +588,7 @@
     {
       "id": "devin",
       "name": "Devin",
-      "version": "3000.17.16",
+      "version": "3000.17.20",
       "description": "Devin CLI coding agent by Cognition",
       "website": "https://docs.devin.ai/cli",
       "authors": [
@@ -622,42 +600,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://static.devin.ai/cli/3000.17.16/devin-3000.17.16-aarch64-apple-darwin.tar.gz",
+            "archive": "https://static.devin.ai/cli/3000.17.20/devin-3000.17.20-aarch64-apple-darwin.tar.gz",
             "cmd": "./bin/devin",
             "args": [
               "acp"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://static.devin.ai/cli/3000.17.16/devin-3000.17.16-x86_64-apple-darwin.tar.gz",
+            "archive": "https://static.devin.ai/cli/3000.17.20/devin-3000.17.20-x86_64-apple-darwin.tar.gz",
             "cmd": "./bin/devin",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://static.devin.ai/cli/3000.17.16/devin-3000.17.16-aarch64-unknown-linux.tar.gz",
+            "archive": "https://static.devin.ai/cli/3000.17.20/devin-3000.17.20-aarch64-unknown-linux.tar.gz",
             "cmd": "./bin/devin",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://static.devin.ai/cli/3000.17.16/devin-3000.17.16-x86_64-unknown-linux.tar.gz",
+            "archive": "https://static.devin.ai/cli/3000.17.20/devin-3000.17.20-x86_64-unknown-linux.tar.gz",
             "cmd": "./bin/devin",
             "args": [
               "acp"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://static.devin.ai/cli/3000.17.16/devin-3000.17.16-aarch64-pc-windows.zip",
+            "archive": "https://static.devin.ai/cli/3000.17.20/devin-3000.17.20-aarch64-pc-windows.zip",
             "cmd": "./bin\\devin.exe",
             "args": [
               "acp"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://static.devin.ai/cli/3000.17.16/devin-3000.17.16-x86_64-pc-windows.zip",
+            "archive": "https://static.devin.ai/cli/3000.17.20/devin-3000.17.20-x86_64-pc-windows.zip",
             "cmd": "./bin\\devin.exe",
             "args": [
               "acp"
@@ -787,7 +765,7 @@
     {
       "id": "github-copilot-cli",
       "name": "GitHub Copilot",
-      "version": "1.0.125",
+      "version": "1.0.126",
       "description": "GitHub's AI pair programmer",
       "repository": "https://github.com/github/copilot-cli",
       "website": "https://github.com/features/copilot/cli/",
@@ -798,7 +776,7 @@
       "license_url": "https://github.com/github/copilot-cli/blob/main/LICENSE.md",
       "distribution": {
         "npx": {
-          "package": "@github/copilot@1.0.125",
+          "package": "@github/copilot@1.0.126",
           "args": [
             "--acp"
           ]
@@ -967,7 +945,7 @@
     {
       "id": "grok-build",
       "name": "Grok Build",
-      "version": "1.0.112",
+      "version": "1.0.113",
       "description": "xAI's coding agent and CLI",
       "website": "https://x.ai/cli",
       "authors": [
@@ -977,7 +955,7 @@
       "license_url": "https://x.ai/legal/terms-of-service",
       "distribution": {
         "npx": {
-          "package": "@xai-official/grok@1.0.112",
+          "package": "@xai-official/grok@1.0.113",
           "args": [
             "agent",
             "stdio"
@@ -1052,7 +1030,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4327.3",
+      "version": "4327.5",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -1064,42 +1042,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4327.3/junie-eap-4327.3-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4327.5/junie-eap-4327.5-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4327.3/junie-eap-4327.3-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4327.5/junie-eap-4327.5-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4327.3/junie-eap-4327.3-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4327.5/junie-eap-4327.5-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4327.3/junie-eap-4327.3-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4327.5/junie-eap-4327.5-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4327.3/junie-eap-4327.3-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4327.5/junie-eap-4327.5-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4327.3/junie-eap-4327.3-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4327.5/junie-eap-4327.5-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
@@ -1192,7 +1170,7 @@
     {
       "id": "kimchi",
       "name": "Kimchi",
-      "version": "1.59.0",
+      "version": "1.60.0",
       "description": "Coding agent powered by multi-model orchestration",
       "repository": "https://github.com/getkimchi/kimchi",
       "website": "https://kimchi.dev",
@@ -1204,8 +1182,8 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.59.0/kimchi_darwin_arm64.tar.gz",
-            "sha256": "bcaaa7536ce3fa66d6a3ae31468e5efa395ad6ac305283c44cc77065fc4bbff6",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.60.0/kimchi_darwin_arm64.tar.gz",
+            "sha256": "f7bc5e3727b0a80d9593d1c142878d9fecaccd171c0c745e4baf11831df883c6",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1213,8 +1191,8 @@
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.59.0/kimchi_darwin_amd64.tar.gz",
-            "sha256": "a80667dc3074a8844cfe6b2280fcd861b0a2bb305f0314cfe757d3d0f4e3a8ed",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.60.0/kimchi_darwin_amd64.tar.gz",
+            "sha256": "f378d4b5f2f19bdb501237b43872931f8b08e8fec161c77d3f5d27ae074cea91",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1222,8 +1200,8 @@
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.59.0/kimchi_linux_arm64.tar.gz",
-            "sha256": "ae439b07262f8ad6aa4a83e6097396ef6f61e8b6d73507a2220fe73e108a8eb3",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.60.0/kimchi_linux_arm64.tar.gz",
+            "sha256": "095ed0cbaed1a75ee9219da995265490e8e9a0c29051ad8fa47b9d26d37c1388",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1231,8 +1209,8 @@
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.59.0/kimchi_linux_amd64.tar.gz",
-            "sha256": "c33ad5e914145112fa1a5e88035b5fb9ded7a2e6ee7eaf6e865c890d07896295",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.60.0/kimchi_linux_amd64.tar.gz",
+            "sha256": "3b7c5ddf859bb9ccfc32ba21131179e30577567c32359c3594ec36e0e45643d8",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1240,8 +1218,8 @@
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.59.0/kimchi_windows_amd64.zip",
-            "sha256": "304a37c0d62ea92f83f1fd9d9124c6c6a2cd5af666c7ac99150d046bada6dd1b",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.60.0/kimchi_windows_amd64.zip",
+            "sha256": "bf65c1af98e389d5eb9a9de4f9d2a87c57c8a9c3e8ee69f6426264bad926a0ac",
             "cmd": "./bin/kimchi.exe",
             "args": [
               "--mode",
@@ -1335,7 +1313,7 @@
     {
       "id": "kiro",
       "name": "Kiro CLI",
-      "version": "3.10.2",
+      "version": "3.10.3",
       "description": "The Kiro coding agent",
       "repository": "https://github.com/kirodotdev/Kiro",
       "website": "https://kiro.dev/docs/cli/acp/",
@@ -1347,48 +1325,48 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.10.2/kirocli-universal-darwin.tar.gz",
-            "sha256": "1fcd010656e854c71fd80674c1cad6cbdc0b17b4f47e488b2ff19a10e8e6d1a4",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.10.3/kirocli-universal-darwin.tar.gz",
+            "sha256": "9f229f228d58a283245a16847584349b78c493953b1075d5e43587d8d5f34524",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.10.2/kirocli-universal-darwin.tar.gz",
-            "sha256": "1fcd010656e854c71fd80674c1cad6cbdc0b17b4f47e488b2ff19a10e8e6d1a4",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.10.3/kirocli-universal-darwin.tar.gz",
+            "sha256": "9f229f228d58a283245a16847584349b78c493953b1075d5e43587d8d5f34524",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.10.2/kirocli-aarch64-linux.tar.gz",
-            "sha256": "c4fbbb7e18632c3fa054afcf00da84b0be42ef1fd82fc17dc37204d36e91424e",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.10.3/kirocli-aarch64-linux.tar.gz",
+            "sha256": "06c0488762cc8246c4407c07c1d750e0a2f0f056ac4d065094b201d99cafa8c1",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.10.2/kirocli-x86_64-linux.tar.gz",
-            "sha256": "af99870412f40defdf81024a55464e7a6844d22840cc206fa87edb552d5e22d0",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.10.3/kirocli-x86_64-linux.tar.gz",
+            "sha256": "6ebc2bdf5da8b84bf8ca1f0cd42347fa82799faa46bbe9a1c0561a56ae628bb2",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64-musl": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.10.2/kirocli-aarch64-linux-musl.zip",
-            "sha256": "1d6f51c73d53923ba79244f9deade5331fddcd481de794c04b9d4505c0365b33",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.10.3/kirocli-aarch64-linux-musl.zip",
+            "sha256": "11404607d39f4bf5060e6d53d64aa962a5227c8d412ca5871317fd05a2a6d711",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64-musl": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.10.2/kirocli-x86_64-linux-musl.zip",
-            "sha256": "02242de0b20da65caa1daec3ddc5f550daf86a0dc4a84f9254ae9a96406b6ca5",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.10.3/kirocli-x86_64-linux-musl.zip",
+            "sha256": "d9590432ef768b2e4e48e3b6a6dedbf7d60d04375d0df2e1f1f49d773e19fee9",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
@@ -1839,7 +1817,7 @@
     {
       "id": "qoder",
       "name": "Qoder CLI",
-      "version": "1.1.111",
+      "version": "1.1.112",
       "description": "AI coding assistant with agentic capabilities",
       "website": "https://qoder.com",
       "authors": [
@@ -1850,7 +1828,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/qoder.svg",
       "distribution": {
         "npx": {
-          "package": "@qoder-ai/qodercli@1.1.111",
+          "package": "@qoder-ai/qodercli@1.1.112",
           "args": [
             "--acp"
           ]
