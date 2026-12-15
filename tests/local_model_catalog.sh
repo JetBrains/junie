@@ -32,5 +32,20 @@ for channel in main eap; do
   grep -q 'requires 40 GiB' "$tmp/log"
   export RAM=40
   run --model "$qwen"
+  list=$(run --models)
+  echo "$list" | grep -Fq "$qwen"
+  echo "$list" | grep -Fq "$inkling"
+  if echo "$list" | grep -q 'Qwen3'; then exit 1; fi
+  for id in Qwen3.6-27B-MLX-4bit Qwen3.8-3.6-27B-blend-MLX-4bit; do
+    if run --model "$id"; then exit 1; fi
+    rm -f "$models"/*.json
+    echo '{}' > "$models/$id.json"
+    run --models | grep -Fq "$id"
+    run --update
+    grep -Fq "$id" "$models/$id.json"
+    rm "$models/$id.json"
+    after=$(run --models)
+    [ "$after" = "$list" ]
+  done
 done
-echo 'PASS: macOS memory limits'
+echo 'PASS: macOS memory limits and retired model updates'
