@@ -99,6 +99,8 @@ $env:JUNIE_LOCAL_MODEL_TEST_MODE='1'; .\install.ps1
 
 Lists the models published for this platform in the selected channel and exits.
 Models whose `min_vram` exceeds the detected memory are omitted.
+Retired models remain visible on devices where they are installed. Uninstalling
+one removes it from the list and prevents a fresh install.
 Human output is one `displayName (id, size)` line per model with its description
 underneath; with `--json` a single `models` event carries the same data.
 
@@ -121,7 +123,7 @@ JUNIE_LOCAL_UPDATE_FILES_BASE_URL="https://raw.githubusercontent.com/JetBrains/j
 ```
 
 ```json
-{"event":"models","platform":"macos-aarch64","channel":"main","models":[{"id":"Qwen3.6-27B-MLX-4bit","displayName":"Qwen 3.6","description":"A 27B vision-language model built for agentic coding, STEM reasoning, and image understanding","junieModelId":"local-qwen3.6-27b-4bit","size":17164458460},{"id":"Qwen3.8-3.6-27B-blend-MLX-4bit","displayName":"Qwen 3.8/3.6 Blend (experimental)","description":"A local AI coding model that completes more coding tasks than Qwen3.6 while using far fewer output tokens than Qwen3.8.","junieModelId":"local-qwen3.8-3.6-27b-blend-4bit","size":17164436304}]}
+{"event":"models","platform":"macos-aarch64","channel":"main","models":[{"id":"Qwen3.6-27B-MLX-4bit","installed_only":true,"displayName":"Qwen 3.6","description":"A 27B vision-language model built for agentic coding, STEM reasoning, and image understanding","junieModelId":"local-qwen3.6-27b-4bit","size":17164458460},{"id":"Qwen3.8-3.6-27B-blend-MLX-4bit","displayName":"Qwen 3.8/3.6 Blend (experimental)","description":"A local AI coding model that completes more coding tasks than Qwen3.6 while using far fewer output tokens than Qwen3.8.","junieModelId":"local-qwen3.8-3.6-27b-blend-4bit","size":17164436304}]}
 ```
 
 ### `--check-engine-update`
@@ -220,7 +222,7 @@ Example of a full install:
 
 ```json
 {"event":"hello","protocol":1}
-{"event":"models","platform":"macos-aarch64","channel":"main","models":[{"id":"Qwen3.6-27B-MLX-4bit","displayName":"Qwen 3.6","description":"A 27B vision-language model built for agentic coding, STEM reasoning, and image understanding","junieModelId":"local-qwen3.6-27b-4bit","size":17164458460}]}
+{"event":"models","platform":"macos-aarch64","channel":"main","models":[{"id":"Qwen3.6-27B-MLX-4bit","installed_only":true,"displayName":"Qwen 3.6","description":"A 27B vision-language model built for agentic coding, STEM reasoning, and image understanding","junieModelId":"local-qwen3.6-27b-4bit","size":17164458460}]}
 ```
 
 ```json
@@ -276,7 +278,7 @@ Fields:
 One JSON object per line, listing available models for each platform:
 
 ```json
-{"platform":"macos-aarch64","min_vram":40,"id":"Qwen3.6-27B-MLX-4bit","displayName":"Qwen 3.6","description":"A 27B vision-language model built for agentic coding, STEM reasoning, and image understanding"}
+{"platform":"macos-aarch64","min_vram":40,"id":"Qwen3.6-27B-MLX-4bit","installed_only":true,"displayName":"Qwen 3.6","description":"A 27B vision-language model built for agentic coding, STEM reasoning, and image understanding"}
 ```
 
 Fields:
@@ -284,6 +286,7 @@ Fields:
 | Field | Description |
 |---|---|
 | `platform` | Target platform (e.g. `macos-aarch64`) |
+| `installed_only` | Optional. If `true`, list and resolve the model only while its local `models/<id>.json` exists. |
 | `min_vram` | Minimum memory in whole GiB: first GPU’s VRAM on Windows/Linux (256 MiB reporting allowance), unified memory on macOS |
 | `id` | Model identifier — matches the filename in the `models/` folder (without `.json`) and is used with `--model` |
 | `displayName` | Human-readable model name |

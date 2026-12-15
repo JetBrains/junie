@@ -322,6 +322,19 @@ function Get-UpdateFileText {
     finally { $client.Dispose() }
 }
 
+function Get-PlatformModelEntries {
+    param([string]$Jsonl)
+    $Jsonl -split "`r?`n" | Where-Object {
+        if ($_.Trim()) {
+            $entry = $_ | ConvertFrom-Json
+            $entry.platform -eq $Script:Platform -and (
+                -not $entry.installed_only -or
+                (Test-Path -LiteralPath (Join-Path $Script:ModelsDir "$($entry.id).json") -PathType Leaf)
+            )
+        }
+    }
+}
+
 function Fetch-ModelsConfig {
     $modelsUpdateUrl = "$Script:UpdateFilesBaseUrl/update-info-models-$Script:Channel.jsonl"
 
@@ -334,13 +347,8 @@ function Fetch-ModelsConfig {
         exit 1
     }
 
-    $lines = $jsonl -split "`r?`n" | Where-Object { $_.Trim() -ne "" }
-
-    # Find the entry matching platform + model
+    $platOnly = @(Get-PlatformModelEntries -Jsonl $jsonl)
     $dq = [char]34
-    $platOnly = @($lines | Where-Object {
-        $_ -match "${dq}platform${dq}:${dq}$([regex]::Escape($Script:Platform))${dq}"
-    })
     $entry = $platOnly | Where-Object {
         $_ -match "${dq}id${dq}:${dq}$([regex]::Escape($Script:Model))${dq}"
     } | Select-Object -Last 1
@@ -513,11 +521,7 @@ function Get-ModelDetails {
 if ($ListModels -and $Script:PlatformSupported) {
     $modelsUpdateUrl = "$Script:UpdateFilesBaseUrl/update-info-models-$Script:Channel.jsonl"
     $jsonl = Get-UpdateFileText $modelsUpdateUrl
-    $lines = $jsonl -split "`r?`n" | Where-Object { $_.Trim() -ne "" }
-    $dq = [char]34
-    $platformLines = @($lines | Where-Object {
-        $_ -match "${dq}platform${dq}:${dq}$([regex]::Escape($Script:Platform))${dq}"
-    })
+    $platformLines = @(Get-PlatformModelEntries -Jsonl $jsonl)
     $availableMemoryMiB = 0
     if (Get-Command nvidia-smi -ErrorAction SilentlyContinue) {
         $report = @(nvidia-smi '--query-gpu=memory.total' '--format=csv,noheader,nounits')
