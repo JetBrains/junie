@@ -207,6 +207,24 @@ format_size_gb() {
   awk -v bytes="$1" 'BEGIN { printf "%.1f GB\n", bytes / 1073741824 }'
 }
 
+# Use the same saved descriptors as --update. Uninstall removes the descriptor.
+platform_model_entries() {
+  local row model_id
+  while IFS= read -r row; do
+    case "$row" in
+      *"\"platform\":\"${PLATFORM}\""*) ;;
+      *) continue ;;
+    esac
+    case "$row" in
+      *'"installed_only":true'*)
+        model_id=$(printf '%s' "$row" | get_json_field id)
+        [ -f "$MODELS_DIR/$model_id.json" ] || continue
+        ;;
+    esac
+    printf '%s\n' "$row"
+  done
+}
+
 # List all models available for the current platform from the channel's
 # update-info-models JSONL. In human mode prints one "displayName (id)" line
 # per model followed by its one-line description; with --json emits a single
@@ -217,13 +235,11 @@ list_available_models() {
     emit_error "Could not fetch models list from $MODELS_UPDATE_URL"
     exit 1
   }
+  models_jsonl=$(printf '%s\n' "$models_jsonl" | platform_model_entries)
   models_array="["
   first=true
   while IFS= read -r entry; do
-    case "$entry" in
-      *"\"platform\":\"${PLATFORM}\""*) ;;
-      *) continue ;;
-    esac
+    [ -n "$entry" ] || continue
     min_vram=$(printf '%s' "$entry" | get_json_number_field min_vram)
     if [ "$TEST_MODE" != true ] && [ "$MODEL_MEMORY_GB" -lt "${min_vram:-$DEFAULT_MIN_VRAM}" ]; then
       continue
@@ -287,10 +303,10 @@ fetch_models_config() {
     exit 1
   }
 
-  # Find the entry matching our platform and the requested model.
-  model_entry=$(printf '%s\n' "$models_jsonl" | grep "\"platform\":\"${PLATFORM}\"" | grep "\"id\":\"${MODEL}\"" | tail -1)
+  models_jsonl=$(printf '%s\n' "$models_jsonl" | platform_model_entries)
+  model_entry=$(printf '%s\n' "$models_jsonl" | grep -F "\"id\":\"${MODEL}\"" | tail -1)
   if [ -z "$model_entry" ]; then
-    supported=$(printf '%s\n' "$models_jsonl" | grep "\"platform\":\"${PLATFORM}\"" | while IFS= read -r e; do printf '%s' "$e" | get_json_field id; done | tr '\n' ',' | sed 's/,$//')
+    supported=$(printf '%s\n' "$models_jsonl" | while IFS= read -r e; do printf '%s' "$e" | get_json_field id; done | tr '\n' ',' | sed 's/,$//')
     printf '%sERROR: Unknown model: %s for platform %s (supported: %s)%s\n' "$RED" "$MODEL" "$PLATFORM" "$supported" "$RESET"
     exit 1
   fi
