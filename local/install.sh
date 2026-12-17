@@ -519,16 +519,24 @@ get_checksum() {
   fi
 }
 
-# The engine runs as junie-local; its inference worker child exits with it.
-# Every junie-local process on the machine is ours, so match the name only.
-# junie-mlx-vlm is the previous engine name: an install over an older version
-# still has to stop it before replacing the files.
+# Packaged junie-local releases on Unix exec their bundled python3 with
+# `-m junie_local.packaged serve ...`, so the process name is `python3`, not
+# `junie-local`. Also match standalone `junie-local` binaries and the previous
+# `junie-mlx-vlm` engine name so upgrades stop any running daemon.
 get_engine_pids() {
-  { pgrep -x junie-local; pgrep -x junie-mlx-vlm; } 2>/dev/null || true
+  {
+    pgrep -f '[j]unie_local\.packaged serve'
+    pgrep -x junie-local
+    pgrep -x junie-mlx-vlm
+  } 2>/dev/null | sort -u || true
 }
 
 is_engine_running() {
   [ -n "$(get_engine_pids)" ]
+}
+
+is_engine_healthy() {
+  curl -sf -m 2 -H "Authorization: Bearer $1" "http://localhost:$ENGINE_PORT/health" >/dev/null 2>&1
 }
 
 # Helper: wait for user to press any key, then exit. Only a standalone run on a
@@ -1204,11 +1212,11 @@ start_engine() {
   fi
 
   # Stop an engine from an earlier run so it releases the port
-  if is_engine_running; then
+  if is_engine_running || is_engine_healthy "$auth_token"; then
     printf '  %sStopping the running engine...%s\n' "$GRAY" "$RESET"
     "$ENGINE_CTL" stop >/dev/null 2>&1 || true
     waited=0
-    while [ "$waited" -lt 10 ] && is_engine_running; do
+    while [ "$waited" -lt 10 ] && { is_engine_running || is_engine_healthy "$auth_token"; }; do
       sleep 1
       waited=$((waited + 1))
     done
@@ -1219,14 +1227,14 @@ start_engine() {
       # shellcheck disable=SC2086
       kill -9 $remaining 2>/dev/null || true
       waited=0
-      while [ "$waited" -lt 5 ] && is_engine_running; do
+      while [ "$waited" -lt 5 ] && { is_engine_running || is_engine_healthy "$auth_token"; }; do
         sleep 1
         waited=$((waited + 1))
       done
-      if is_engine_running; then
-        printf '  %sWARNING: could not stop the running engine.%s\n' "$YELLOW" "$RESET"
-        emit_warning "could not stop the running engine"
-      fi
+    fi
+    if is_engine_running || is_engine_healthy "$auth_token"; then
+      printf '  %sWARNING: could not stop the running engine.%s\n' "$YELLOW" "$RESET"
+      emit_warning "could not stop the running engine"
     fi
   fi
 
