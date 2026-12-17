@@ -527,8 +527,12 @@ get_engine_pids() {
   { pgrep -x junie-local; pgrep -x junie-mlx-vlm; } 2>/dev/null || true
 }
 
+# Engine detection is not based on the process name alone: packaged releases
+# can run under an interpreter name pgrep does not match, so also treat an
+# occupied engine port as a running engine.
 is_engine_running() {
-  [ -n "$(get_engine_pids)" ]
+  [ -n "$(get_engine_pids)" ] && return 0
+  curl -s -m 2 -o /dev/null "http://localhost:$ENGINE_PORT" > /dev/null 2>&1
 }
 
 # Helper: wait for user to press any key, then exit. Only a standalone run on a
