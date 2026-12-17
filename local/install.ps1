@@ -1325,8 +1325,22 @@ function Get-EngineProcesses {
     catch { return @() }
 }
 
+# True when something answers on the engine port. curl.exe is already required
+# for downloads, and any HTTP answer counts as an occupied port — only a
+# failed connection does not. Same pattern as the Unix installer's check.
+function Test-EnginePortInUse {
+    $curl = Get-Command curl.exe -ErrorAction SilentlyContinue
+    if (-not $curl) { return $false }
+    & $curl.Source -s -m 2 "http://localhost:$Script:EnginePort" | Out-Null
+    return ($LASTEXITCODE -eq 0)
+}
+
+# Engine detection is not based on the process name alone: packaged releases
+# can run under a name Get-Process does not match, so also treat an occupied
+# engine port as a running engine.
 function Test-EngineRunning {
-    return (Get-EngineProcesses).Count -gt 0
+    if ((Get-EngineProcesses).Count -gt 0) { return $true }
+    return (Test-EnginePortInUse)
 }
 
 function Start-Engine {
