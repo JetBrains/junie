@@ -691,7 +691,7 @@
     {
       "id": "factory-droid",
       "name": "Factory Droid",
-      "version": "1.36.1",
+      "version": "1.37.0",
       "description": "Factory Droid - AI coding agent powered by Factory AI",
       "website": "https://factory.ai/product/cli",
       "authors": [
@@ -701,7 +701,7 @@
       "license_url": "https://factory.ai/legal/terms",
       "distribution": {
         "npx": {
-          "package": "droid@1.36.1",
+          "package": "droid@1.37.0",
           "args": [
             "exec",
             "--output-format",
@@ -945,7 +945,7 @@
     {
       "id": "grok-build",
       "name": "Grok Build",
-      "version": "1.0.116",
+      "version": "1.0.117",
       "description": "xAI's coding agent and CLI",
       "website": "https://x.ai/cli",
       "authors": [
@@ -955,7 +955,7 @@
       "license_url": "https://x.ai/legal/terms-of-service",
       "distribution": {
         "npx": {
-          "package": "@xai-official/grok@1.0.116",
+          "package": "@xai-official/grok@1.0.117",
           "args": [
             "agent",
             "stdio"
@@ -1030,7 +1030,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4378.1",
+      "version": "4383.1",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -1042,42 +1042,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4378.1/junie-nightly-4378.1-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4383.1/junie-nightly-4383.1-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4378.1/junie-nightly-4378.1-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4383.1/junie-nightly-4383.1-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4378.1/junie-nightly-4378.1-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4383.1/junie-nightly-4383.1-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4378.1/junie-nightly-4378.1-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4383.1/junie-nightly-4383.1-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4378.1/junie-nightly-4378.1-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4383.1/junie-nightly-4383.1-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4378.1/junie-nightly-4378.1-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4383.1/junie-nightly-4383.1-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
