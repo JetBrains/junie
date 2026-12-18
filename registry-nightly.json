@@ -765,7 +765,7 @@
     {
       "id": "github-copilot-cli",
       "name": "GitHub Copilot",
-      "version": "1.0.128",
+      "version": "1.0.129",
       "description": "GitHub's AI pair programmer",
       "repository": "https://github.com/github/copilot-cli",
       "website": "https://github.com/features/copilot/cli/",
@@ -776,7 +776,7 @@
       "license_url": "https://github.com/github/copilot-cli/blob/main/LICENSE.md",
       "distribution": {
         "npx": {
-          "package": "@github/copilot@1.0.128",
+          "package": "@github/copilot@1.0.129",
           "args": [
             "--acp"
           ]
@@ -787,7 +787,7 @@
     {
       "id": "gitlab-duo",
       "name": "GitLab Duo",
-      "version": "10.10.0",
+      "version": "10.11.0",
       "description": "Use the GitLab Duo CLI as a coding agent in your editor (experimental)",
       "repository": "https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp",
       "website": "https://docs.gitlab.com/user/gitlab_duo_cli/use/#use-the-gitlab-duo-cli-in-an-acp-client",
@@ -800,52 +800,52 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.10.0/duo-darwin-arm64",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.11.0/duo-darwin-arm64",
             "cmd": "./duo-darwin-arm64",
             "args": [
               "acp"
             ],
-            "sha256": "6769abed1d35c3e466e4da92ed5ae88128ab95b4f7c75d05ca0651b85bc46d17"
+            "sha256": "a95c6f32b9e4c5d47eb69835bc0e7e383c2878bd54211f204f02e930e9aeaea8"
           },
           "darwin-x86_64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.10.0/duo-darwin-x64-baseline",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.11.0/duo-darwin-x64-baseline",
             "cmd": "./duo-darwin-x64-baseline",
             "args": [
               "acp"
             ],
-            "sha256": "8dee0c6ee0cd819e84cd3990c5848734aabb6369294238c0ea392693a0e1786b"
+            "sha256": "28cacfc05229c247526d4cbfc27bc603fb3aad725937605287f38cfe3a5298fd"
           },
           "linux-aarch64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.10.0/duo-linux-arm64",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.11.0/duo-linux-arm64",
             "cmd": "./duo-linux-arm64",
             "args": [
               "acp"
             ],
-            "sha256": "b5ef9947f2baf7df80f41048629149b04c729e511178203b0b9c0282b030d34e"
+            "sha256": "861179b322affb8e5211ed83971838a47892fe8b5b740af12b96bb1e07766372"
           },
           "linux-x86_64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.10.0/duo-linux-x64",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.11.0/duo-linux-x64",
             "cmd": "./duo-linux-x64",
             "args": [
               "acp"
             ],
-            "sha256": "9c4d580756bf57bf3415960d0e0b1cfb888efc353b4d2c1de8d2b61697e31904"
+            "sha256": "070e5e56713cff55011402f08cb1b7b8fe6aa1503c245a0eda6880385a0a3913"
           },
           "windows-aarch64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.10.0/duo-windows-arm64.exe",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.11.0/duo-windows-arm64.exe",
             "cmd": "./duo-windows-arm64.exe",
             "args": [
               "acp"
             ],
-            "sha256": "54907e0676ae40681ae4dc368086e4c6e666b201bf44f9761f89bebf52fd47c3"
+            "sha256": "f07745365d26c2b5bc00e8b73f48fca23bfe03b27a0070f4a113f3bf7b6e6ca0"
           },
           "windows-x86_64": {
-            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.10.0/duo-windows-x64-baseline.exe",
+            "archive": "https://gitlab.com/api/v4/projects/46519181/packages/generic/duo-cli/10.11.0/duo-windows-x64-baseline.exe",
             "cmd": "./duo-windows-x64-baseline.exe",
             "args": [
               "acp"
             ],
-            "sha256": "ca0d6265bd0aa32c28385e02ffe898c3a7cd8b33126a566f97aba14e05c4127e"
+            "sha256": "55b693d08ced9088b804e95c40b2324f1c869365f01b575cee5342f7d0dd7437"
           }
         }
       }
@@ -1030,7 +1030,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4383.1",
+      "version": "4390.1",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -1042,42 +1042,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4383.1/junie-nightly-4383.1-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4390.1/junie-nightly-4390.1-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4383.1/junie-nightly-4383.1-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4390.1/junie-nightly-4390.1-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4383.1/junie-nightly-4383.1-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4390.1/junie-nightly-4390.1-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4383.1/junie-nightly-4383.1-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4390.1/junie-nightly-4390.1-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4383.1/junie-nightly-4383.1-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4390.1/junie-nightly-4390.1-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4383.1/junie-nightly-4383.1-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4390.1/junie-nightly-4390.1-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
@@ -1170,7 +1170,7 @@
     {
       "id": "kimchi",
       "name": "Kimchi",
-      "version": "1.67.1",
+      "version": "1.68.0",
       "description": "Coding agent powered by multi-model orchestration",
       "repository": "https://github.com/getkimchi/kimchi",
       "website": "https://kimchi.dev",
@@ -1182,8 +1182,8 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.67.1/kimchi_darwin_arm64.tar.gz",
-            "sha256": "dbda4d62bdd2dbd2cbd73cc94d162cad1ccfa98a5281524ce707ef5d634973f7",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.68.0/kimchi_darwin_arm64.tar.gz",
+            "sha256": "b53df50fb03d1cf33cd80e4f8af4fbc5df06ee061c45ad6e2e71a34c560ecb48",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1191,8 +1191,8 @@
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.67.1/kimchi_darwin_amd64.tar.gz",
-            "sha256": "38b17d5d3bb10e37e6e102e31287bda5bfd7ff2d9905fd58ca06aa9369f77869",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.68.0/kimchi_darwin_amd64.tar.gz",
+            "sha256": "f00ba23e98efae6f4f019bce4a9d6a4362f4ad10d02d53641457abc312290a3d",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1200,8 +1200,8 @@
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.67.1/kimchi_linux_arm64.tar.gz",
-            "sha256": "01403aafe8c2a1c554fe85e4600c99f7924fa9ba9e4cbd4fa603e7b893fa6676",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.68.0/kimchi_linux_arm64.tar.gz",
+            "sha256": "9e5de69f92ee2ab702e6631936c82b4549d3389867765a4b0cf6b8d557065bf3",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1209,8 +1209,8 @@
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.67.1/kimchi_linux_amd64.tar.gz",
-            "sha256": "c1079030565a03352a661c0ff200e0c5980bafa7be02bde2d561008d443f9993",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.68.0/kimchi_linux_amd64.tar.gz",
+            "sha256": "99ae6f7b5666be92861bcae71a39702302c22a3758dadc10207e79618e5b8fce",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1218,8 +1218,8 @@
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.67.1/kimchi_windows_amd64.zip",
-            "sha256": "371d32ea5b1a68c5e225ea302bce44f6cdf1fdbc30bb2922f19497a8d5f905c0",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.68.0/kimchi_windows_amd64.zip",
+            "sha256": "05b415b6317ef153da64d4b622b7602cef44d89c09a540d6c6af66c1edcc45e1",
             "cmd": "./bin/kimchi.exe",
             "args": [
               "--mode",
@@ -1464,7 +1464,7 @@
     {
       "id": "muse-code",
       "name": "Muse Code",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "description": "Meta's coding agent, built for Muse Spark",
       "website": "https://dev.meta.ai/docs/muse-code",
       "authors": [
@@ -1475,8 +1475,8 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.0-R11039.1&file=muse-aarch64-macos",
-            "sha256": "16bd51c3ffbc175f60537a364c87a5277efa000e68703eaea32312c2d5fab223",
+            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-aarch64-macos",
+            "sha256": "b412695ab374939b701bec2811f934e14effdcc2a784968e45aa044fcdd159f1",
             "cmd": "./muse",
             "args": [
               "acp"
@@ -1486,8 +1486,8 @@
             }
           },
           "darwin-x86_64": {
-            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.0-R11039.1&file=muse-x86-macos",
-            "sha256": "14e76c853b0ed18442eaa94ac6ea8e4682662cf8519ea53566bb8b3dfaed557c",
+            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-x86-macos",
+            "sha256": "e3445c328061aa7630991f522defea91f7e05f0c88f5e923e44fff4d64c0179f",
             "cmd": "./muse",
             "args": [
               "acp"
@@ -1497,8 +1497,8 @@
             }
           },
           "linux-aarch64": {
-            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.0-R11039.1&file=muse-aarch64-linux",
-            "sha256": "f93d50f77f28344fe3ca10d15cd31114088e41d269e5b03a89d5362af1698666",
+            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-aarch64-linux",
+            "sha256": "132420aa4fc4fc53adfea24443274bc62fe5648a44987854096803fc47e9f0de",
             "cmd": "./muse",
             "args": [
               "acp"
@@ -1508,8 +1508,8 @@
             }
           },
           "linux-x86_64": {
-            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.0-R11039.1&file=muse-x86-linux",
-            "sha256": "7dba01d1065a465f30db9a2042cc257cfd754975f34313e26f4ae8ab5240428d",
+            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-x86-linux",
+            "sha256": "2b1058e2aff3ed9e5d80c07a9e293ba90f27409efae0b1d9dff728c32197fbec",
             "cmd": "./muse",
             "args": [
               "acp"
@@ -1519,8 +1519,8 @@
             }
           },
           "windows-aarch64": {
-            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.0-R11039.1&file=muse-aarch64-windows.exe",
-            "sha256": "622764eec179f67f1376c71391f08436d522e3e297d5b66533a475bca543a923",
+            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-aarch64-windows.exe",
+            "sha256": "91c2b48aa8031c1b0b839bb3f2b6ae875460a5d7f1ca6b9985eb68b28613ab90",
             "cmd": "./muse.exe",
             "args": [
               "acp"
@@ -1530,8 +1530,8 @@
             }
           },
           "windows-x86_64": {
-            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.0-R11039.1&file=muse-x86-windows.exe",
-            "sha256": "78412407466958484f60e813662515986ccff2fa8248024a5c8642adc5e7eede",
+            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-x86-windows.exe",
+            "sha256": "0d247ef99e26098b7a03a020bb304558792ffbee7856e461598903513a335fd3",
             "cmd": "./muse.exe",
             "args": [
               "acp"
@@ -1569,7 +1569,7 @@
     {
       "id": "opencode",
       "name": "OpenCode",
-      "version": "2.6.3",
+      "version": "2.6.4",
       "description": "The open source coding agent",
       "repository": "https://github.com/anomalyco/opencode",
       "website": "https://opencode.ai",
@@ -1582,68 +1582,68 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-darwin-arm64.zip",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-darwin-arm64.zip",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "71c7051112ad19fe2d4ed7c4351fe5c77180a74cbe69372ab43ab3c65dfedf4e"
+            "sha256": "48cf893a28a3df18c03a541a2174dfe35fd0cdb316ceb841544500bcfaafc197"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-darwin-x64.zip",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-darwin-x64.zip",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "d02e6f8c0ef9df4e7d057c62942a11d8c8a864cb38f310a62146b5e72ba14f37"
+            "sha256": "f96d1a9c8db1c083edcff77414a8ff401449d66f388a817d3492eca99da63a18"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-linux-arm64.tar.gz",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-linux-arm64.tar.gz",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "f540910c70ee7c5e2cc866c2bf7c2877a1f53bdf40e2b110ec0fdc8c643915b0"
+            "sha256": "14416c34a8b777a9f4f1631eb17b6c4d075c0c7b9a715d45eb7782217437af19"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-linux-x64.tar.gz",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-linux-x64.tar.gz",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "26959fd66d96c5d9241d308725a98abfdece1937174198f5a400418b2f4a7d30"
+            "sha256": "df2551f1e95cb7f2a2582643303693faf09d0cda16689d5f9f7b1ff380bdd170"
           },
           "linux-aarch64-musl": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-linux-arm64-musl.tar.gz",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-linux-arm64-musl.tar.gz",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "9cf11e5264e9343f179873923b753f2e1683a57d56a876c3eca96143e597b6c6"
+            "sha256": "a6a3550d8d43f33e8060be859e170cba998dda924fcc870179f0a161f05f6776"
           },
           "linux-x86_64-musl": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-linux-x64-musl.tar.gz",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-linux-x64-musl.tar.gz",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "eb871953468255dec1ea0af15ea03a1f99d23aa0692504a3b1a4d44de66663bb"
+            "sha256": "44dce88b7c3c451a78b082c430b2a554fa3abcd55df67f09fb0c3a0f45fda401"
           },
           "windows-aarch64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-windows-arm64.zip",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-windows-arm64.zip",
             "cmd": "./opencode.exe",
             "args": [
               "acp"
             ],
-            "sha256": "957545156acc7a8c31c2d29bbad2be52d20a711f60d8b4f2b5a1c52b3a9b6f62"
+            "sha256": "573f4637ea57a3b8032070e3e0ffcc5ac928cbc1e3d0e24684b57635f5a45663"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-windows-x64.zip",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-windows-x64.zip",
             "cmd": "./opencode.exe",
             "args": [
               "acp"
             ],
-            "sha256": "c131940013ec691f4da1f52442ea946a82477e48bf173cf9ac1f524718d09cb1"
+            "sha256": "7c4144022253c815081f220c9a41ec1dd0177f731b3c82a433d581aea9d7b760"
           }
         }
       }
@@ -1651,7 +1651,7 @@
     {
       "id": "opencode-v2",
       "name": "OpenCode (legacy ID)",
-      "version": "2.6.3",
+      "version": "2.6.4",
       "description": "Compatibility entry for existing opencode-v2 installations. Select OpenCode (opencode) for new installations.",
       "repository": "https://github.com/anomalyco/opencode",
       "website": "https://opencode.ai",
@@ -1664,68 +1664,68 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-darwin-arm64.zip",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-darwin-arm64.zip",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "71c7051112ad19fe2d4ed7c4351fe5c77180a74cbe69372ab43ab3c65dfedf4e"
+            "sha256": "48cf893a28a3df18c03a541a2174dfe35fd0cdb316ceb841544500bcfaafc197"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-darwin-x64.zip",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-darwin-x64.zip",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "d02e6f8c0ef9df4e7d057c62942a11d8c8a864cb38f310a62146b5e72ba14f37"
+            "sha256": "f96d1a9c8db1c083edcff77414a8ff401449d66f388a817d3492eca99da63a18"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-linux-arm64.tar.gz",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-linux-arm64.tar.gz",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "f540910c70ee7c5e2cc866c2bf7c2877a1f53bdf40e2b110ec0fdc8c643915b0"
+            "sha256": "14416c34a8b777a9f4f1631eb17b6c4d075c0c7b9a715d45eb7782217437af19"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-linux-x64.tar.gz",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-linux-x64.tar.gz",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "26959fd66d96c5d9241d308725a98abfdece1937174198f5a400418b2f4a7d30"
+            "sha256": "df2551f1e95cb7f2a2582643303693faf09d0cda16689d5f9f7b1ff380bdd170"
           },
           "linux-aarch64-musl": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-linux-arm64-musl.tar.gz",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-linux-arm64-musl.tar.gz",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "9cf11e5264e9343f179873923b753f2e1683a57d56a876c3eca96143e597b6c6"
+            "sha256": "a6a3550d8d43f33e8060be859e170cba998dda924fcc870179f0a161f05f6776"
           },
           "linux-x86_64-musl": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-linux-x64-musl.tar.gz",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-linux-x64-musl.tar.gz",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "eb871953468255dec1ea0af15ea03a1f99d23aa0692504a3b1a4d44de66663bb"
+            "sha256": "44dce88b7c3c451a78b082c430b2a554fa3abcd55df67f09fb0c3a0f45fda401"
           },
           "windows-aarch64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-windows-arm64.zip",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-windows-arm64.zip",
             "cmd": "./opencode.exe",
             "args": [
               "acp"
             ],
-            "sha256": "957545156acc7a8c31c2d29bbad2be52d20a711f60d8b4f2b5a1c52b3a9b6f62"
+            "sha256": "573f4637ea57a3b8032070e3e0ffcc5ac928cbc1e3d0e24684b57635f5a45663"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-windows-x64.zip",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-windows-x64.zip",
             "cmd": "./opencode.exe",
             "args": [
               "acp"
             ],
-            "sha256": "c131940013ec691f4da1f52442ea946a82477e48bf173cf9ac1f524718d09cb1"
+            "sha256": "7c4144022253c815081f220c9a41ec1dd0177f731b3c82a433d581aea9d7b760"
           }
         }
       }
@@ -1817,7 +1817,7 @@
     {
       "id": "qoder",
       "name": "Qoder CLI",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "description": "AI coding assistant with agentic capabilities",
       "website": "https://qoder.com",
       "authors": [
@@ -1828,7 +1828,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/qoder.svg",
       "distribution": {
         "npx": {
-          "package": "@qoder-ai/qodercli@1.2.0",
+          "package": "@qoder-ai/qodercli@1.2.1",
           "args": [
             "--acp"
           ]
