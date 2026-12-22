@@ -237,7 +237,7 @@
     {
       "id": "claude-acp",
       "name": "Claude Agent",
-      "version": "0.119.0",
+      "version": "0.119.1",
       "description": "ACP wrapper for Anthropic's Claude",
       "repository": "https://github.com/agentclientprotocol/claude-agent-acp",
       "authors": [
@@ -250,38 +250,38 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.119.0/claude-agent-acp-darwin-arm64.zip",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.119.1/claude-agent-acp-darwin-arm64.zip",
             "cmd": "./claude-agent-acp",
-            "sha256": "97ae6a2fbe27f4e39fd4106af3e4d3d29284206e2c0b37e3a1c5a0097c0d6893"
+            "sha256": "c273dece064ac92c3fcfa64a76467e4d736489c5b7b5ff45b12db1be14598662"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.119.0/claude-agent-acp-darwin-x64.zip",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.119.1/claude-agent-acp-darwin-x64.zip",
             "cmd": "./claude-agent-acp",
-            "sha256": "adcf10d0b68ea42efaec369535d3505c38ed32e2b88b20cae1f16a9fcc77ccf2"
+            "sha256": "85c12aec0bd898609e01dcd0f3c63a6fd5ac78a67e29733d029ccb3f6bfc6038"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.119.0/claude-agent-acp-linux-arm64.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.119.1/claude-agent-acp-linux-arm64.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "f8ae1c2e9a582ff3fcf21e2ebef7d9dcf6733df618bc377084e1b4700376e0a9"
+            "sha256": "d7c828bdb10a18a4d2ddbfa75f3e884b9e202d3456bd9322e4fc25f12f532520"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.119.0/claude-agent-acp-linux-x64.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.119.1/claude-agent-acp-linux-x64.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "330c2b2b0b75cf4dccd384163106b82bba87c3b9ca5591e172b4a21bda90926d"
+            "sha256": "48a3a14e2e62c6fb5f6eaa031bfa7bb9c0280cc7be8fd309f9adbe7b8d3b05cc"
           },
           "linux-aarch64-musl": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.119.0/claude-agent-acp-linux-arm64-musl.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.119.1/claude-agent-acp-linux-arm64-musl.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "4236d55cd24d21b9a17c17e79781b7bf36b0f014816937d97254b3e553349aba"
+            "sha256": "4468859ba9028d29256e16f65be7873a2c477992cc08192ea5d6258dee0dff29"
           },
           "linux-x86_64-musl": {
-            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.119.0/claude-agent-acp-linux-x64-musl.tar.gz",
+            "archive": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.119.1/claude-agent-acp-linux-x64-musl.tar.gz",
             "cmd": "./claude-agent-acp",
-            "sha256": "e222ff61fbef61e58167d1b9b2e783914e0e82cca1a703ee789101190022dd41"
+            "sha256": "bf767b44145fe44a28e44e6e5afdb57f445af619ce58da8984ba083c4889455b"
           }
         },
         "npx": {
-          "package": "@agentclientprotocol/claude-agent-acp@0.119.0"
+          "package": "@agentclientprotocol/claude-agent-acp@0.119.1"
         }
       },
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/claude-acp.svg"
@@ -945,7 +945,7 @@
     {
       "id": "grok-build",
       "name": "Grok Build",
-      "version": "1.0.117",
+      "version": "1.0.118",
       "description": "xAI's coding agent and CLI",
       "website": "https://x.ai/cli",
       "authors": [
@@ -955,7 +955,7 @@
       "license_url": "https://x.ai/legal/terms-of-service",
       "distribution": {
         "npx": {
-          "package": "@xai-official/grok@1.0.117",
+          "package": "@xai-official/grok@1.0.118",
           "args": [
             "agent",
             "stdio"
@@ -1030,7 +1030,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4414.1",
+      "version": "4415.1",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -1042,42 +1042,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4414.1/junie-nightly-4414.1-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4415.1/junie-nightly-4415.1-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4414.1/junie-nightly-4414.1-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4415.1/junie-nightly-4415.1-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4414.1/junie-nightly-4414.1-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4415.1/junie-nightly-4415.1-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4414.1/junie-nightly-4414.1-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4415.1/junie-nightly-4415.1-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4414.1/junie-nightly-4414.1-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4415.1/junie-nightly-4415.1-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4414.1/junie-nightly-4414.1-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4415.1/junie-nightly-4415.1-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
@@ -1421,7 +1421,7 @@
     {
       "id": "mistral-vibe",
       "name": "Mistral Vibe",
-      "version": "3.2.4",
+      "version": "3.2.7",
       "description": "Mistral's open-source coding assistant",
       "repository": "https://github.com/mistralai/mistral-vibe",
       "website": "https://mistral.ai/products/vibe",
@@ -1434,29 +1434,34 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.4/vibe-acp-darwin-aarch64-3.2.4.tar.gz",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-darwin-aarch64-3.2.7.tar.gz",
             "cmd": "./vibe-acp",
-            "sha256": "8117ca230d9700273cdb2c2a83e76871beeb356239ace5d37e621d4600cf5799"
+            "sha256": "b51e6448d7d1e4c836e79351ccb2cd7a77fc024f0af3a667d31fad2422028a6f"
+          },
+          "darwin-x86_64": {
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-darwin-x86_64-3.2.7.tar.gz",
+            "cmd": "./vibe-acp",
+            "sha256": "80ebf74dbb0a286e8711c149017ef4a3dd91d72edf7eaf601ca5548ae5c538dd"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.4/vibe-acp-linux-aarch64-3.2.4.tar.gz",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-linux-aarch64-3.2.7.tar.gz",
             "cmd": "./vibe-acp",
-            "sha256": "f924a15250dcfce2bb9b2d73da97ba4fa59e8e840847103f2561bf64ae526a75"
+            "sha256": "102841b9a1849007af6ab5ea94e40ecd75d3cbcf9e3b50806e8c8aa5f195da43"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.4/vibe-acp-linux-x86_64-3.2.4.tar.gz",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-linux-x86_64-3.2.7.tar.gz",
             "cmd": "./vibe-acp",
-            "sha256": "55c4ce4d6f233ab371f0bd087366db82727b1db699b85b3b7a4cd47ddb59b00f"
+            "sha256": "514422c17fd7422e9fd1dc18d174dff5ddd7a01f1b798e786afb1f84aec0ab5a"
           },
           "windows-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.4/vibe-acp-windows-aarch64-3.2.4.zip",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-windows-aarch64-3.2.7.zip",
             "cmd": "./vibe-acp.exe",
-            "sha256": "02ae880658f1a07060af08ebd5921ca916d626a03bbab6714ddc83659af43923"
+            "sha256": "72c7146f1ce035550fce391d9dbfe7c843b8ef88f51ce8008e197c8dc8bd332a"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.4/vibe-acp-windows-x86_64-3.2.4.zip",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-windows-x86_64-3.2.7.zip",
             "cmd": "./vibe-acp.exe",
-            "sha256": "281fe16e6f45d934a411c51136f7e38bd41d06113e9a2dccf782ae8906c70278"
+            "sha256": "fbb5020ae0ea96ff409fbd1997efc4263e125c608215525e27ae5a44a6ea9440"
           }
         }
       }
