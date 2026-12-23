@@ -669,7 +669,7 @@
     {
       "id": "dirac",
       "name": "Dirac",
-      "version": "0.6.7",
+      "version": "0.6.8",
       "description": "Reduces API costs by more than 50%, produces better and faster work. Uses Hash anchored parallel edits, AST manipulation and a whole lot of neat optimizations. Fully Open Source.",
       "repository": "https://github.com/dirac-run/dirac",
       "website": "https://dirac.run",
@@ -681,7 +681,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/dirac.svg",
       "distribution": {
         "npx": {
-          "package": "dirac-cli@0.6.7",
+          "package": "dirac-cli@0.6.8",
           "args": [
             "--acp"
           ]
@@ -691,7 +691,7 @@
     {
       "id": "factory-droid",
       "name": "Factory Droid",
-      "version": "1.39.0",
+      "version": "1.40.0",
       "description": "Factory Droid - AI coding agent powered by Factory AI",
       "website": "https://factory.ai/product/cli",
       "authors": [
@@ -701,7 +701,7 @@
       "license_url": "https://factory.ai/legal/terms",
       "distribution": {
         "npx": {
-          "package": "droid@1.39.0",
+          "package": "droid@1.40.0",
           "args": [
             "exec",
             "--output-format",
@@ -945,7 +945,7 @@
     {
       "id": "grok-build",
       "name": "Grok Build",
-      "version": "1.0.118",
+      "version": "1.0.119",
       "description": "xAI's coding agent and CLI",
       "website": "https://x.ai/cli",
       "authors": [
@@ -955,7 +955,7 @@
       "license_url": "https://x.ai/legal/terms-of-service",
       "distribution": {
         "npx": {
-          "package": "@xai-official/grok@1.0.118",
+          "package": "@xai-official/grok@1.0.119",
           "args": [
             "agent",
             "stdio"
@@ -1030,7 +1030,7 @@
     {
       "id": "junie",
       "name": "Junie",
-      "version": "4428.1",
+      "version": "4429.1",
       "description": "AI Coding Agent by JetBrains",
       "repository": "https://github.com/JetBrains/junie-acp-release",
       "website": "https://junie.jetbrains.com",
@@ -1042,42 +1042,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4428.1/junie-nightly-4428.1-macos-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4429.1/junie-nightly-4429.1-macos-aarch64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4428.1/junie-nightly-4428.1-macos-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4429.1/junie-nightly-4429.1-macos-amd64.zip",
             "cmd": "./Applications/junie.app/Contents/MacOS/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4428.1/junie-nightly-4428.1-linux-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4429.1/junie-nightly-4429.1-linux-aarch64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4428.1/junie-nightly-4428.1-linux-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4429.1/junie-nightly-4429.1-linux-amd64.zip",
             "cmd": "./junie-app/bin/junie",
             "args": [
               "--acp=true"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4428.1/junie-nightly-4428.1-windows-amd64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4429.1/junie-nightly-4429.1-windows-amd64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://github.com/JetBrains/junie/releases/download/4428.1/junie-nightly-4428.1-windows-aarch64.zip",
+            "archive": "https://github.com/JetBrains/junie/releases/download/4429.1/junie-nightly-4429.1-windows-aarch64.zip",
             "cmd": "./junie/junie.exe",
             "args": [
               "--acp=true"
@@ -1313,7 +1313,7 @@
     {
       "id": "kiro",
       "name": "Kiro CLI",
-      "version": "3.13.0",
+      "version": "3.14.0",
       "description": "The Kiro coding agent",
       "repository": "https://github.com/kirodotdev/Kiro",
       "website": "https://kiro.dev/docs/cli/acp/",
@@ -1325,48 +1325,48 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.13.0/kirocli-universal-darwin.tar.gz",
-            "sha256": "af7b4acb708d0511c5edf1343ef2a844af853731dae01add20422fadceab13b8",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.14.0/kirocli-universal-darwin.tar.gz",
+            "sha256": "a029352b851a55bf31ce670e30d3f387daa582b79ff7b98d8adbfaa74ee14f3c",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.13.0/kirocli-universal-darwin.tar.gz",
-            "sha256": "af7b4acb708d0511c5edf1343ef2a844af853731dae01add20422fadceab13b8",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.14.0/kirocli-universal-darwin.tar.gz",
+            "sha256": "a029352b851a55bf31ce670e30d3f387daa582b79ff7b98d8adbfaa74ee14f3c",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.13.0/kirocli-aarch64-linux.tar.gz",
-            "sha256": "8884b2a6ce99021deb5572ffcb9308e20684977f50fa78dd81fb191cbdf5c738",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.14.0/kirocli-aarch64-linux.tar.gz",
+            "sha256": "91f0f9c65e30308d8b59a509ddcecda9f0c3c71cfa93750bff03468b53f4d02b",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.13.0/kirocli-x86_64-linux.tar.gz",
-            "sha256": "d7a4507e621ed295be888c23b51107d1d2f1ec8e5e1b221a59fad7c3e987ac15",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.14.0/kirocli-x86_64-linux.tar.gz",
+            "sha256": "bd4b2664823f832994701aca7658d58ba6fd438c35f1146b6e34f5feed424852",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64-musl": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.13.0/kirocli-aarch64-linux-musl.zip",
-            "sha256": "cdb6f2963c436e84bac844c43d84d350d918620f1caf14a31cc3abf5a268ec6e",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.14.0/kirocli-aarch64-linux-musl.zip",
+            "sha256": "0888cb091d73c16e2a101c31190a9d81ac2ee9003c7e5a467c7de42ef54a8d9e",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64-musl": {
-            "archive": "https://prod.download.cli.kiro.dev/stable/3.13.0/kirocli-x86_64-linux-musl.zip",
-            "sha256": "fa9a23ee6acdbf47c3dfd8b5dc52f4bea3ea0c5ad64a9518baf019ce3847f8f7",
+            "archive": "https://prod.download.cli.kiro.dev/stable/3.14.0/kirocli-x86_64-linux-musl.zip",
+            "sha256": "73e3622c4f0b6b5c8271029b3b801acc6a7fab6c5934050ece83ee01bd41f624",
             "cmd": "./kirocli/bin/kiro-cli",
             "args": [
               "acp"
@@ -1421,7 +1421,7 @@
     {
       "id": "mistral-vibe",
       "name": "Mistral Vibe",
-      "version": "3.2.7",
+      "version": "3.2.8",
       "description": "Mistral's open-source coding assistant",
       "repository": "https://github.com/mistralai/mistral-vibe",
       "website": "https://mistral.ai/products/vibe",
@@ -1434,34 +1434,34 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-darwin-aarch64-3.2.7.tar.gz",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-darwin-aarch64-3.2.8.tar.gz",
             "cmd": "./vibe-acp",
-            "sha256": "b51e6448d7d1e4c836e79351ccb2cd7a77fc024f0af3a667d31fad2422028a6f"
+            "sha256": "efd81523cf273b56f3f45ee900370dc6e87666370d6acf2161c8f346e60f344a"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-darwin-x86_64-3.2.7.tar.gz",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-darwin-x86_64-3.2.8.tar.gz",
             "cmd": "./vibe-acp",
-            "sha256": "80ebf74dbb0a286e8711c149017ef4a3dd91d72edf7eaf601ca5548ae5c538dd"
+            "sha256": "595bc08644ee3f9dc84df72171ced8a37b4d1a32cf98e50eb18b9ea8f67e5e2d"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-linux-aarch64-3.2.7.tar.gz",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-linux-aarch64-3.2.8.tar.gz",
             "cmd": "./vibe-acp",
-            "sha256": "102841b9a1849007af6ab5ea94e40ecd75d3cbcf9e3b50806e8c8aa5f195da43"
+            "sha256": "e44903ab505c67b34d331745ad62225ab45750a707d03f064b9191c1c4b2b8e0"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-linux-x86_64-3.2.7.tar.gz",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-linux-x86_64-3.2.8.tar.gz",
             "cmd": "./vibe-acp",
-            "sha256": "514422c17fd7422e9fd1dc18d174dff5ddd7a01f1b798e786afb1f84aec0ab5a"
+            "sha256": "4a07c2ac9741ba27055e121c6d52bc4786944f114f3b75e4092f856d36b8283e"
           },
           "windows-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-windows-aarch64-3.2.7.zip",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-windows-aarch64-3.2.8.zip",
             "cmd": "./vibe-acp.exe",
-            "sha256": "72c7146f1ce035550fce391d9dbfe7c843b8ef88f51ce8008e197c8dc8bd332a"
+            "sha256": "60409d52e87f823dec999523ad876a3d60b8ff301b785343e10c3e27608e059e"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-windows-x86_64-3.2.7.zip",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-windows-x86_64-3.2.8.zip",
             "cmd": "./vibe-acp.exe",
-            "sha256": "fbb5020ae0ea96ff409fbd1997efc4263e125c608215525e27ae5a44a6ea9440"
+            "sha256": "588ea1a30918ee40178a4096012bafc3b66fc77e1b9e70f194611d6d8e0e8c2b"
           }
         }
       }
@@ -1469,7 +1469,7 @@
     {
       "id": "muse-code",
       "name": "Muse Code",
-      "version": "1.5.1",
+      "version": "1.5.4",
       "description": "Meta's coding agent, built for Muse Spark",
       "website": "https://dev.meta.ai/docs/muse-code",
       "authors": [
@@ -1480,8 +1480,8 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-aarch64-macos",
-            "sha256": "b412695ab374939b701bec2811f934e14effdcc2a784968e45aa044fcdd159f1",
+            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.4-R11531.1&file=muse-aarch64-macos",
+            "sha256": "2b8add1e769f5cd2366996ef17e08c7d6a7da4e9cace1dbb7bc9d14f00ac1e6f",
             "cmd": "./muse",
             "args": [
               "acp"
@@ -1491,8 +1491,8 @@
             }
           },
           "darwin-x86_64": {
-            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-x86-macos",
-            "sha256": "e3445c328061aa7630991f522defea91f7e05f0c88f5e923e44fff4d64c0179f",
+            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.4-R11531.1&file=muse-x86-macos",
+            "sha256": "e250ecac584a95b8469a86a2be52532f76b7659cedccfe1bd74302642ab31140",
             "cmd": "./muse",
             "args": [
               "acp"
@@ -1502,8 +1502,8 @@
             }
           },
           "linux-aarch64": {
-            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-aarch64-linux",
-            "sha256": "132420aa4fc4fc53adfea24443274bc62fe5648a44987854096803fc47e9f0de",
+            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.4-R11531.1&file=muse-aarch64-linux",
+            "sha256": "517597153eda8db27efa99b318e663b6e8efb7ea88f0c4131626a77ceda6c018",
             "cmd": "./muse",
             "args": [
               "acp"
@@ -1513,8 +1513,8 @@
             }
           },
           "linux-x86_64": {
-            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-x86-linux",
-            "sha256": "2b1058e2aff3ed9e5d80c07a9e293ba90f27409efae0b1d9dff728c32197fbec",
+            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.4-R11531.1&file=muse-x86-linux",
+            "sha256": "1c0648c6ebae998b31b94e5ff9f5d6779332ec4cd6b61b0e68b273905bb7f8c8",
             "cmd": "./muse",
             "args": [
               "acp"
@@ -1524,8 +1524,8 @@
             }
           },
           "windows-aarch64": {
-            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-aarch64-windows.exe",
-            "sha256": "91c2b48aa8031c1b0b839bb3f2b6ae875460a5d7f1ca6b9985eb68b28613ab90",
+            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.4-R11531.1&file=muse-aarch64-windows.exe",
+            "sha256": "bab0901207ca73a270673bdb20f13c51eaa385f66899371b4b8db8baafa12c43",
             "cmd": "./muse.exe",
             "args": [
               "acp"
@@ -1535,8 +1535,8 @@
             }
           },
           "windows-x86_64": {
-            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-x86-windows.exe",
-            "sha256": "0d247ef99e26098b7a03a020bb304558792ffbee7856e461598903513a335fd3",
+            "archive": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.4-R11531.1&file=muse-x86-windows.exe",
+            "sha256": "758a30c70e31c340eb7a150c5e2d511159594161f1f74364baac4759b730fc4d",
             "cmd": "./muse.exe",
             "args": [
               "acp"
